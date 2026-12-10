@@ -4,4 +4,4 @@ build/
 .next/
 .env
 .env.*
-.agent/
+.agents/

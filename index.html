@@ -319,23 +319,54 @@
                                 aria-hidden="true"></i>
                         </a>
 
-                        <div
-                            class="md:hidden flex flex-wrap items-center gap-6 text-xs font-medium text-slate-700 dark:text-slate-300 w-full pt-1">
-                            <button type="button" id="mobile-dark-mode-btn"
-                                class="inline-flex items-center gap-1.5 py-1.5 cursor-pointer">
-                                <i data-iconsax="moon" data-type="linear" class="w-3.5 h-3.5" aria-hidden="true"></i>
-                                <span>Dark mode</span>
-                            </button>
-                            <button type="button" id="mobile-search-btn"
-                                class="inline-flex items-center gap-1.5 py-1.5 cursor-pointer">
-                                <!-- fi-rs-search -->
-                                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"
-                                    aria-hidden="true">
-                                    <path
-                                        d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
-                                </svg>
-                                <span>Search</span>
-                            </button>
+                        <div class="md:hidden flex flex-col gap-3 w-full pt-1">
+                            <div
+                                class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] font-medium text-slate-700 dark:text-slate-300">
+                                <button type="button" id="mobile-read-aloud-btn"
+                                    class="inline-flex items-center gap-1.5 min-h-[44px] px-1 rounded-md hover:text-[#1E0089] dark:hover:text-[#20D5D5] aria-[pressed=true]:text-[#1E0089] dark:aria-[pressed=true]:text-[#20D5D5] aria-[pressed=true]:font-semibold transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-pressed="false">
+                                    <i data-iconsax="volume-high" data-type="linear" class="w-4 h-4 shrink-0"
+                                        aria-hidden="true"></i>
+                                    <span>Read aloud</span>
+                                </button>
+                                <button type="button" id="mobile-dark-mode-btn"
+                                    class="inline-flex items-center gap-1.5 min-h-[44px] px-1 rounded-md hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-pressed="false">
+                                    <i data-iconsax="moon" data-type="linear" class="w-4 h-4 shrink-0"
+                                        aria-hidden="true"></i>
+                                    <span id="mobile-dark-mode-label">Dark mode</span>
+                                </button>
+                            </div>
+
+                            <div class="w-full">
+                                <button type="button" id="mobile-language-btn"
+                                    class="w-full inline-flex items-center justify-between gap-2 min-h-[44px] border border-slate-200 dark:border-slate-700 hover:border-[#1E0089] dark:hover:border-[#20D5D5] rounded-full px-4 py-2 text-[13px] font-medium text-[#17183F] dark:text-slate-100 transition-[border-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.98] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-expanded="false" aria-haspopup="true" aria-controls="mobile-language-menu">
+                                    <span id="mobile-language-label">Select Language</span>
+                                    <i data-iconsax="arrow-down" data-type="linear" id="mobile-language-chevron"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150"
+                                        aria-hidden="true"></i>
+                                </button>
+                                <ul id="mobile-language-menu"
+                                    class="hidden mt-2 w-full rounded-xl bg-slate-50 dark:bg-slate-800/90 text-[#000000] dark:text-slate-100 border border-slate-200 dark:border-slate-700 py-1.5"
+                                    role="menu" aria-label="Select Language">
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="English">English</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Hausa">Hausa</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Yoruba">Yoruba</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Igbo">Igbo</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="French">French</button></li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -458,7 +489,7 @@
         </section>
 
         <!-- Quick Links Section -->
-        <section class="bg-[#F7FAFB] dark:bg-slate-950 py-12 sm:py-20 lg:py-24" aria-labelledby="quick-links-heading">
+        <section class="bg-[#F7FAFB] dark:bg-slate-950 py-7 sm:py-8 lg:py-24" aria-labelledby="quick-links-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
                 <div class="text-start sm:text-center mb-7 sm:mb-12" data-aos="fade-up">
                     <p
@@ -576,19 +607,19 @@
         </section>
 
         <!-- Fixed Installments Section -->
-        <section class="bg-[#EBFBFB] dark:bg-slate-900 py-12 sm:py-20 lg:py-24 overflow-hidden"
+        <section class="bg-[#EBFBFB] dark:bg-slate-900 py-7 sm:py-8 lg:py-24 overflow-hidden"
             aria-labelledby="installments-heading">
             <div
                 class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-10 lg:gap-14 items-center">
                 <!-- Left Copy & Desktop CTA -->
-                <div data-aos="fade-up">
+                <div data-aos="fade-up" class="md:text-center lg:text-start">
                     <h2 id="installments-heading"
                         class="font-manrope font-bold text-[26px] sm:text-[42px] lg:text-[48px] leading-[1.15] sm:leading-[1.12] tracking-[-0.03em] text-[#0F172A] dark:text-white text-balance mb-3 sm:mb-5">
                         Own it now. Pay in<br class="hidden sm:inline">
                         fixed installments
                     </h2>
                     <p
-                        class="font-figtree font-normal text-[14px] sm:text-[16px] leading-[1.6] sm:leading-[1.65] text-[#475569] dark:text-slate-300 text-pretty max-w-[440px] lg:mb-8">
+                        class="font-figtree font-normal text-[14px] sm:text-[16px] leading-[1.6] sm:leading-[1.65] text-[#475569] dark:text-slate-300 text-pretty max-w-[440px] md:mx-auto lg:mx-0 lg:mb-8">
                         Spread the cost of your purchases into convenient, fixed
                         installments that fit your budget. Enjoy greater financial flexibility,
                         predictable payments, and the freedom to get what you need
@@ -602,13 +633,13 @@
 
                 <!-- Right Image -->
                 <div data-aos="fade-up" data-aos-delay="100"
-                    class="w-full max-w-[625px] lg:w-full xl:w-[625px] h-[240px] sm:h-[400px] lg:h-[500px] rounded-[16px] sm:rounded-[24px] overflow-hidden mx-auto lg:ms-auto">
+                    class="relative md:left-[30px] lg:left-0 w-full max-w-[625px] lg:w-full xl:w-[625px] h-[240px] sm:h-[400px] lg:h-[500px] rounded-[16px] sm:rounded-[24px] overflow-hidden mx-auto lg:ms-auto">
                     <img src="images/partners.png" alt="Happy family standing in front of their home and car"
-                        class="w-full h-full object-cover object-center">
+                        class="w-full h-full object-cover object-top">
                 </div>
 
                 <!-- Mobile / Tablet CTA -->
-                <div class="lg:hidden" data-aos="fade-up" data-aos-delay="200">
+                <div class="lg:hidden md:flex md:justify-center" data-aos="fade-up" data-aos-delay="200">
                     <a href="#calculator-heading"
                         class="w-full sm:w-auto inline-flex items-center justify-center bg-[#20D5D5] hover:bg-[#19BEBE] font-figtree font-semibold text-[14px] text-[#0D1321] px-7 py-3.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
                         Estimate your repayments
@@ -618,17 +649,17 @@
         </section>
 
         <!-- Khaira on WhatsApp Section -->
-        <section class="bg-white dark:bg-slate-950 py-12 sm:py-20 lg:py-24" aria-label="Khaira on WhatsApp">
+        <section class="bg-white dark:bg-slate-950 py-7 sm:py-8 lg:py-24" aria-label="Khaira on WhatsApp">
             <div
                 class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-10 lg:gap-16 xl:gap-24 items-center">
                 <!-- Mobile / Tablet Heading & Copy -->
-                <div class="lg:hidden" data-aos="fade-up">
+                <div class="lg:hidden md:text-center" data-aos="fade-up">
                     <h2
                         class="font-manrope font-bold text-[26px] sm:text-[40px] leading-[1.15] tracking-[-0.03em] text-[#17183F] dark:text-white text-balance mb-3">
                         Say hello to Khaira on <span class="text-[#0BA259]">WhatsApp</span>
                     </h2>
                     <p
-                        class="font-figtree font-normal text-[14px] sm:text-[16px] leading-[1.6] text-[#475569] dark:text-slate-300 text-pretty max-w-[440px]">
+                        class="font-figtree font-normal text-[14px] sm:text-[16px] leading-[1.6] text-[#475569] dark:text-slate-300 text-pretty max-w-[440px] md:mx-auto">
                         Chat with Khaira to check your account balance, send money, and
                         get instant assistance whenever you need it. Enjoy convenient,
                         secure, and seamless banking without leaving your chat.
@@ -643,7 +674,7 @@
                 </div>
 
                 <!-- Right Copy & CTA -->
-                <div data-aos="fade-up" data-aos-delay="100">
+                <div data-aos="fade-up" data-aos-delay="100" class="md:text-center lg:text-start">
                     <div class="hidden lg:block">
                         <h2
                             class="font-manrope font-bold text-[50px] leading-[1.12] tracking-[-0.03em] text-[#17183F] dark:text-white text-balance mb-5">
@@ -674,11 +705,11 @@
         </section>
 
         <!-- Savings Profit Sharing Section -->
-        <section class="bg-[#FF40FF1A] dark:bg-slate-900 py-12 sm:py-20 lg:py-24" aria-labelledby="savings-heading">
+        <section class="bg-[#FF40FF1A] dark:bg-slate-900 py-7 sm:py-8 lg:py-24" aria-labelledby="savings-heading">
             <div
                 class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-10 lg:gap-16 items-center">
                 <!-- Left Copy & Desktop CTA -->
-                <div data-aos="fade-up">
+                <div data-aos="fade-up" class="md:text-center lg:text-start">
                     <h2 id="savings-heading"
                         class="font-manrope font-bold text-[26px] sm:text-[44px] lg:text-[50px] leading-[1.15] sm:leading-[1.12] tracking-[-0.03em] text-[#17183F] dark:text-white text-balance mb-3 sm:mb-5">
                         Let your savings<br class="hidden sm:inline">
@@ -686,7 +717,7 @@
                         profit.
                     </h2>
                     <p
-                        class="font-figtree font-normal text-[14px] sm:text-[15px] leading-[1.6] text-[#475569] dark:text-slate-300 text-pretty max-w-[420px] lg:mb-8">
+                        class="font-figtree font-normal text-[14px] sm:text-[15px] leading-[1.6] text-[#475569] dark:text-slate-300 text-pretty max-w-[420px] md:mx-auto lg:mx-0 lg:mb-8">
                         Deposit insured by NDIC. Products approved by Sharia Advisory
                         Committee. Certified to PCI DSS and ISO standards
                     </p>
@@ -705,7 +736,7 @@
                 </div>
 
                 <!-- Mobile / Tablet CTA -->
-                <div class="lg:hidden" data-aos="fade-up" data-aos-delay="200">
+                <div class="lg:hidden md:flex md:justify-center" data-aos="fade-up" data-aos-delay="200">
                     <a href="products.html#personal"
                         class="w-full sm:w-auto inline-flex items-center justify-center bg-[#FF40FF] hover:bg-[#E01ED8] font-figtree font-semibold text-[14px] leading-normal text-white px-7 py-3.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17183F]">
                         See Savings Account
@@ -715,7 +746,7 @@
         </section>
 
         <!-- Calculator Section -->
-        <section class="bg-[#F7FAFB] dark:bg-slate-950 pt-12 sm:pt-14 pb-0" aria-labelledby="calculator-heading">
+        <section class="bg-[#F7FAFB] dark:bg-slate-950 pt-6 sm:pt-7 pb-0 lg:pt-14 lg:pb-0" aria-labelledby="calculator-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
                 <div class="text-center max-w-xl mx-auto mb-7 sm:mb-8" data-aos="fade-up">
                     <p class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2.5">
@@ -972,7 +1003,7 @@
         </section>
 
         <!-- Locate Us Section -->
-        <section class="bg-white dark:bg-slate-950 py-12 sm:py-16" aria-labelledby="locate-heading">
+        <section class="bg-white dark:bg-slate-950 py-6 sm:py-8 lg:py-16" aria-labelledby="locate-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
                 <div class="text-start sm:text-center max-w-xl sm:mx-auto mb-6 sm:mb-8" data-aos="fade-up">
                     <p class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
@@ -1115,7 +1146,7 @@
         </section>
 
         <!-- We're Here to Help & Bank Your Way Section -->
-        <section class="bg-white dark:bg-slate-950 py-10 sm:py-12" aria-labelledby="help-heading">
+        <section class="bg-white dark:bg-slate-950 py-6 sm:py-7 lg:py-14" aria-labelledby="help-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
                 <div class="text-start sm:text-center max-w-2xl sm:mx-auto mb-7 sm:mb-12" data-aos="fade-up">
                     <p class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
@@ -1133,7 +1164,7 @@
 
                 <!-- Contact Channels & Email Security Illustration -->
                 <div
-                    class="max-w-[1080px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center mb-12 sm:mb-20">
+                    class="max-w-[1080px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center mb-7 sm:mb-8 lg:mb-20">
                     <div class="lg:col-span-6" data-aos="fade-up">
                         <ul
                             class="grid grid-cols-1 min-[360px]:grid-cols-2 lg:grid-cols-1 gap-3 lg:gap-0 lg:divide-y lg:divide-slate-100 dark:lg:divide-slate-800">
@@ -1237,7 +1268,7 @@
             </div>
 
             <!-- Bank Your Way App Banner -->
-            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10" data-aos="fade-up">
+            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 sm:pt-4 lg:pt-7" data-aos="fade-up">
                 <div
                     class="bank-your-way-banner w-full max-w-[1260px] mx-auto relative overflow-hidden rounded-t-[24px] sm:rounded-t-[36px] bg-[#1C219F] text-white flex items-stretch">
                     <img src="images/bg.svg" alt=""
@@ -1245,21 +1276,22 @@
                     <div
                         class="relative z-10 w-full flex flex-col lg:flex-row items-center lg:items-stretch justify-between gap-6 sm:gap-8 px-6 sm:px-14 lg:pl-[76px] lg:pr-[64px]">
                         <div
-                            class="w-full lg:max-w-[590px] flex flex-col justify-center pt-10 pb-2 sm:pt-12 sm:pb-6 lg:py-14">
+                            class="w-full lg:max-w-[590px] flex flex-col justify-center md:items-center md:text-center lg:items-start lg:text-start pt-10 pb-2 sm:pt-12 sm:pb-6 lg:py-14">
                             <h3
                                 class="font-manrope font-extrabold text-[26px] sm:text-[34px] lg:text-[40px] leading-[1.2] lg:leading-[1.428] tracking-[-0.03925em] text-white mb-3 sm:mb-4">
                                 Bank your way<br>
                                 Enjoy seamless banking anytime
                             </h3>
                             <p
-                                class="font-figtree text-[13px] sm:text-[15px] leading-[1.6] text-white/85 max-w-[475px] mb-6 sm:mb-8">
+                                class="font-figtree text-[13px] sm:text-[15px] leading-[1.6] text-white/85 max-w-[475px] md:mx-auto lg:mx-0 mb-6 sm:mb-8">
                                 Open an account and start banking on the channel that suits
                                 you. Account opening happens in our secure apps, not on this
                                 website.
                             </p>
 
                             <!-- App Store & Google Play -->
-                            <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-3 sm:gap-7 mb-6 sm:mb-8">
+                            <div
+                                class="grid grid-cols-2 sm:flex sm:flex-wrap items-center md:justify-center lg:justify-start gap-3 sm:gap-7 mb-6 sm:mb-8">
                                 <a href="#"
                                     class="inline-flex items-center justify-center sm:justify-start gap-2.5 sm:gap-3 bg-[#000000] hover:bg-neutral-900 text-white px-3 sm:px-4 py-2.5 rounded-[10px] border border-white/25 transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                                     <svg class="w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor"
@@ -1293,11 +1325,11 @@
                             </div>
 
                             <!-- QR Code Row -->
-                            <div class="flex items-center gap-4">
+                            <div class="flex items-center md:justify-center lg:justify-start gap-4">
                                 <img src="images/QR.svg" alt="QR code to download the LOTUS Bank mobile app"
                                     class="w-[64px] h-[64px] sm:w-[72px] sm:h-[72px] rounded-[8px] shrink-0 object-contain shadow-xs">
                                 <p
-                                    class="font-figtree text-[12px] sm:text-[13px] text-white/80 max-w-[240px] leading-[1.45]">
+                                    class="font-figtree text-[12px] sm:text-[13px] text-white/80 max-w-[240px] leading-[1.45] md:text-start">
                                     Scan with your phone camera to get the app. The link opens the right store for
                                     your device.
                                 </p>
@@ -1315,7 +1347,7 @@
         </section>
 
         <!-- News from LOTUS Bank Section -->
-        <section class="bg-white dark:bg-slate-950 py-12 sm:py-16" aria-labelledby="news-heading">
+        <section class="bg-white dark:bg-slate-950 py-6 sm:py-8 lg:py-16" aria-labelledby="news-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
                 <div class="text-start sm:text-center mb-7 sm:mb-12" data-aos="fade-up">
                     <p class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
@@ -1328,16 +1360,16 @@
                 </div>
 
                 <div
-                    class="flex flex-nowrap lg:flex-row items-start overflow-x-auto lg:overflow-visible snap-x snap-mandatory no-scrollbar gap-4 lg:gap-12 xl:gap-16 pb-2 lg:pb-0 -mx-4 px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:px-0 mb-8 sm:mb-12">
+                    class="flex flex-nowrap lg:flex-row items-start overflow-x-auto lg:overflow-visible snap-x snap-mandatory no-scrollbar gap-4 lg:gap-12 xl:gap-16 pb-2 lg:pb-0 mb-8 sm:mb-12">
                     <!-- Featured Story -->
                     <a href="news-detail.html?story=partnership" data-aos="fade-up"
-                        class="group relative w-[82%] max-w-[310px] sm:w-[360px] sm:max-w-none lg:w-[500px] xl:w-[625px] shrink-0 snap-start lg:h-[390px] rounded-[16px] sm:rounded-[20px] overflow-hidden flex flex-col lg:flex-row lg:items-end focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                        class="group relative w-[75vw] max-w-[290px] sm:w-[320px] sm:max-w-none lg:w-[500px] xl:w-[625px] shrink-0 snap-start lg:h-[390px] rounded-[16px] sm:rounded-[20px] overflow-hidden flex flex-col lg:flex-row lg:items-end focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
                         <img src="images/news.png" alt="Solar panels and renewable energy partnership"
                             class="w-full h-[200px] sm:h-[240px] lg:absolute lg:inset-0 lg:h-full object-cover object-center rounded-[16px] lg:rounded-none motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:scale-[1.02]">
                         <div
                             class="relative z-10 w-full pt-4 lg:bg-[#FFFFFF33] lg:backdrop-blur-md lg:px-8 lg:pt-7 lg:pb-8 text-[#17183F] dark:text-white lg:text-white">
                             <p
-                                class="font-figtree text-[10px] sm:text-[11px] font-semibold u4percase tracking-[0.14em] text-[#1E0089] dark:text-[#20D5D5] lg:text-white/90 mb-1.5 lg:mb-2">
+                                class="font-figtree text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1E0089] dark:text-[#20D5D5] lg:text-white/90 mb-1.5 lg:mb-2">
                                 PARTNERSHIPS
                             </p>
                             <h3
@@ -1361,11 +1393,11 @@
                                 class="lg:hidden w-full h-[200px] sm:h-[240px] rounded-[16px] object-cover object-center mb-4"
                                 aria-hidden="true">
                             <p
-                                class="font-figtree text-[10px] sm:text-[11px] font-semibold u4percase tracking-40.14em] text-[#1E0089] dark:text-[#20D5D5] lg:text-[#20D5D5] mb-1.5">
+                                class="font-figtree text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1E0089] dark:text-[#20D5D5] lg:text-[#20D5D5] mb-1.5">
                                 AWARDS
                             </p>
                             <h3
-                                class="font-manrope font-bold lg:font-semibold text-[16px] sm:text-[18px] leading-[1.35] lg:leading-[1.4] text-[#17183F] dark:text-whi4e group-hover:text-[#1E0089] dark:group-hover:text-[#20D5D5] transition-colors">
+                                class="font-manrope font-bold lg:font-semibold text-[16px] sm:text-[18px] leading-[1.35] lg:leading-[1.4] text-[#17183F] dark:text-white group-hover:text-[#1E0089] dark:group-hover:text-[#20D5D5] transition-colors">
                                 Named Best Ethical and Financial Inclusion Bank of the Year at the 2025 BAFI Awards
                             </h3>
                         </a>
@@ -1376,11 +1408,11 @@
                                 class="lg:hidden w-full h-[200px] sm:h-[240px] rounded-[16px] object-cover object-center mb-4"
                                 aria-hidden="true">
                             <p
-                                class="font-figtree text-[10px] sm:text-[11px] font-semibold u4percase tracking-40.14em] text-[#1E0089] dark:text-[#20D5D5] lg:text-[#20D5D5] mb-1.5">
+                                class="font-figtree text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1E0089] dark:text-[#20D5D5] lg:text-[#20D5D5] mb-1.5">
                                 AWARDS
                             </p>
                             <h3
-                                class="font-manrope font-bold lg:font-semibold text-[16px] sm:text-[18px] leading-[1.35] lg:leading-[1.4] text-[#17183F] dark:text-whi4e group-hover:text-[#1E0089] dark:group-hover:text-[#20D5D5] transition-colors">
+                                class="font-manrope font-bold lg:font-semibold text-[16px] sm:text-[18px] leading-[1.35] lg:leading-[1.4] text-[#17183F] dark:text-white group-hover:text-[#1E0089] dark:group-hover:text-[#20D5D5] transition-colors">
                                 Best Financial Inclusion Initiative and Debit Card of the Year, Global Retail
                                 Banking Innovation Awards
                             </h3>
@@ -1392,11 +1424,11 @@
                                 class="lg:hidden w-full h-[200px] sm:h-[240px] rounded-[16px] object-cover object-center mb-4"
                                 aria-hidden="true">
                             <p
-                                class="font-figtree text-[10px] sm:text-[11px] font-semibold u4percase tracking-40.14em] text-[#1E0089] dark:text-[#20D5D5] lg:text-[#20D5D5] mb-1.5">
+                                class="font-figtree text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1E0089] dark:text-[#20D5D5] lg:text-[#20D5D5] mb-1.5">
                                 COMMUNITY
                             </p>
                             <h3
-                                class="font-manrope font-bold lg:font-semibold text-[16px] sm:text-[18px] leading-[1.35] lg:leading-[1.4] text-[#17183F] dark:text-whi4e group-hover:text-[#1E0089] dark:group-hover:text-[#20D5D5] transition-colors">
+                                class="font-manrope font-bold lg:font-semibold text-[16px] sm:text-[18px] leading-[1.35] lg:leading-[1.4] text-[#17183F] dark:text-white group-hover:text-[#1E0089] dark:group-hover:text-[#20D5D5] transition-colors">
                                 Supporting wellness in our communities through the LOTUS Abeokuta 10KM race
                             </h3>
                         </a>
@@ -1415,7 +1447,7 @@
         </section>
 
         <!-- Frequently Asked Questions Section -->
-        <section class="bg-white dark:bg-slate-950 pt-8 sm:pt-10 pb-12 sm:pb-20" aria-labelledby="faq-heading">
+        <section class="bg-white dark:bg-slate-950 pt-6 sm:pt-7 pb-6 sm:pb-8 lg:pt-10 lg:pb-20" aria-labelledby="faq-heading">
             <div class="max-w-[780px] mx-auto px-4 sm:px-6">
                 <div class="text-start sm:text-center mb-7 sm:mb-12" data-aos="fade-up">
                     <p class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
@@ -1540,7 +1572,7 @@
         </section>
 
         <!-- Licenses Section -->
-        <section class="bg-white dark:bg-slate-950 pt-8 sm:pt-10 pb-14 sm:pb-20" aria-labelledby="licenses-heading">
+        <section class="bg-white dark:bg-slate-950 pt-6 sm:pt-7 pb-7 sm:pb-8 lg:pt-10 lg:pb-20" aria-labelledby="licenses-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 text-start sm:text-center">
                 <div data-aos="fade-up">
                     <p class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
@@ -1593,7 +1625,8 @@
                 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-7 mb-7">
                     <div class="order-2 sm:order-1 flex items-center justify-between sm:justify-start gap-6 sm:gap-8">
                         <img src="images/footer.svg" alt="LOTUS Bank" class="h-[44px] sm:h-[60px] w-auto dark:hidden">
-                        <img src="images/darklogo2.svg" alt="LOTUS Bank" class="hidden dark:block h-[44px] sm:h-[60px] w-auto">
+                        <img src="images/darklogo2.svg" alt="LOTUS Bank"
+                            class="hidden dark:block h-[44px] sm:h-[60px] w-auto">
                         <img src="images/Vector (1).svg" alt="NIFI Non-Interest Financial Institution"
                             class="h-[44px] sm:h-[60px] w-auto">
                     </div>
@@ -2264,6 +2297,86 @@
                     sitemapPanel.inert = !willOpen;
                     if (sitemapChevron) sitemapChevron.classList.toggle('rotate-180', willOpen);
                 });
+            }
+
+            // Mobile dropdown: Read aloud, Dark mode label sync & Select Language
+            const mobileReadBtn = document.getElementById('mobile-read-aloud-btn');
+            const desktopReadBtn = document.getElementById('read-aloud-btn');
+            if (mobileReadBtn && desktopReadBtn) {
+                const syncReadState = () => {
+                    mobileReadBtn.setAttribute('aria-pressed', desktopReadBtn.getAttribute('aria-pressed') || 'false');
+                };
+                syncReadState();
+                new MutationObserver(syncReadState).observe(desktopReadBtn, { attributes: true, attributeFilter: ['aria-pressed'] });
+                mobileReadBtn.addEventListener('click', () => desktopReadBtn.click());
+            }
+
+            const mobileDarkBtnEl = document.getElementById('mobile-dark-mode-btn');
+            const mobileDarkLabelEl = document.getElementById('mobile-dark-mode-label');
+            if (mobileDarkBtnEl || mobileDarkLabelEl) {
+                const syncMobileDark = () => {
+                    const isDarkNow = document.documentElement.classList.contains('dark');
+                    if (mobileDarkBtnEl) mobileDarkBtnEl.setAttribute('aria-pressed', String(isDarkNow));
+                    if (mobileDarkLabelEl) mobileDarkLabelEl.textContent = isDarkNow ? 'Light mode' : 'Dark mode';
+                };
+                syncMobileDark();
+                new MutationObserver(syncMobileDark).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+            }
+
+            const mobileLangBtn = document.getElementById('mobile-language-btn');
+            const mobileLangMenu = document.getElementById('mobile-language-menu');
+            const mobileLangLabel = document.getElementById('mobile-language-label');
+            const mobileLangChevron = document.getElementById('mobile-language-chevron');
+            const desktopLangLabel = document.getElementById('language-label');
+
+            function closeMobileLangMenu() {
+                if (!mobileLangMenu || mobileLangMenu.classList.contains('hidden')) return;
+                mobileLangMenu.classList.add('hidden');
+                if (mobileLangBtn) mobileLangBtn.setAttribute('aria-expanded', 'false');
+                if (mobileLangChevron) mobileLangChevron.classList.remove('rotate-180');
+            }
+
+            if (mobileLangBtn && mobileLangMenu) {
+                mobileLangBtn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    const isHidden = mobileLangMenu.classList.contains('hidden');
+                    mobileLangMenu.classList.toggle('hidden', !isHidden);
+                    this.setAttribute('aria-expanded', String(isHidden));
+                    if (mobileLangChevron) mobileLangChevron.classList.toggle('rotate-180', isHidden);
+                });
+
+                document.querySelectorAll('.mobile-lang-option').forEach((opt) => {
+                    opt.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const chosen = this.dataset.lang || 'Select Language';
+                        if (mobileLangLabel) mobileLangLabel.textContent = chosen;
+                        if (desktopLangLabel) desktopLangLabel.textContent = chosen;
+                        closeMobileLangMenu();
+                    });
+                });
+
+                document.querySelectorAll('.lang-option').forEach((opt) => {
+                    opt.addEventListener('click', function () {
+                        if (mobileLangLabel) mobileLangLabel.textContent = this.dataset.lang || 'Select Language';
+                    });
+                });
+
+                document.addEventListener('click', function (e) {
+                    if (!mobileLangMenu.classList.contains('hidden') && !mobileLangMenu.contains(e.target) && !mobileLangBtn.contains(e.target)) {
+                        closeMobileLangMenu();
+                    }
+                });
+
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape') closeMobileLangMenu();
+                });
+
+                const mobileDrawerEl = document.getElementById('mobile-menu');
+                if (mobileDrawerEl) {
+                    new MutationObserver(() => {
+                        if (mobileDrawerEl.classList.contains('hidden')) closeMobileLangMenu();
+                    }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
+                }
             }
         })();
     </script>

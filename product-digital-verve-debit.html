@@ -302,22 +302,50 @@
                                 aria-hidden="true"></i>
                         </a>
 
-                        <div
-                            class="md:hidden flex flex-wrap items-center gap-6 text-xs font-medium text-slate-700 dark:text-slate-300 w-full pt-1">
-                            <button type="button" id="mobile-dark-mode-btn"
-                                class="inline-flex items-center gap-1.5 py-1.5 cursor-pointer">
-                                <i data-iconsax="moon" data-type="linear" class="w-3.5 h-3.5" aria-hidden="true"></i>
-                                <span>Dark mode</span>
-                            </button>
-                            <button type="button" id="mobile-search-btn"
-                                class="inline-flex items-center gap-1.5 py-1.5 cursor-pointer">
-                                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"
-                                    aria-hidden="true">
-                                    <path
-                                        d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
-                                </svg>
-                                <span>Search</span>
-                            </button>
+                        <div class="md:hidden flex flex-col gap-3 w-full pt-1">
+                            <div
+                                class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] font-medium text-slate-700 dark:text-slate-300">
+                                <button type="button" id="mobile-read-aloud-btn"
+                                    class="inline-flex items-center gap-1.5 min-h-[44px] px-1 rounded-md hover:text-[#1E0089] dark:hover:text-[#20D5D5] aria-[pressed=true]:text-[#1E0089] dark:aria-[pressed=true]:text-[#20D5D5] aria-[pressed=true]:font-semibold transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-pressed="false">
+                                    <i data-iconsax="volume-high" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                                    <span>Read aloud</span>
+                                </button>
+                                <button type="button" id="mobile-dark-mode-btn"
+                                    class="inline-flex items-center gap-1.5 min-h-[44px] px-1 rounded-md hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-pressed="false">
+                                    <i data-iconsax="moon" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                                    <span id="mobile-dark-mode-label">Dark mode</span>
+                                </button>
+                            </div>
+
+                            <div class="w-full">
+                                <button type="button" id="mobile-language-btn"
+                                    class="w-full inline-flex items-center justify-between gap-2 min-h-[44px] border border-slate-200 dark:border-slate-700 hover:border-[#1E0089] dark:hover:border-[#20D5D5] rounded-full px-4 py-2 text-[13px] font-medium text-[#17183F] dark:text-slate-100 transition-[border-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.98] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-expanded="false" aria-haspopup="true" aria-controls="mobile-language-menu">
+                                    <span id="mobile-language-label">Select Language</span>
+                                    <i data-iconsax="arrow-down" data-type="linear" id="mobile-language-chevron" class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                                </button>
+                                <ul id="mobile-language-menu"
+                                    class="hidden mt-2 w-full rounded-xl bg-slate-50 dark:bg-slate-800/90 text-[#000000] dark:text-slate-100 border border-slate-200 dark:border-slate-700 py-1.5"
+                                    role="menu" aria-label="Select Language">
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="English">English</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Hausa">Hausa</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Yoruba">Yoruba</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Igbo">Igbo</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="French">French</button></li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -328,7 +356,7 @@
     <!-- Main Content -->
     <main id="main-content">
         <!-- Hero Banner -->
-        <section class="overflow-x-clip bg-white dark:bg-slate-950 pt-7 sm:pt-8 lg:pt-9 pb-8 sm:pb-12"
+        <section class="overflow-x-clip bg-white dark:bg-slate-950 pt-6 sm:pt-7 lg:pt-9 pb-6 sm:pb-7 lg:pb-12"
             aria-labelledby="verve-debit-hero-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
                 <div class="relative">
@@ -390,7 +418,7 @@
         </section>
 
         <!-- Card Features -->
-        <section class="bg-white dark:bg-slate-950 py-6 sm:py-10" aria-labelledby="features-heading">
+        <section class="bg-white dark:bg-slate-950 py-6 sm:py-7 lg:py-10" aria-labelledby="features-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
                 <h2 id="features-heading" data-aos="fade-up"
                     class="font-manrope font-bold text-[24px] sm:text-[28px] lg:text-[32px] leading-[1.2] tracking-[-0.02em] text-[#17183F] dark:text-white mb-6 sm:mb-7">
@@ -467,7 +495,7 @@
         </section>
 
         <!-- Ready to Bank CTA Banner -->
-        <section class="bg-white dark:bg-slate-950 pt-6 sm:pt-10 pb-0 overflow-hidden" aria-labelledby="ready-to-bank-heading">
+        <section class="bg-white dark:bg-slate-950 pt-6 sm:pt-7 pb-0 overflow-hidden lg:pt-10 lg:pb-0" aria-labelledby="ready-to-bank-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10" data-aos="fade-up">
                 <div class="relative pt-4 sm:pt-5 pb-7 sm:pb-9 lg:pb-11">
                     <div
@@ -904,6 +932,86 @@
                     sitemapPanel.inert = !willOpen;
                     if (sitemapChevron) sitemapChevron.classList.toggle('rotate-180', willOpen);
                 });
+            }
+        
+            // Mobile dropdown: Read aloud, Dark mode label sync & Select Language
+            const mobileReadBtn = document.getElementById('mobile-read-aloud-btn');
+            const desktopReadBtn = document.getElementById('read-aloud-btn');
+            if (mobileReadBtn && desktopReadBtn) {
+                const syncReadState = () => {
+                    mobileReadBtn.setAttribute('aria-pressed', desktopReadBtn.getAttribute('aria-pressed') || 'false');
+                };
+                syncReadState();
+                new MutationObserver(syncReadState).observe(desktopReadBtn, { attributes: true, attributeFilter: ['aria-pressed'] });
+                mobileReadBtn.addEventListener('click', () => desktopReadBtn.click());
+            }
+
+            const mobileDarkBtnEl = document.getElementById('mobile-dark-mode-btn');
+            const mobileDarkLabelEl = document.getElementById('mobile-dark-mode-label');
+            if (mobileDarkBtnEl || mobileDarkLabelEl) {
+                const syncMobileDark = () => {
+                    const isDarkNow = document.documentElement.classList.contains('dark');
+                    if (mobileDarkBtnEl) mobileDarkBtnEl.setAttribute('aria-pressed', String(isDarkNow));
+                    if (mobileDarkLabelEl) mobileDarkLabelEl.textContent = isDarkNow ? 'Light mode' : 'Dark mode';
+                };
+                syncMobileDark();
+                new MutationObserver(syncMobileDark).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+            }
+
+            const mobileLangBtn = document.getElementById('mobile-language-btn');
+            const mobileLangMenu = document.getElementById('mobile-language-menu');
+            const mobileLangLabel = document.getElementById('mobile-language-label');
+            const mobileLangChevron = document.getElementById('mobile-language-chevron');
+            const desktopLangLabel = document.getElementById('language-label');
+
+            function closeMobileLangMenu() {
+                if (!mobileLangMenu || mobileLangMenu.classList.contains('hidden')) return;
+                mobileLangMenu.classList.add('hidden');
+                if (mobileLangBtn) mobileLangBtn.setAttribute('aria-expanded', 'false');
+                if (mobileLangChevron) mobileLangChevron.classList.remove('rotate-180');
+            }
+
+            if (mobileLangBtn && mobileLangMenu) {
+                mobileLangBtn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    const isHidden = mobileLangMenu.classList.contains('hidden');
+                    mobileLangMenu.classList.toggle('hidden', !isHidden);
+                    this.setAttribute('aria-expanded', String(isHidden));
+                    if (mobileLangChevron) mobileLangChevron.classList.toggle('rotate-180', isHidden);
+                });
+
+                document.querySelectorAll('.mobile-lang-option').forEach((opt) => {
+                    opt.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const chosen = this.dataset.lang || 'Select Language';
+                        if (mobileLangLabel) mobileLangLabel.textContent = chosen;
+                        if (desktopLangLabel) desktopLangLabel.textContent = chosen;
+                        closeMobileLangMenu();
+                    });
+                });
+
+                document.querySelectorAll('.lang-option').forEach((opt) => {
+                    opt.addEventListener('click', function () {
+                        if (mobileLangLabel) mobileLangLabel.textContent = this.dataset.lang || 'Select Language';
+                    });
+                });
+
+                document.addEventListener('click', function (e) {
+                    if (!mobileLangMenu.classList.contains('hidden') && !mobileLangMenu.contains(e.target) && !mobileLangBtn.contains(e.target)) {
+                        closeMobileLangMenu();
+                    }
+                });
+
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape') closeMobileLangMenu();
+                });
+
+                const mobileDrawerEl = document.getElementById('mobile-menu');
+                if (mobileDrawerEl) {
+                    new MutationObserver(() => {
+                        if (mobileDrawerEl.classList.contains('hidden')) closeMobileLangMenu();
+                    }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
+                }
             }
         })();
     </script>
