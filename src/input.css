@@ -1,0 +1,340 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-figtree: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-manrope: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-brand: #1E0089;
+  --color-brand-hover: #16006B;
+  --color-brand-deep: #130059;
+  --color-accent-cyan: #20D5D5;
+  --color-accent-cyan-hover: #19BEBE;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 8rem;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .theme-switching *,
+  .theme-switching *::before,
+  .theme-switching *::after {
+    transition: none !important;
+  }
+}
+
+@media (min-width: 64rem) {
+  .bank-your-way-banner {
+    height: 619.2343139648438px;
+  }
+}
+
+/* Calculator Tab Indicator & Panel Transition (better-motion & better-accessibility) */
+.calc-tab-indicator {
+  transform: translateX(0);
+}
+
+[data-active-tab="zakat"] .calc-tab-indicator {
+  transform: translateX(100%);
+}
+
+[dir="rtl"] [data-active-tab="zakat"] .calc-tab-indicator {
+  transform: translateX(-100%);
+}
+
+.calc-panel {
+  opacity: 1;
+  transition: opacity 150ms ease-out;
+}
+
+.calc-panel[data-entering="true"] {
+  opacity: 0;
+}
+
+/* About Us Hero Tab Indicator & Panel Transition (better-motion & better-accessibility) */
+.about-tab-indicator {
+  transform: translateX(var(--tab-x, 6px));
+  width: var(--tab-w, 0px);
+}
+
+[data-ready="false"] .about-tab-indicator {
+  transition: none !important;
+}
+
+.about-tab-panel {
+  opacity: 1;
+  transition: opacity 150ms ease-out;
+}
+
+.about-tab-panel[data-entering="true"] {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .calc-tab-indicator {
+    transition: transform 400ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .about-tab-indicator {
+    transition:
+      transform 400ms cubic-bezier(0.2, 0, 0, 1),
+      width 400ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .calc-panel,
+  .about-tab-panel {
+    transform: translateY(0);
+    transition:
+      opacity 150ms ease-out,
+      transform 150ms ease-out;
+  }
+
+  .calc-panel[data-entering="true"],
+  .about-tab-panel[data-entering="true"] {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* FAQ Accordion Motion (better-motion & better-accessibility) */
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: opacity 150ms ease-out;
+}
+
+.faq-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.faq-panel-inner {
+  overflow: hidden;
+}
+
+.faq-icon-layer {
+  grid-area: 1 / 1;
+  transition: opacity 300ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.faq-icon-plus {
+  opacity: 1;
+}
+
+.faq-icon-minus {
+  opacity: 0;
+}
+
+.faq-toggle-btn[aria-expanded="true"] .faq-icon-plus {
+  opacity: 0;
+}
+
+.faq-toggle-btn[aria-expanded="true"] .faq-icon-minus {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-panel {
+    filter: blur(4px);
+    transition:
+      grid-template-rows 150ms ease-out,
+      opacity 150ms ease-out,
+      filter 150ms ease-out;
+  }
+
+  .faq-panel[data-open="true"] {
+    filter: blur(0px);
+    transition:
+      grid-template-rows 300ms cubic-bezier(0.2, 0, 0, 1),
+      opacity 300ms cubic-bezier(0.2, 0, 0, 1),
+      filter 300ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .faq-panel-inner {
+    transform: translateY(-12px);
+    transition: transform 150ms ease-out;
+  }
+
+  .faq-panel[data-open="true"] .faq-panel-inner {
+    transform: translateY(0);
+    transition: transform 300ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .faq-icon-layer {
+    transition:
+      opacity 300ms cubic-bezier(0.2, 0, 0, 1),
+      filter 300ms cubic-bezier(0.2, 0, 0, 1),
+      scale 300ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .faq-icon-plus {
+    scale: 1;
+    filter: blur(0px);
+  }
+
+  .faq-icon-minus {
+    scale: 0.25;
+    filter: blur(4px);
+  }
+
+  .faq-toggle-btn[aria-expanded="true"] .faq-icon-plus {
+    scale: 0.25;
+    filter: blur(4px);
+  }
+
+  .faq-toggle-btn[aria-expanded="true"] .faq-icon-minus {
+    scale: 1;
+    filter: blur(0px);
+  }
+}
+
+/* AOS Scroll Entrances (better-motion: 12px translateY, 4px blur, 300ms ease-out, reduced-motion safe) */
+[data-aos="fade-up"][data-aos="fade-up"] {
+  opacity: 0;
+  transform: none;
+  transition-property: opacity;
+}
+
+[data-aos="fade-up"][data-aos="fade-up"].aos-animate {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-aos="fade-up"][data-aos="fade-up"] {
+    transform: translateY(12px);
+    filter: blur(4px);
+    transition-property: opacity, transform, filter;
+  }
+
+  [data-aos="fade-up"][data-aos="fade-up"].aos-animate {
+    transform: translateY(0);
+    filter: blur(0px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-aos][data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+  }
+}
+
+/* Search Inputs: prevent inner focus outline and autofill two-tone background inside pills */
+#header-search-input,
+#header-search-input:focus,
+#header-search-input:focus-visible,
+#search-page-input,
+#search-page-input:focus,
+#search-page-input:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+
+#header-search-input:-webkit-autofill,
+#header-search-input:-webkit-autofill:hover,
+#header-search-input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #F4F6FA inset !important;
+  box-shadow: 0 0 0 1000px #F4F6FA inset !important;
+  -webkit-text-fill-color: #0D1321 !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.dark #header-search-input:-webkit-autofill,
+.dark #header-search-input:-webkit-autofill:hover,
+.dark #header-search-input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #1e293b inset !important;
+  box-shadow: 0 0 0 1000px #1e293b inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+#search-page-input:-webkit-autofill,
+#search-page-input:-webkit-autofill:hover,
+#search-page-input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  box-shadow: 0 0 0 1000px #ffffff inset !important;
+  -webkit-text-fill-color: #0D1321 !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.dark #search-page-input:-webkit-autofill,
+.dark #search-page-input:-webkit-autofill:hover,
+.dark #search-page-input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #0f172a inset !important;
+  box-shadow: 0 0 0 1000px #0f172a inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+/* Team Member Card Modal Motion (better-motion & better-accessibility) */
+.team-modal-backdrop {
+  opacity: 0;
+  transition: opacity 150ms ease-out;
+}
+
+.team-modal-backdrop[data-open="true"] {
+  opacity: 1;
+  transition: opacity 250ms ease-out;
+}
+
+.team-modal-card {
+  opacity: 0;
+  transform-origin: center;
+  transition: opacity 150ms ease-out;
+}
+
+.team-modal-backdrop[data-open="true"] .team-modal-card {
+  opacity: 1;
+  transition: opacity 350ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .team-modal-card {
+    scale: 0.98;
+    translate: 0 12px;
+    filter: blur(4px);
+    transition:
+      opacity 150ms ease-out,
+      scale 150ms ease-out,
+      translate 150ms ease-out,
+      filter 150ms ease-out;
+  }
+
+  .team-modal-backdrop[data-open="true"] .team-modal-card {
+    scale: 1;
+    translate: 0 0;
+    filter: blur(0px);
+    transition:
+      opacity 350ms cubic-bezier(0.2, 0, 0, 1),
+      scale 350ms cubic-bezier(0.2, 0, 0, 1),
+      translate 350ms cubic-bezier(0.2, 0, 0, 1),
+      filter 350ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .team-modal-backdrop[data-closing="true"] .team-modal-card {
+    opacity: 0;
+    scale: 0.99;
+    translate: 0 -12px;
+    filter: blur(4px);
+  }
+}

@@ -1,0 +1,1896 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy, Cookie Policy &amp; Terms — LOTUS Bank | Ethical, Non-Interest Banking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="node_modules/aos/dist/aos.css">
+    <link rel="stylesheet" href="dist/output.css">
+</head>
+
+<body class="font-figtree bg-white text-[#000000] dark:bg-slate-950 dark:text-slate-100 antialiased">
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-white focus:text-brand focus:px-4 focus:py-2 focus:rounded-md focus:font-semibold focus:shadow-lg focus:outline-2 focus:outline-offset-2 focus:outline-accent-cyan">
+        Skip to content
+    </a>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 w-full">
+        <!-- Top Utility Bar -->
+        <div class="bg-brand text-white">
+            <div
+                class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 py-2.5 sm:py-3.5 md:py-4 lg:py-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5 md:gap-3 lg:gap-6">
+                <p
+                    class="font-figtree text-[11px] sm:text-[13px] font-normal tracking-wide text-white/95 text-center lg:text-start">
+                    Ethical, non-interest banking. Licensed by the Central Bank of Nigeria.
+                </p>
+
+                <div class="hidden md:flex items-center justify-between lg:justify-end w-full lg:w-auto gap-4 lg:gap-6 font-figtree text-[12px] font-medium">
+                    <!-- Read aloud -->
+                    <button type="button" id="read-aloud-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-pressed="false">
+                        <i data-iconsax="volume-high" data-type="linear" class="w-4 h-4 shrink-0"
+                            aria-hidden="true"></i>
+                        <span class="whitespace-nowrap">Read aloud</span>
+                    </button>
+
+                    <!-- Dark mode -->
+                    <button type="button" id="dark-mode-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-pressed="false">
+                        <i data-iconsax="moon" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                        <span id="dark-mode-label" class="whitespace-nowrap">Dark mode</span>
+                    </button>
+
+                    <!-- Search -->
+                    <button type="button" id="search-toggle-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-expanded="false" aria-controls="header-search-modal">
+                        <!-- fi-rs-search -->
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                        <span class="whitespace-nowrap">Search</span>
+                    </button>
+
+                    <!-- Select Language -->
+                    <div class="relative">
+                        <button type="button" id="language-btn"
+                            class="inline-flex items-center gap-2 border border-white/60 hover:border-white rounded-full px-4 py-2.5 text-[12px] font-medium text-white transition-[border-color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="language-menu">
+                            <span id="language-label" class="whitespace-nowrap">Select Language</span>
+                            <i data-iconsax="arrow-down" data-type="linear" id="language-chevron"
+                                class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150"
+                                aria-hidden="true"></i>
+                        </button>
+
+                        <ul id="language-menu"
+                            class="hidden absolute right-0 mt-2 w-40 max-h-64 overflow-y-auto overscroll-contain rounded-xl bg-white dark:bg-slate-900 text-[#000000] dark:text-slate-100 shadow-lg ring-1 ring-black/10 dark:ring-white/10 py-1.5 z-50"
+                            role="menu">
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="English">English</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Hausa">Hausa</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Yoruba">Yoruba</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Igbo">Igbo</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="French">French</button></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Search Modal (Mobile & Desktop) -->
+        <div id="header-search-modal"
+            class="hidden [&:not(.hidden)]:flex fixed inset-0 z-[90] items-start justify-center pt-16 sm:pt-24 px-4 pb-6 bg-[#0D1321]/65 backdrop-blur-xs overflow-y-auto overscroll-contain"
+            role="dialog" aria-modal="true" aria-labelledby="header-search-modal-title">
+            <div
+                class="w-full max-w-[620px] rounded-[20px] sm:rounded-[24px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-5 sm:p-6 text-[#0D1321] dark:text-white">
+                <div class="flex items-center justify-between gap-3 mb-4">
+                    <h2 id="header-search-modal-title"
+                        class="font-manrope font-bold text-[17px] sm:text-[18px] text-[#0D1321] dark:text-white">
+                        Search LOTUS Bank
+                    </h2>
+                    <button type="button" id="search-close-btn"
+                        class="w-9 h-9 rounded-full inline-flex items-center justify-center text-[#687588] hover:text-[#0D1321] dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                        aria-label="Close search">
+                        <i data-iconsax="add" data-type="linear" class="w-5 h-5 rotate-45" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <form action="search.html" method="get"
+                    class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5" role="search">
+                    <div
+                        class="flex-1 flex items-center gap-2.5 rounded-[14px] sm:rounded-full bg-[#F4F6FA] dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 px-3.5 min-h-[44px] focus-within:border-[#1E0089] dark:focus-within:border-[#20D5D5] transition-colors">
+                        <svg class="w-4 h-4 text-[#687588] dark:text-slate-400 shrink-0" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                        <label for="header-search-input" class="sr-only">Search LOTUS Bank</label>
+                        <input type="search" id="header-search-input" name="q" autocomplete="off"
+                            placeholder="Products, branches, open roles, FAQs..."
+                            class="w-full bg-transparent border-0 outline-none ring-0 text-base sm:text-[14px] text-[#0D1321] dark:text-white placeholder:text-[#687588] dark:placeholder:text-slate-400 focus:outline-none focus-visible:outline-none [&::-webkit-search-cancel-button]:hidden py-2">
+                    </div>
+                    <button type="submit"
+                        class="min-h-[44px] inline-flex items-center justify-center rounded-[14px] sm:rounded-full bg-[#1E0089] hover:bg-[#16006B] text-white font-figtree font-semibold text-[13.5px] px-6 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                        Search
+                    </button>
+                </form>
+
+                <div
+                    class="mt-4 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <span class="font-figtree text-[11.5px] text-[#687588] dark:text-slate-400 me-1">Quick
+                            links:</span>
+                        <a href="search.html?q=Zakat"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Zakat</a>
+                        <a href="career-open-roles.html"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Open
+                            roles</a>
+                        <a href="resources.html"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Forms</a>
+                        <a href="contact.html#locate-us"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Branches</a>
+                    </div>
+                    <a href="search.html"
+                        class="font-figtree text-[12px] font-semibold text-[#1E0089] dark:text-[#20D5D5] hover:underline">
+                        All search results &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navbar -->
+        <nav class="relative bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 shadow-xs"
+            aria-label="Main navigation">
+            <div
+                class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 min-h-16 sm:min-h-20 py-2.5 sm:py-3 flex items-center justify-between gap-4 sm:gap-6">
+                <!-- Logo -->
+                <a href="index.html"
+                    class="flex items-center shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+                    aria-label="LOTUS Bank Home">
+                    <img src="images/LOTUS Bank.svg" alt="LOTUS Bank" class="h-8 sm:h-10 w-auto dark:hidden">
+                    <img src="images/darklogo.svg" alt="LOTUS Bank" class="hidden dark:block h-8 sm:h-10 w-auto">
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <ul
+                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] font-semibold text-[#000000] dark:text-slate-100">
+                    <li class="relative">
+                        <button type="button" id="products-btn"
+                            class="inline-flex items-center gap-1.5 text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="products-menu">
+                            <span>Products</span>
+                            <i data-iconsax="arrow-down" data-type="linear" id="products-chevron"
+                                class="w-3.5 h-3.5 text-[#000000] dark:text-slate-300 motion-safe:transition-transform duration-150"
+                                aria-hidden="true"></i>
+                        </button>
+
+                        <!-- Products Dropdown -->
+                        <div id="products-menu"
+                            class="hidden absolute left-0 mt-2 w-60 max-h-80 overflow-y-auto overscroll-contain rounded-xl bg-white dark:bg-slate-900 shadow-xl ring-1 ring-black/8 dark:ring-white/10 py-2 z-50"
+                            role="menu">
+                            <a href="products.html"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">All Products</a>
+                            <a href="products.html#personal"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Personal Banking</a>
+                            <a href="products.html#corporate"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Corporate Banking</a>
+                            <a href="products.html#sme"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">SME Banking</a>
+                            <a href="product-digital.html"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Digital Banking</a>
+                            <a href="products.html#islamic"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Islamic Banking</a>
+                        </div>
+                    </li>
+                    <li><a href="about.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">About
+                            us</a></li>
+                    <li><a href="news.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">News</a>
+                    </li>
+                    <li><a href="careers.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Careers</a>
+                    </li>
+                    <li><a href="resources.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Resources</a>
+                    </li>
+                    <li><a href="contact.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Customer
+                            support</a></li>
+                </ul>
+
+                <!-- Right CTA & Mobile Controls -->
+                <div class="flex items-center gap-3">
+                    <a href="#"
+                        class="hidden sm:inline-flex items-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-[13px] font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-sm shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                        <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                        <span class="whitespace-nowrap">Internet Banking</span>
+                        <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
+                            aria-hidden="true"></i>
+                    </a>
+
+                    <button type="button" id="mobile-header-search-btn"
+                        class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-slate-200 dark:border-slate-700 text-[#17183F] dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                        aria-expanded="false" aria-controls="header-search-modal" aria-label="Search">
+                        <!-- fi-rs-search -->
+                        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                    </button>
+
+                    <button type="button" id="mobile-menu-btn"
+                        class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-brand hover:bg-brand-hover text-white transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                        aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+                        <i data-iconsax="hamberger-menu" data-type="linear" id="mobile-menu-open-icon" class="w-5 h-5"
+                            aria-hidden="true"></i>
+                        <i data-iconsax="add" data-type="linear" id="mobile-menu-close-icon"
+                            class="w-5 h-5 rotate-45 hidden" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Drawer -->
+            <div id="mobile-menu"
+                class="hidden lg:hidden absolute left-0 right-0 top-full z-40 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl max-h-[75dvh] overflow-y-auto overscroll-contain">
+                <div class="max-w-[1340px] mx-auto px-4 sm:px-6 py-4 space-y-3">
+                    <ul class="space-y-1 font-figtree text-sm font-semibold text-[#000000] dark:text-slate-100">
+                        <li>
+                            <button type="button" id="mobile-products-btn"
+                                class="w-full flex items-center justify-between py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-brand cursor-pointer"
+                                aria-expanded="false" aria-controls="mobile-products-menu">
+                                <span>Products</span>
+                                <i data-iconsax="arrow-down" data-type="linear" id="mobile-products-chevron"
+                                    class="w-4 h-4 text-[#000000] dark:text-slate-300 motion-safe:transition-transform duration-150"
+                                    aria-hidden="true"></i>
+                            </button>
+                            <ul id="mobile-products-menu"
+                                class="hidden ps-4 space-y-1 pb-2 font-medium text-slate-700 dark:text-slate-300">
+                                <li><a href="products.html"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">All
+                                        Products</a></li>
+                                <li><a href="products.html#personal"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Personal
+                                        Banking</a></li>
+                                <li><a href="products.html#corporate"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Corporate
+                                        Banking</a></li>
+                                <li><a href="products.html#sme"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">SME
+                                        Banking</a></li>
+                                <li><a href="product-digital.html"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Digital
+                                        Banking</a></li>
+                                <li><a href="products.html#islamic"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Islamic
+                                        Banking</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="about.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">About
+                                us</a></li>
+                        <li><a href="news.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">News</a>
+                        </li>
+                        <li><a href="careers.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Careers</a>
+                        </li>
+                        <li><a href="resources.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Resources</a>
+                        </li>
+                        <li><a href="contact.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Customer
+                                support</a></li>
+                    </ul>
+
+                    <div
+                        class="md:hidden pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                        <a href="#"
+                            class="sm:hidden w-full inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-sm font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96]">
+                            <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                            <span>Internet Banking</span>
+                            <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
+                                aria-hidden="true"></i>
+                        </a>
+
+                        <div
+                            class="md:hidden flex flex-wrap items-center gap-6 text-xs font-medium text-slate-700 dark:text-slate-300 w-full pt-1">
+                            <button type="button" id="mobile-dark-mode-btn"
+                                class="inline-flex items-center gap-1.5 py-1.5 cursor-pointer">
+                                <i data-iconsax="moon" data-type="linear" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                                <span>Dark mode</span>
+                            </button>
+                            <button type="button" id="mobile-search-btn"
+                                class="inline-flex items-center gap-1.5 py-1.5 cursor-pointer">
+                                <!-- fi-rs-search -->
+                                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                                </svg>
+                                <span>Search</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Legal Hero Banner -->
+        <section class="overflow-x-clip bg-white dark:bg-slate-950 pt-7 sm:pt-8 lg:pt-9 pb-6 sm:pb-10" aria-labelledby="legal-hero-heading">
+            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="relative">
+                    <div
+                    class="relative z-10 overflow-hidden rounded-[20px] sm:rounded-[24px] min-h-[340px] sm:min-h-[400px] lg:min-h-[430px] bg-[#1E0089] flex flex-col justify-between">
+                    <!-- Background Image -->
+                    <img src="images/about-hero-team.png"
+                        alt="LOTUS Bank team collaborating together"
+                        class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]">
+                    <!-- Contrast Scrim -->
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#1E0089]/45 via-[#1E0089]/20 to-transparent pointer-events-none"
+                        aria-hidden="true"></div>
+
+                    <!-- Hero Card Content -->
+                    <div
+                        class="relative z-10 flex-1 flex flex-col justify-between px-6 py-7 sm:px-10 sm:py-9 lg:px-12 lg:py-10">
+                        <div>
+                            <!-- Breadcrumb -->
+                            <nav aria-label="Breadcrumb" data-aos="fade-up"
+                                class="font-figtree text-[12px] font-medium text-white/85 flex items-center gap-2">
+                                <a href="index.html"
+                                    class="underline underline-offset-4 decoration-white/80 hover:text-white transition-colors rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Home</a>
+                                <span aria-hidden="true" class="text-white/60">/</span>
+                                <span id="legal-breadcrumb" aria-current="page" class="text-white/95">Privacy &amp;
+                                    Cookie Policy</span>
+                            </nav>
+
+                            <!-- Eyebrow -->
+                            <p data-aos="fade-up"
+                                class="mt-6 sm:mt-8 font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-3">
+                                LEGAL
+                            </p>
+
+                            <!-- Headline -->
+                            <h1 id="legal-hero-heading" data-aos="fade-up" data-aos-delay="100"
+                                class="font-manrope font-bold text-white text-[30px] sm:text-[44px] lg:text-[54px] leading-[1.1] tracking-[-0.03em] text-balance max-w-[700px] mb-4">
+                                LOTUS Bank Privacy &amp;<br class="hidden sm:inline">
+                                Cookie Policy
+                            </h1>
+
+                            <!-- Subtitle -->
+                            <p data-aos="fade-up" data-aos-delay="200"
+                                class="font-figtree font-normal text-[14px] sm:text-[15px] leading-[1.6] text-white/90 text-pretty max-w-[480px]">
+                                How LOTUS Bank collects, uses, shares and protects your personal information, and how we
+                                use cookies on this website.
+                            </p>
+                        </div>
+
+                        <!-- Bottom 3-Tab Pill Switcher -->
+                        <div class="mt-8 sm:mt-10 max-w-full overflow-x-auto no-scrollbar" data-aos="fade-up" data-aos-delay="300">
+                            <div id="legal-tablist" data-active-tab="privacy" data-ready="false"
+                                class="relative inline-flex items-center bg-white rounded-full p-1.5 shadow-md whitespace-nowrap"
+                                role="tablist" aria-label="Legal documents">
+                                <span
+                                    class="about-tab-indicator pointer-events-none absolute top-1.5 bottom-1.5 left-0 rounded-full bg-[#1E0089] shadow-xs"
+                                    aria-hidden="true"></span>
+                                <button type="button" id="tab-privacy" role="tab" aria-selected="true"
+                                    aria-controls="panel-privacy" tabindex="0"
+                                    class="relative z-10 rounded-full font-figtree font-semibold text-[11.5px] sm:text-[13px] px-3.5 sm:px-5 py-2 sm:py-2.5 text-white whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                    Privacy Policy
+                                </button>
+                                <button type="button" id="tab-cookies" role="tab" aria-selected="false"
+                                    aria-controls="panel-cookies" tabindex="-1"
+                                    class="relative z-10 rounded-full font-figtree font-medium text-[11.5px] sm:text-[13px] px-3.5 sm:px-5 py-2 sm:py-2.5 text-[#17183F] hover:text-[#1E0089] whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                                    Cookie Policy
+                                </button>
+                                <button type="button" id="tab-terms" role="tab" aria-selected="false"
+                                    aria-controls="panel-terms" tabindex="-1"
+                                    class="relative z-10 rounded-full font-figtree font-medium text-[11.5px] sm:text-[13px] px-3.5 sm:px-5 py-2 sm:py-2.5 text-[#17183F] hover:text-[#1E0089] whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                                    Terms &amp; Conditions
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    <img src="images/shapes.svg" alt="" aria-hidden="true"
+                        class="pointer-events-none select-none absolute -top-[15px] -right-[16px] sm:-top-[20px] sm:-right-[24px] lg:-top-[24px] lg:-right-[40px] min-[1360px]:-top-[26px] min-[1360px]:-right-[60px] min-[1400px]:-top-[28px] min-[1400px]:-right-[68px] z-0 w-[96px] sm:w-[128px] lg:w-[154px] min-[1360px]:w-[168px] min-[1400px]:w-[172px] h-auto">
+                </div>
+            </div>
+        </section>
+
+        <div data-aos="fade-up">
+        <!-- Panel 1: Privacy Policy -->
+        <div id="panel-privacy" role="tabpanel" aria-labelledby="tab-privacy" class="about-tab-panel">
+            <section class="bg-white dark:bg-slate-950 py-8 sm:py-12 lg:py-16">
+                <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 space-y-8 sm:space-y-10">
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Introduction
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>The Privacy Notice of LOTUS Bank Limited (&ldquo;LOTUS Bank&rdquo;) incorporated in
+                                Nigeria and whose registered office is at 30A, Adetokunbo Ademola Street, Victoria
+                                Island, Lagos, Nigeria.</p>
+                            <p>At LOTUS Bank Limited (hereinafter referred to as &ldquo;LOTUS Bank&rdquo;), we take your
+                                privacy seriously and are committed to treating your personal information as
+                                confidential while ensuring the highest level of security in compliance with relevant
+                                data protection laws at all points of your interaction with us.</p>
+                            <p>This Privacy Notice describes what personal information we collect, how this information
+                                will be used, shared, and protected when you visit this website and make use of our
+                                services. It also states your rights as a data subject.</p>
+                            <p>The Privacy Notice (together with our Terms and Conditions) sets out the basis on which
+                                your personal data will be processed by us. Please read the following carefully to
+                                understand our practices regarding the handling of your personal data.</p>
+                            <p>By continuing to visit our website (<a href="https://www.lotusbank.com" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-[#1E0089] dark:text-[#20D5D5] underline">www.lotusbank.com</a>) and
+                                all other LOTUS Bank customer touchpoints, you accept and consent to the practices
+                                described in this policy.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Information we collect and use
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-4">
+                            <p>Your personal information we collect may include Personal Identifiable Information (name,
+                                email address, username, phone number etc) and any other information required to enable
+                                you experience a suitable use of our website.</p>
+                            <div>
+                                <p class="mb-2">Your personal information is collected from various sources and at
+                                    different times, which include the following:</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Website visits,</li>
+                                    <li>During account opening and maintenance,</li>
+                                    <li>Filling of request forms,</li>
+                                    <li>While making applications for access to services or enquiries or financial
+                                        statements,</li>
+                                    <li>Interactions with relationship managers,</li>
+                                    <li>Through our third parties</li>
+                                    <li>Subscription for newsletters on our website</li>
+                                    <li>Other written or electronic communications containing personal information.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <p class="mb-2">Leverage True Depth Application Program Interface (API) Data on our
+                                    Mobile Application using:</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Camera module to record video for liveness check during the Know Your Customer
+                                        (KYC) process to aid customer identity verification in line with regulation.</li>
+                                    <li>Camera intrinsic matrix, facial expressions, orientation, head position, and the
+                                        position of the camera to verify video recording liveness.</li>
+                                </ul>
+                            </div>
+                            <p>Video sharing with a third-party service solely to verify identity, after which it is
+                                deleted as required under the applicable laws and regulations.</p>
+                            <p>Third-party service is obligated to protect shared data in accordance with data protection
+                                laws and is not allowed to use data for any form of marketing or venture outside its
+                                agreement with us.</p>
+                            <p>You can opt out of the video capture process at any time.</p>
+                            <div>
+                                <p class="mb-2">We may also use</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Your transactional account history such as account balance, payment records, and
+                                        card usage.</li>
+                                    <li>Information received from third parties such as family, solicitors, friends or
+                                        employers, website/social media pages made public by you, government agencies,
+                                        regulators, supervisory or finance agencies.</li>
+                                </ul>
+                            </div>
+                            <p>We may also collect other information such as video footages of you whenever you use our
+                                ATMs, come into our branches or from phone conversations when you call our contact
+                                centre lines.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Non-personal information collected by us
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            To achieve our goal of providing you with great service, we collect information when you
+                            visit our website, which include information about your computer (or mobile device),
+                            including where available your IP address, operating system and browser type which shows
+                            statistical data about our users&rsquo; browsing actions and patterns, and does not identify
+                            any individual. We use this information to better your experience and improve our services.
+                            We will not disclose your information to any person outside our organization except as
+                            described in this Privacy Notice.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Cookies
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            Cookies are small text files stored on the browser of your computer or mobile device used to
+                            access a website when you visit. They help that website remember information about your
+                            visit, which can both make it easier to visit the site again and make the site more useful
+                            to you. LOTUS Bank uses cookies to improve user experience while on the website. Kindly
+                            refer to our <button type="button" data-switch-legal="cookies"
+                                class="underline text-[#1E0089] dark:text-[#20D5D5] hover:opacity-80 cursor-pointer">cookie
+                                policy</button> for more information on cookies.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Use of personal information
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-4">
+                            <div>
+                                <p class="mb-2">The collection and use of personal data by LOTUS Bank are guided by the
+                                    extant data protection laws, which state that personal data should:</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>be processed fairly, lawfully and in a transparent manner.</li>
+                                    <li>be obtained for a specified and lawful purpose and shall not be processed in any
+                                        manner incompatible with such purposes.</li>
+                                    <li>be adequate, relevant and limited to what is necessary to fulfil the purpose of
+                                        processing.</li>
+                                    <li>be accurate and where necessary, up to date. In the event data is inaccurate,
+                                        steps should be taken to rectify or erase such data.</li>
+                                    <li>Not be kept for longer than necessary for the purpose of processing.</li>
+                                    <li>be processed in accordance with the data subject&rsquo;s rights.</li>
+                                    <li>be kept safe from unauthorized processing, and accidental loss, damage or
+                                        destruction using adequate technical and organizational measures.</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <p class="mb-2">Any personal information provided by you to LOTUS Bank will be used with
+                                    your consent, or when we have another lawful reason. These include:</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Instances where processing of personal data is required for the fulfillment of a
+                                        contractual obligation.</li>
+                                    <li>Instances where processing of personal data is required for compliance with legal
+                                        and/or regulatory requirements.</li>
+                                    <li>Instances where processing is required to protect your vital interest or that of
+                                        any other natural person.</li>
+                                    <li>Instances where processing is required for an activity to be carried in
+                                        significant public interest.</li>
+                                    <li>Instances where processing is required for legitimate interests of LOTUS Bank or
+                                        a third party in so far as this does not conflict with the requirements for the
+                                        protection of your personal data.</li>
+                                </ul>
+                            </div>
+
+                            <p>In the table below we demonstrate why and how we use your personal data as well as
+                                providing the legal reasons on which we rely upon under the Data Protection Legislation.
+                                Your personal information is used in:</p>
+
+                            <!-- Lawful Basis Table -->
+                            <div
+                                class="overflow-x-auto rounded-lg border border-slate-100 dark:border-slate-800 my-4">
+                                <table class="w-full min-w-[600px] text-left border-collapse">
+                                    <thead>
+                                        <tr class="bg-[#1E0089] text-white font-figtree font-semibold text-[12.5px] sm:text-[13px]">
+                                            <th scope="col" class="px-5 py-3.5 w-1/2">Purpose/Activity</th>
+                                            <th scope="col" class="px-5 py-3.5 w-1/2">Lawful basis for the processing of
+                                                personal data</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody
+                                        class="divide-y divide-slate-100 dark:divide-slate-800 bg-white dark:bg-slate-900 font-figtree text-[12.5px] sm:text-[13px] leading-[1.6] text-[#687588] dark:text-slate-300">
+                                        <tr>
+                                            <td class="px-5 py-4 align-top">Provision of services, including opening an
+                                                account with us</td>
+                                            <td class="px-5 py-4 align-top">Performance of a contractual agreement with
+                                                you</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-5 py-4 align-top">Establishing your identity and managing your
+                                                account.</td>
+                                            <td class="px-5 py-4 align-top">
+                                                Performance of a contractual agreement with you<br>
+                                                Consent from you
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-5 py-4 align-top">Updating and enhancing our records</td>
+                                            <td class="px-5 py-4 align-top">Performance of a contractual agreement with
+                                                you</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-5 py-4 align-top">Managing our relationship with you</td>
+                                            <td class="px-5 py-4 align-top">Performance of a contractual agreement with
+                                                you</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-5 py-4 align-top">Identifying and informing you about other
+                                                services</td>
+                                            <td class="px-5 py-4 align-top">Consent from you</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-5 py-4 align-top">Complying with our legal obligations and
+                                                assisting government and law enforcement agencies or regulators</td>
+                                            <td class="px-5 py-4 align-top">
+                                                Compliance with a legal obligation<br>
+                                                Processing in the Public Interest<br>
+                                                Fulfilment of a legitimate interest
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>Updating and enhancing LOTUS Bank&rsquo;s records</li>
+                                <li>Managing our relationship with you</li>
+                                <li>Executing your instructions</li>
+                                <li>Reviewing financing eligibility.</li>
+                                <li>Establishing your identity and assessing our products and services</li>
+                                <li>Pricing and designing our products and services.</li>
+                                <li>Administering our products and services</li>
+                                <li>Identifying and informing you about other products or services that we think may be
+                                    of interest to you.</li>
+                                <li>Managing our risks</li>
+                                <li>Identifying and investigating illegal activities such as fraud.</li>
+                                <li>Contacting you, for example in instances where we suspect fraud on your account or
+                                    when the need arises to tell you about recent occurrences in the banking sector or
+                                    some event(s) of significance.</li>
+                                <li>Conducting and improving our businesses and your experience with us.</li>
+                                <li>Preventing money laundering and terrorism financing activities.</li>
+                                <li>Complying with legal obligations and assisting government and law enforcement
+                                    agencies or regulators/supervisors.</li>
+                                <li>Processing your job application if you apply for a job with us.</li>
+                            </ul>
+
+                            <p>We may also collect, use and exchange your information in other ways as permitted by law.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Automated Processing
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>We also use automated systems for decision making, for example, to make financing
+                                decisions, to carry out security, fraud and money laundering checks, or to process your
+                                data when you apply for some of our products and services.</p>
+                            <p>This type of processing is carried out under lawful basis, and you can contact us to
+                                request that automated processing be reviewed by a human being if you detect any
+                                inaccuracies in your personal data.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Information we share
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-4">
+                            <p>We may share the information about you and your dealings with us, to the extent permitted
+                                by law, with the following:</p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>LOTUS Bank Branches</li>
+                                <li>Regulators/Supervisors, Government Agencies/courts - it may be necessary by law,
+                                    legal process, litigation, and/or requests from public and governmental authorities
+                                    within or outside your country of residence for LOTUS Bank to disclose your personal
+                                    information. We may also disclose information about you if we determine that for
+                                    purposes of national security, law enforcement, or other issues of public
+                                    importance, disclosure is necessary or appropriate.</li>
+                                <li>External Auditors.</li>
+                                <li>LOTUS Bank&rsquo;s Staff.</li>
+                                <li>Financial Agencies.</li>
+                                <li>Correspondent banks.</li>
+                                <li>Credit Risk Agencies.</li>
+                                <li>LOTUS Bank&rsquo;s strategic partners/service providers - for the purpose of
+                                    improving and providing our products and services to you, verify identity, after
+                                    which it is deleted as required under applicable laws and regulations. Your personal
+                                    information will not be shared with third parties for their marketing purposes.</li>
+                            </ul>
+                            <p>We may also disclose information about you if we determine that disclosure is reasonably
+                                necessary to enforce our terms and conditions or protect our operations or users.
+                                Additionally, in the event of a reorganization, merger, or sale we may transfer all
+                                personal information we collect to the relevant third party.</p>
+                            <p>Information about our customers and their usage of our website is not shared with third
+                                parties for their marketing purposes. We do not disclose any information about any
+                                user&rsquo;s usage of our web site except in specific cases, and we do not share
+                                information with any unaffiliated third parties for marketing purposes unless you
+                                expressly give us permission to do so.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            How we protect your information
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>We take appropriate technical and organizational measures to prevent loss, unauthorized
+                                access, misuse, modification or disclosure of information under our control. This may
+                                include the use of encryption, access controls and other forms of security to ensure
+                                that your data is protected. We require all parties including our staff and third-parties
+                                processing data on our behalf to comply with relevant policies and guidelines to ensure
+                                that information is protected in use, when stored and during transmission.<br>
+                                Your personal information with us remains secure because:</p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>We strictly ensure the use of security measures and technologies to prevent fraud and
+                                    intrusion with our related parties.</li>
+                                <li>Ensure Security controls and processes are regularly updated to meet industry
+                                    standards and beyond at related parties.</li>
+                                <li>Our employees are trained to respect the confidentiality of any personal information
+                                    held by us.</li>
+                            </ul>
+                            <p>Where we have provided you (or where you have chosen) a password which grants you access
+                                to specific areas on our site, you are responsible for keeping this password
+                                confidential. We request that you do not share your password or other authentication
+                                details (e.g., token generated codes) with anyone.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Where we store your Information
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            All Personal Information you provide to us is stored on our secure servers - physical
+                            locations and cloud infrastructure. The data that we collect from you may be transferred to
+                            and stored at a destination outside Nigeria or the European Economic Area (&ldquo;EEA&rdquo;).
+                            Whenever your information is transferred to another location, we will take all necessary
+                            steps to ensure that your data is handled securely and in accordance with this privacy
+                            notice.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            How long we store your information
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>We retain your data for as long as is necessary for the purpose(s) that it was collected.
+                                Storage of your data is also determined by legal, regulatory, administrative or
+                                operational requirements. We only retain information that allows us to comply with legal
+                                and regulatory requests for certain data, meet business and audit requirements, respond
+                                to complaints and queries, or address disputes or claims that may arise.</p>
+                            <p>Data which is not retained is securely destroyed when it is identified that it is no
+                                longer needed for the purposes for which it was collected.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Your rights
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>Your rights include:</p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>The right to access your personal information held by us.</li>
+                                <li>The right to rectify inaccurate or incomplete information.</li>
+                                <li>The right to withdraw consent for processing in cases where consent had previously
+                                    been given.</li>
+                                <li>The right to restrict or object to the processing of your personal data. We might
+                                    continue to process your data if there are valid legal or operational reasons.</li>
+                            </ul>
+                            <p>You also have the right to:</p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>Request that your personal data be made available to you in a common electronic
+                                    format and/or request that such data be sent to a third party, with the applicable
+                                    cost borne by you.</li>
+                                <li>Request that your information be erased. We might continue to retain such data if
+                                    there are valid legal, regulatory, or operational reasons.</li>
+                            </ul>
+                            <p>To exercise any of your privacy rights, send an email to <a href="mailto:dpo@lotusbank.com"
+                                    class="text-[#1E0089] dark:text-[#20D5D5] font-medium hover:underline">dpo@lotusbank.com</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Maintain accurate information
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>Keeping your account information accurate and up to date is very important. You have
+                                access to your account information, which includes your contact information, account
+                                balances, transactions, and similar information through various means, such as account
+                                statements and Internet Banking.</p>
+                            <p>If you discover any inaccuracies in your personal information, please promptly notify us,
+                                via our branch network or Contact Centre, and provide the required documentary evidence,
+                                to enable us to implement the necessary updates or changes.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Applicability of this privacy policy
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            LOTUS Bank comprises of LOTUS Bank branches in Nigeria nationwide. This privacy policy
+                            applies to all LOTUS Bank branches nationwide.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Third party websites and services
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            LOTUS Bank&rsquo;s websites, products, applications, and services may contain links to
+                            third-party websites, products and services. Our products and services may also use or offer
+                            products or services from third parties.<br>
+                            Information collected by third parties, which may include such things as location data or
+                            contact details is governed by their privacy practices and LOTUS Bank will not be liable for
+                            any breach of confidentiality or privacy of your information on such sites. We encourage you
+                            to learn about the privacy practices of those third parties.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Social medium platforms
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>LOTUS Bank may interact with registered users of various social media platforms,
+                                including Facebook, Twitter, Google+, LinkedIn and Instagram. Please note that any content
+                                you post to such social media platforms (e.g. pictures, information, or opinions), as
+                                well as any personal information that you otherwise make available to users (e.g., your
+                                profile), is subject to the applicable social media platform&rsquo;s terms of use and
+                                privacy policies.</p>
+                            <p>We recommend that you review their terms of use and privacy policies carefully in order
+                                to better understand your rights and obligations about such content.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Social Events
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            LOTUS Bank hosts and sponsors some social and outdoor events which include (but are not
+                            limited to) the Abeokuta Marathon, and so on. Please note that there may be photos and
+                            videos taken while attending or participating in these events and by attending this event you
+                            agree to be photographed or filmed as this forms part of these events. These pictures and
+                            videos may also be posted to our social media platforms and is subject to the applicable
+                            social media platforms terms of use and privacy policy.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Maintaining accurate information
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            Keeping your account information accurate and up to date is very important. You have access
+                            to your account information, which includes your contact information, account balances,
+                            transactions, and similar information through various means, such as account statements, SMS
+                            Banking, Social Media Banking, and Internet Banking. If you discover any inaccuracies in
+                            your personal information, please promptly notify us, via our branch network or Contact
+                            Centre, and provide the required documentary evidence, to enable us to implement the
+                            necessary updates or changes.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Privacy of children
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>LOTUS Bank&rsquo;s Policy contains the following disclosure statement for children:</p>
+                            <p>&ldquo;LOTUS Bank respects the privacy of children. We do not knowingly collect names,
+                                email addresses or any other personally identifiable information from children. We do
+                                not knowingly market to children, nor do we allow children under 18 to open online
+                                accounts.&rdquo;</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Promotional messages
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            LOTUS Bank may sometimes contact you with products or services that we think may be of
+                            interest to you. If you do not want to receive such promotional materials from us, you may
+                            opt-out at any time.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Right to lodge a complaint
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>You have the right to complain to the privacy regulatory body &ldquo;Nigeria Data
+                                Protection Commission (NDPC)&rdquo; at any time if we use your personal information in a
+                                way that is unacceptable under the requirements of the Nigeria Data Protection Act
+                                (NDPA) or if you object to the way in which we use your personal information.</p>
+                            <p>To contact the NDPC, visit their official website at: <a href="https://ndpc.gov.ng/"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="text-[#1E0089] dark:text-[#20D5D5] hover:underline">https://ndpc.gov.ng/</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Privacy policy changes
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            This policy may be revised on an ad-hoc basis to reflect the legal, regulatory, and operating
+                            environment and such revised versions will automatically become applicable to you. We will
+                            post any revisions we make to our Privacy Notice on this page and such revisions become
+                            effective as at the time it is posted. We will notify you when any changes to our privacy
+                            notice have been made. We also encourage you to check this page from time to time for
+                            updates to this policy.
+                        </p>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Contact
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>Questions, comments, and requests regarding this privacy policy are welcomed and should be
+                                addressed to <a href="mailto:dpo@lotusbank.com"
+                                    class="text-[#1E0089] dark:text-[#20D5D5] font-medium hover:underline">dpo@lotusbank.com</a>
+                            </p>
+                            <p>To contact our Data Protection Officer, kindly address your request to &ldquo;The Data
+                                Protection Officer&rdquo; at 30A, Adetokunbo Ademola Street, Victoria Island, Lagos,
+                                Nigeria.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Panel 2: Cookie Policy -->
+        <div id="panel-cookies" role="tabpanel" aria-labelledby="tab-cookies" class="about-tab-panel hidden">
+            <section class="bg-white dark:bg-slate-950 py-8 sm:py-12 lg:py-16">
+                <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 space-y-8 sm:space-y-10">
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Introduction
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>Thank you for visiting our website at <a href="https://www.lotusbank.com" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="underline text-[#1E0089] dark:text-[#20D5D5]">www.lotusbank.com</a><br>
+                                The Privacy Notice of LOTUS Bank Limited (&ldquo;LOTUS Bank&rdquo;) incorporated in
+                                Nigeria and whose registered office is at 30A, Adetokunbo Ademola Street, Victoria
+                                Island, Lagos, Nigeria.</p>
+                            <p>At LOTUS Bank Limited (hereinafter referred to as &ldquo;LOTUS Bank&rdquo;), we take your
+                                privacy seriously and are committed to treating your personal information as
+                                confidential while ensuring the highest level of security in compliance with relevant
+                                data protection laws at all points of your interaction with us.</p>
+                            <p>We obtain consent for the collection of cookies (majorly for analytics purposes) on the
+                                cookie pop-up notification whenever you visit our website for the first time. To know
+                                more about the cookies we collect, and how we use the information collected from your
+                                device, please read the cookie policy.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Cookies
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>Cookies are small text files stored on your computer or mobile devices whenever you visit
+                                a website. Cookies have many uses, such as memorizing your preferences to tailor your
+                                experiences while on our site- or to help us analyse our website traffic.</p>
+                            <p>LOTUS Bank uses cookies to improve your experience while on this site. We would like to
+                                let you know a few things about our cookies:</p>
+                            <p>Some cookies are essential to access certain areas of this site.<br>
+                                We use analytics cookies to help us understand how you use our site to discover what
+                                content is most useful to you.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Why and How We Use Cookies on Our Website
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>We use cookies to improve your online activity session by making navigation easier and
+                                providing important security features.</p>
+                            <p>When You access the Service by or through a mobile device, we may collect certain
+                                information automatically, including, but not limited to, the type of mobile device you
+                                use, Your mobile device&rsquo;s unique ID, the IP address of Your mobile device, Your
+                                mobile operating system, the type of mobile Internet browser you use, unique device
+                                identifiers and other diagnostic data. We may also collect information that your browser
+                                sends whenever you visit our Service or when you access the Service by or through a
+                                mobile device.</p>
+                            <p>We use cookies to track the activity on Our Service and store certain information.</p>
+                            <div>
+                                <p class="mb-2">We use Google Analytics to collect the following types of information
+                                    from users who have JavaScript enabled on their browsers:</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Web browser used &ndash; software manufacturer, and version number</li>
+                                    <li>Operating system</li>
+                                    <li>Screen colours</li>
+                                    <li>JavaScript support</li>
+                                    <li>Flash version</li>
+                                    <li>Screen resolution</li>
+                                    <li>Network location and IP address</li>
+                                    <li>Geographic data</li>
+                                    <li>Hostname</li>
+                                    <li>Connection bandwidth</li>
+                                    <li>Time of visit</li>
+                                    <li>Pages visited and dwell time on these pages</li>
+                                    <li>Referring site; The referring website URL, Search engine query used</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-3">
+                            Cookie Category
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 mb-4">
+                            Some cookies are required to make our website work, but we need your consent to use others.
+                            The cookie categories are:
+                        </p>
+
+                        <div class="overflow-x-auto rounded-lg border border-slate-100 dark:border-slate-800">
+                            <table class="w-full min-w-[600px] text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#1E0089] text-white font-figtree font-semibold text-[12.5px] sm:text-[13px]">
+                                        <th scope="col" class="px-5 py-3.5 w-1/2">Category</th>
+                                        <th scope="col" class="px-5 py-3.5 w-1/2">Description</th>
+                                    </tr>
+                                </thead>
+                                <tbody
+                                    class="divide-y divide-slate-100 dark:divide-slate-800 bg-white dark:bg-slate-900 font-figtree text-[12.5px] sm:text-[13px] leading-[1.6] text-[#687588] dark:text-slate-300">
+                                    <tr>
+                                        <td class="px-5 py-4 align-top">Strictly Necessary</td>
+                                        <td class="px-5 py-4 align-top">These cookies are required to run our website,
+                                            to keep it secure, and to obey regulations that apply to us. These cookies
+                                            are essential even if the customer declines the collection of cookies.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-5 py-4 align-top">Functional</td>
+                                        <td class="px-5 py-4 align-top">These cookies remember your region or country,
+                                            language, accessibility options and your settings.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-5 py-4 align-top">Performance</td>
+                                        <td class="px-5 py-4 align-top">These cookies tell us how customers use our
+                                            website. We study and profile this data to help us improve our products and
+                                            performance.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-5 py-4 align-top">Marketing</td>
+                                        <td class="px-5 py-4 align-top">These cookies help us decide which products,
+                                            services and offers may be relevant for you. We may use this data to tailor
+                                            the ads you see on our own and other websites and apps.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            What are your choices regarding cookies?
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>You can choose to have your computer warn you each time a cookie is collected, or you can
+                                choose to turn off all cookies. Since browsers differ, we recommend that you access the
+                                Help Menu to learn the correct way to modify your cookies.</p>
+                            <p>If you turn your cookies off, some of the features that make your site experience more
+                                efficient may not function properly.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Where can you find more information about cookies
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            You can learn more about cookies at <a href="https://www.allaboutcookies.org/"
+                                target="_blank" rel="noopener noreferrer"
+                                class="underline text-[#1E0089] dark:text-[#20D5D5]">http://www.allaboutcookies.org/</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Panel 3: Terms & Conditions -->
+        <div id="panel-terms" role="tabpanel" aria-labelledby="tab-terms" class="about-tab-panel hidden">
+            <section class="bg-white dark:bg-slate-950 py-8 sm:py-12 lg:py-16">
+                <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 space-y-8 sm:space-y-10">
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Welcome to the LOTUS Bank website.
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>The terms and conditions constitute an agreement between you and LOTUS Bank
+                                (&ldquo;Bank&rdquo;) and govern the use of this website. By using this website, you
+                                agree to be bound by these terms and conditions. You may discontinue access to the
+                                website if you do not agree with the terms and conditions or any portion.</p>
+                            <p>LOTUS Bank reserves the right and discretion to amend the terms and conditions without
+                                prior notice to you, and any amendment made will take effect immediately after it is
+                                published on this website.</p>
+                            <p>We obtain consent for the collection of cookies (majorly for analytics purposes) on the
+                                cookie pop-up notification whenever you visit our website for the first time. To know
+                                more about the cookies we collect and how we use the information collected from your
+                                device, please read the <button type="button" data-switch-legal="cookies"
+                                    class="underline text-[#1E0089] dark:text-[#20D5D5] hover:opacity-80 cursor-pointer">cookie
+                                    policy</button>.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Prohibited Use
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            You agree to use this website only for lawful purposes and in a manner that accords with the
+                            applicable laws and regulations.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Account Opening
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            Account opening via this website shall be subject to KYC requirements, the Bank&rsquo;s
+                            internal processes, and applicable regulations and laws (including its amendments) having
+                            effect within the Federal Republic of Nigeria. You agree that LOTUS Bank is not obliged to
+                            open an account for you based on an application made via this website. The Bank reserves the
+                            right to accept or reject your application notwithstanding the accuracy or otherwise of the
+                            information provided.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Third Party Links/Websites
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            LOTUS Bank shall not be liable for any information, content, or material displayed on
+                            third-party websites that are accessed via links from this website. You agree that you have
+                            the responsibility to read and understand the terms of use and policy of any third-party
+                            website.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Intellectual Property
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            LOTUS Bank reserves the exclusive proprietary rights to this website and its contents
+                            (excluding content owned by third parties). You agree not to use the Bank&rsquo;s copyright,
+                            trademark, or other intellectual property without the express and written consent of the Bank.
+                            The content and materials on this website shall not be modified, reproduced, stored in a
+                            retrieval system, distributed, transmitted, copied, used to create any derivative work or used
+                            to gain any commercial advantage or benefit without the Bank&rsquo;s prior written consent.
+                            Downloadable software shall not be reverse-engineered without the express and written consent
+                            of the Bank.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Disclaimer
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-3.5">
+                            <p>This website is provided on an &ldquo;as is&rdquo; basis without any warranty (be it
+                                express or implied), and LOTUS Bank disclaims any liability including but not limited to
+                                loss of profit, loss of goodwill, direct, indirect, special, consequential, exemplary
+                                damages, and any other damages whatsoever arising/resulting from:</p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>The use of this website and any information provided.</li>
+                                <li>The inability to use this website or any of its functionalities.</li>
+                                <li>The cost of accessing any service provided on this website.</li>
+                                <li>Any link to a third-party website from this website.</li>
+                                <li>Any other issue connected to the use of this website.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Indemnity
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            You irrevocably agree to hold LOTUS Bank, its directors, employees, agents, affiliates,
+                            subsidiaries, harmless and free from any claim or demand resulting or connected with the use
+                            of this website or any service provided via this website.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Termination
+                        </h2>
+                        <p
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300">
+                            LOTUS Bank may, in its absolute discretion, terminate, restrict, or suspend your access to
+                            this website without any recourse or notice to you in the event of a violation of the terms
+                            and conditions or any applicable law/regulation or otherwise.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2
+                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.25] tracking-[-0.02em] text-[#0D1321] dark:text-white mb-4">
+                            Miscellaneous
+                        </h2>
+                        <div
+                            class="font-figtree text-[13.5px] sm:text-[14px] leading-[1.7] text-[#687588] dark:text-slate-300 space-y-2">
+                            <p>This agreement shall be governed by the laws of the Federal Republic of Nigeria, and you
+                                agree to submit to the jurisdiction of the Courts of the Federal Republic of Nigeria.</p>
+                            <p>You agree that no action shall be instituted against the bank in respect of any issue
+                                arising from the use of the website outside a period of ninety (90) days from the date
+                                that the course of action arose, otherwise such a right of action will be deemed to have
+                                been extinguished.</p>
+                            <p>Failure of the Bank to enforce or exercise a right under these terms and conditions shall
+                                not operate as a waiver of such right.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1E0089] text-white font-figtree relative overflow-hidden" aria-label="Site footer">
+        <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 pt-10 sm:pt-16 pb-8 sm:pb-10 relative z-10">
+            <!-- Top Header, Mission Statement & Legal Bar -->
+            <div class="flex flex-col">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-7 mb-7">
+                    <div class="order-2 sm:order-1 flex items-center justify-between sm:justify-start gap-6 sm:gap-8">
+                        <img src="images/footer.svg" alt="LOTUS Bank" class="h-[44px] sm:h-[60px] w-auto dark:hidden">
+                        <img src="images/darklogo2.svg" alt="LOTUS Bank" class="hidden dark:block h-[44px] sm:h-[60px] w-auto">
+                        <img src="images/Vector (1).svg" alt="NIFI Non-Interest Financial Institution"
+                            class="h-[44px] sm:h-[60px] w-auto">
+                    </div>
+
+                    <div class="order-1 sm:order-2 flex justify-center sm:justify-end">
+                        <button type="button" id="sitemap-toggle-btn"
+                            class="inline-flex items-center gap-2 min-h-[44px] px-2 font-figtree text-[14px] sm:text-[15px] font-medium text-white/95 hover:text-white transition-[color,scale] duration-150 ease-out motion-safe:active:scale-[0.97] cursor-pointer rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]"
+                            aria-expanded="false" aria-controls="footer-sitemap">
+                            <span>View Sitemap</span>
+                            <svg id="sitemap-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150 ease-out" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M19.9201 8.9502L13.4001 15.4702C12.6301 16.2402 11.3701 16.2402 10.6001 15.4702L4.08008 8.9502" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mission Statement (below Legal on mobile, above Legal on desktop) -->
+                <p
+                    class="order-3 sm:order-2 font-figtree text-[12px] sm:text-[13px] font-normal leading-[1.65] text-white/85 max-w-[560px] mb-7">
+                    We are committed to deepening financial inclusion and broadening<br class="hidden sm:inline">
+                    the array of non-interest products available to the banked, unbanked, and under-banked population
+                </p>
+
+                <!-- Legal Links (above Mission on mobile, below Mission on desktop) -->
+                <nav aria-label="Legal"
+                    class="order-2 sm:order-3 flex flex-wrap items-center justify-between sm:justify-start gap-4 sm:gap-14 font-figtree text-[12px] sm:text-[13px] font-normal text-white/90 mb-7 sm:mb-0">
+                    <a href="legal.html#privacy"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Privacy
+                        Policy</a>
+                    <a href="legal.html#cookies"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Cookie
+                        Policy</a>
+                    <a href="legal.html#terms"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Terms
+                        of use</a>
+                </nav>
+            </div>
+
+            <!-- Collapsible Sitemap -->
+            <div id="footer-sitemap" class="faq-panel" data-open="false" inert>
+                <div class="faq-panel-inner">
+                    <div class="pt-7 sm:pt-10 pb-2 grid grid-cols-1 lg:grid-cols-[180px_minmax(280px,360px)_1fr] gap-8 lg:gap-10 xl:gap-14">
+                        <!-- Social Links -->
+                        <div class="flex flex-wrap items-start content-start gap-3 lg:max-w-[180px]">
+                            <!-- bxl:facebook -->
+                            <a href="https://www.facebook.com/LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on Facebook"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M13.397 20.997v-8.196h2.765l.411-3.209h-3.176V7.548c0-.926.258-1.56 1.587-1.56h1.684V3.127A22.336 22.336 0 0 0 14.201 3c-2.444 0-4.122 1.492-4.122 4.231v2.355H7.332v3.209h2.753v8.202h3.312z" />
+                                </svg>
+                            </a>
+                            <!-- bi:twitter-x -->
+                            <a href="https://x.com/LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on X"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-4 h-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                            </a>
+                            <!-- akar-icons:instagram-fill -->
+                            <a href="https://www.instagram.com/lotusbankng" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on Instagram"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M7.465 1.066C8.638 1.012 9.012 1 12 1s3.362.013 4.534.066c1.172.053 1.972.24 2.672.511.733.277 1.398.71 1.948 1.27.56.549.992 1.213 1.268 1.947.272.7.458 1.5.512 2.67C22.988 8.639 23 9.013 23 12s-.013 3.362-.066 4.535c-.053 1.17-.24 1.97-.512 2.67a5.396 5.396 0 0 1-1.268 1.949 5.39 5.39 0 0 1-1.948 1.268c-.7.272-1.5.458-2.67.512-1.174.054-1.548.066-4.536.066-2.988 0-3.362-.013-4.535-.066-1.17-.053-1.97-.24-2.67-.512a5.397 5.397 0 0 1-1.949-1.268 5.392 5.392 0 0 1-1.269-1.948c-.271-.7-.457-1.5-.511-2.67C1.012 15.361 1 14.987 1 12s.013-3.362.066-4.534c.053-1.172.24-1.972.511-2.672a5.396 5.396 0 0 1 1.27-1.948 5.392 5.392 0 0 1 1.947-1.269c.7-.271 1.5-.457 2.67-.511Zm8.98 1.98c-1.16-.053-1.508-.064-4.445-.064-2.937 0-3.285.011-4.445.064-1.073.049-1.655.228-2.043.379-.513.2-.88.437-1.265.822a3.412 3.412 0 0 0-.822 1.265c-.151.388-.33.97-.379 2.043-.053 1.16-.064 1.508-.064 4.445 0 2.937.011 3.285.064 4.445.049 1.073.228 1.655.379 2.043.176.477.457.91.822 1.265.355.365.788.646 1.265.822.388.151.97.33 2.043.379 1.16.053 1.507.064 4.445.064 2.938 0 3.285-.011 4.445-.064 1.073-.049 1.655-.228 2.043-.379.513-.2.88-.437 1.265-.822.365-.355.646-.788.822-1.265.151-.388.33-.97.379-2.043.053-1.16.064-1.508.064-4.445 0-2.937-.011-3.285-.064-4.445-.049-1.073-.228-1.655-.379-2.043-.2-.513-.437-.88-.822-1.265a3.413 3.413 0 0 0-1.265-.822c-.388-.151-.97-.33-2.043-.379Zm-5.85 12.345a3.669 3.669 0 0 0 4-5.986 3.67 3.67 0 1 0-4 5.986ZM8.002 8.002a5.654 5.654 0 1 1 7.996 7.996 5.654 5.654 0 0 1-7.996-7.996Zm10.906-.814a1.337 1.337 0 1 0-1.89-1.89 1.337 1.337 0 0 0 1.89 1.89Z" />
+                                </svg>
+                            </a>
+                            <!-- YouTube logo -->
+                            <a href="https://www.youtube.com/@LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on YouTube"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.1V8.9L15.4 12 10 15.1Z" />
+                                </svg>
+                            </a>
+                            <!-- LinkedIn_logo_In-Black -->
+                            <a href="https://www.linkedin.com/company/lotusbankng" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on LinkedIn"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <!-- Contact Us -->
+                        <div class="font-figtree text-[13px] text-white/85 space-y-2.5">
+                            <p class="font-figtree font-semibold text-white text-[13px] mb-3">Contact Us</p>
+                            <p class="font-figtree tabular-nums">Phone: <a href="tel:0700568872265" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">0700 568 872 265 (0700 LOTUS BANK)</a></p>
+                            <p class="font-figtree">Email: <a href="mailto:support@lotusbank.com" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">support@lotusbank.com</a></p>
+                            <p class="font-figtree"><a href="mailto:complaints@lotusbank.com" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">complaints@lotusbank.com</a></p>
+                            <p class="font-figtree">39c Ahmed Onibudo Street, Victoria Island, Lagos.</p>
+                            <div class="pt-3">
+                                <a href="https://wa.me/2349119888880" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#2DA771] hover:bg-[#258E5F] border border-white/25 text-white font-figtree font-semibold text-[14px] leading-[22px] tracking-[0px] align-middle px-6 py-3 transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                                    <span>Chat with us on WhatsApp</span>
+                                    <!-- fi-rs-comment-check -->
+                                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path
+                                            d="M12 2.25C6.615 2.25 2.25 6.615 2.25 12V21.75H12C17.385 21.75 21.75 17.385 21.75 12C21.75 6.615 17.385 2.25 12 2.25Z" />
+                                        <path d="M8.5 12.25L10.9 14.65L15.75 9.6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Services & Quick Links -->
+                        <div class="grid grid-cols-2 lg:grid-cols-[165px_1fr] gap-6 sm:gap-10 font-figtree text-[13px]">
+                            <nav aria-label="Services" class="order-2 sm:order-1 font-figtree">
+                                <p class="font-figtree font-semibold text-white mb-3">Services</p>
+                                <ul class="space-y-2 text-white/85 font-figtree">
+                                    <li><a href="product-digital.html#mobile" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Online Banking</a></li>
+                                    <li><a href="product-digital.html#esolutions" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS Lenz</a></li>
+                                    <li><a href="product-digital.html#ussd" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">USSD Banking</a></li>
+                                    <li><a href="product-digital.html#enaira" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">eNaira</a></li>
+                                    <li><a href="product-digital.html#mobile" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Mobile Banking</a></li>
+                                    <li><a href="product-digital.html#esolutions" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">E-Solutions</a></li>
+                                    <li><a href="resources.html#financial-statements" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Investor relations</a></li>
+                                </ul>
+                            </nav>
+
+                            <nav aria-label="Quick Links" class="order-1 sm:order-2 font-figtree">
+                                <p class="font-figtree font-semibold text-white mb-3">Quick Links</p>
+                                <ul class="space-y-2 text-white/85 font-figtree">
+                                    <li><a href="contact.html#contact-form" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Create Account</a></li>
+                                    <li class="sm:hidden"><a href="about.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">About Us</a></li>
+                                    <li><a href="whistleblowing-statement.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Whistle Blower</a></li>
+                                    <li><a href="aml-statement.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Anti-Money Laundering Statement</a></li>
+                                    <li><a href="whistleblowing-report.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Whistleblowing Channel</a></li>
+                                    <li><a href="resources.html#financial-statements" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Financial Statement</a></li>
+                                    <li><a href="ims-policy.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">IMS Policy Statement</a></li>
+                                    <li><a href="careers.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Careers</a></li>
+                                    <li><a href="security-tips.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Security Tips</a></li>
+                                    <li><a href="dormant-accounts.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Dormant Account</a></li>
+                                    <li><a href="agent-list.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Agency Banking Agents</a></li>
+                                    <li><a href="insider-trading-policy.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Bank Insider Trading And Related Party Transaction Policy</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Regulatory Badges -->
+            <div
+                class="mt-10 sm:mt-14 pt-7 sm:pt-0 border-t border-white/10 sm:border-t-0 flex flex-col sm:flex-row items-start sm:items-center sm:justify-center gap-4 sm:gap-8">
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/flag.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Licensed by the CBN</span>
+                </div>
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/ndic.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Deposits insured by NDIC</span>
+                </div>
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/nifi.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Non-Interest Financial Institution</span>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-10 sm:mt-12 pt-6 border-t border-white/10 text-center">
+                <p class="font-figtree text-[11px] sm:text-[12px] font-normal text-[#20D5D5]">
+                    &copy; 2026 LOTUS Bank. All Right Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="node_modules/aos/dist/aos.js"></script>
+    <script>
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            AOS.init({
+                duration: 300,
+                easing: 'ease-out',
+                once: true,
+                offset: 60,
+                disable: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+            });
+        }
+    </script>
+
+    <!-- Iconsax Icons & Interactive Logic -->
+    <script>
+        (function () {
+            const ICONSAX_SVGS = {
+                'volume-high:linear': '<path d="M2 9.99979V13.9998C2 15.9998 3 16.9998 5 16.9998H6.43C6.8 16.9998 7.17 17.1098 7.49 17.2998L10.41 19.1298C12.93 20.7098 15 19.5598 15 16.5898V7.40979C15 4.42979 12.93 3.28979 10.41 4.86979L7.49 6.69979C7.17 6.88979 6.8 6.99979 6.43 6.99979H5C3 6.99979 2 7.99979 2 9.99979Z" stroke="currentColor" stroke-width="1.5"/><path d="M18 8C19.78 10.37 19.78 13.63 18 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.83 5.5C22.72 9.35 22.72 14.65 19.83 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'moon:linear': '<path d="M2.02997 12.42C2.38997 17.57 6.75997 21.76 11.99 21.99C15.68 22.15 18.98 20.43 20.96 17.72C21.78 16.61 21.34 15.87 19.97 16.12C19.3 16.24 18.61 16.29 17.89 16.26C13 16.06 8.99997 11.97 8.97997 7.13996C8.96997 5.83996 9.23997 4.60996 9.72997 3.48996C10.27 2.24996 9.61997 1.65996 8.36997 2.18996C4.40997 3.85996 1.69997 7.84996 2.02997 12.42Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'arrow-down:linear': '<path d="M19.9201 8.9502L13.4001 15.4702C12.6301 16.2402 11.3701 16.2402 10.6001 15.4702L4.08008 8.9502" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>',
+                'lock:linear': '<rect width="18" height="11" x="3" y="11" rx="2" ry="2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+                'bag-2:linear': '<path d="M7.5 7.66952V6.69952C7.5 4.44952 9.31 2.23952 11.56 2.02952C14.24 1.76952 16.5 3.87952 16.5 6.50952V7.88952" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.99995 22H14.9999C19.0199 22 19.7399 20.39 19.9499 18.43L20.6999 12.43C20.9699 9.99 20.2699 8 15.9999 8H7.99995C3.72995 8 3.02995 9.99 3.29995 12.43L4.04995 18.43C4.25995 20.39 4.97995 22 8.99995 22Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.4955 12H15.5045" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.49451 12H8.50349" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+                'arrow-right-01:linear': '<path d="M14.4302 5.92969L20.5002 11.9997L14.4302 18.0697" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 12H20.33" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>',
+                'add:linear': '<path d="M6 12H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 18V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'hamberger-menu:linear': '<path d="M3 7H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 12H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 17H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>'
+            };
+
+            document.querySelectorAll('i[data-iconsax]').forEach((el) => {
+                const name = el.getAttribute('data-iconsax');
+                const type = el.getAttribute('data-type') || 'linear';
+                const inner = ICONSAX_SVGS[`${name}:${type}`];
+                if (!inner) return;
+                const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+                svg.setAttribute('viewBox', '0 0 24 24');
+                svg.setAttribute('fill', 'none');
+                for (const attr of el.attributes) {
+                    if (attr.name !== 'data-iconsax' && attr.name !== 'data-type') {
+                        svg.setAttribute(attr.name, attr.value);
+                    }
+                }
+                svg.innerHTML = inner;
+                el.replaceWith(svg);
+            });
+
+            const html = document.documentElement;
+
+            function setupDropdown(btnId, menuId, chevronId) {
+                const btn = document.getElementById(btnId);
+                const menu = document.getElementById(menuId);
+                const chevron = chevronId ? document.getElementById(chevronId) : null;
+                if (!btn || !menu) return;
+
+                btn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    const isOpen = !menu.classList.contains('hidden');
+                    closeAllDropdowns();
+                    if (!isOpen) {
+                        menu.classList.remove('hidden');
+                        btn.setAttribute('aria-expanded', 'true');
+                        if (chevron) chevron.classList.add('rotate-180');
+                    }
+                });
+            }
+
+            function closeAllDropdowns() {
+                const pairs = [
+                    ['products-btn', 'products-menu', 'products-chevron'],
+                    ['language-btn', 'language-menu', 'language-chevron']
+                ];
+                pairs.forEach(([bId, mId, cId]) => {
+                    const b = document.getElementById(bId);
+                    const m = document.getElementById(mId);
+                    const c = document.getElementById(cId);
+                    if (m && !m.classList.contains('hidden')) m.classList.add('hidden');
+                    if (b) b.setAttribute('aria-expanded', 'false');
+                    if (c) c.classList.remove('rotate-180');
+                });
+            }
+
+            setupDropdown('products-btn', 'products-menu', 'products-chevron');
+            setupDropdown('language-btn', 'language-menu', 'language-chevron');
+
+            document.addEventListener('click', closeAllDropdowns);
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeAllDropdowns();
+            });
+
+            // Language selection
+            const languageLabel = document.getElementById('language-label');
+            document.querySelectorAll('.lang-option').forEach((item) => {
+                item.addEventListener('click', function () {
+                    if (languageLabel) {
+                        languageLabel.textContent = this.dataset.lang || 'Select Language';
+                    }
+                    closeAllDropdowns();
+                });
+            });
+
+            // Dark mode toggle with transition suppression
+            function toggleDarkMode() {
+                html.classList.add('theme-switching');
+                const isDark = html.classList.toggle('dark');
+                void html.offsetHeight;
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => html.classList.remove('theme-switching'));
+                });
+
+                const btn = document.getElementById('dark-mode-btn');
+                const label = document.getElementById('dark-mode-label');
+                if (btn) btn.setAttribute('aria-pressed', String(isDark));
+                if (label) label.textContent = isDark ? 'Light mode' : 'Dark mode';
+            }
+
+            const darkBtn = document.getElementById('dark-mode-btn');
+            const mobileDarkBtn = document.getElementById('mobile-dark-mode-btn');
+            if (darkBtn) darkBtn.addEventListener('click', toggleDarkMode);
+            if (mobileDarkBtn) mobileDarkBtn.addEventListener('click', toggleDarkMode);
+
+            // Search Modal toggle (Mobile & Desktop)
+            const searchModal = document.getElementById('header-search-modal');
+            const searchToggle = document.getElementById('search-toggle-btn');
+            const searchClose = document.getElementById('search-close-btn');
+            const searchInput = document.getElementById('header-search-input');
+            const mobileSearchBtn = document.getElementById('mobile-search-btn');
+            const mobileHeaderSearchBtn = document.getElementById('mobile-header-search-btn');
+            let lastSearchTrigger = null;
+
+            function setSearchExpanded(expanded) {
+                if (searchToggle) searchToggle.setAttribute('aria-expanded', String(expanded));
+                if (mobileHeaderSearchBtn) mobileHeaderSearchBtn.setAttribute('aria-expanded', String(expanded));
+                if (mobileSearchBtn) mobileSearchBtn.setAttribute('aria-expanded', String(expanded));
+            }
+
+            function openSearchModal(triggerEl) {
+                if (!searchModal) return;
+                lastSearchTrigger = triggerEl || document.activeElement;
+                if (typeof closeMobileMenu === 'function') closeMobileMenu(false);
+                searchModal.classList.remove('hidden');
+                setSearchExpanded(true);
+                if (searchInput) setTimeout(() => searchInput.focus(), 10);
+            }
+
+            function closeSearchModal() {
+                if (!searchModal || searchModal.classList.contains('hidden')) return;
+                searchModal.classList.add('hidden');
+                setSearchExpanded(false);
+                if (lastSearchTrigger && lastSearchTrigger.offsetParent !== null && typeof lastSearchTrigger.focus === 'function') {
+                    lastSearchTrigger.focus();
+                } else if (mobileHeaderSearchBtn && mobileHeaderSearchBtn.offsetParent !== null) {
+                    mobileHeaderSearchBtn.focus();
+                } else if (searchToggle) {
+                    searchToggle.focus();
+                }
+            }
+
+            if (searchToggle) searchToggle.addEventListener('click', () => openSearchModal(searchToggle));
+            if (mobileSearchBtn) mobileSearchBtn.addEventListener('click', () => openSearchModal(mobileSearchBtn));
+            if (mobileHeaderSearchBtn) mobileHeaderSearchBtn.addEventListener('click', () => openSearchModal(mobileHeaderSearchBtn));
+            if (searchClose) searchClose.addEventListener('click', closeSearchModal);
+            if (searchModal) {
+                searchModal.addEventListener('click', function (e) {
+                    if (e.target === searchModal) closeSearchModal();
+                });
+            }
+
+            // Read aloud (Web Speech API)
+            const readAloudBtn = document.getElementById('read-aloud-btn');
+            if (readAloudBtn) {
+                readAloudBtn.addEventListener('click', function () {
+                    if (!('speechSynthesis' in window)) return;
+                    if (window.speechSynthesis.speaking) {
+                        window.speechSynthesis.cancel();
+                        readAloudBtn.setAttribute('aria-pressed', 'false');
+                        return;
+                    }
+                    const utterance = new SpeechSynthesisUtterance(
+                        'LOTUS Bank Legal Policies. Privacy Policy, Cookie Policy, and Terms and Conditions.'
+                    );
+                    utterance.onend = () => readAloudBtn.setAttribute('aria-pressed', 'false');
+                    readAloudBtn.setAttribute('aria-pressed', 'true');
+                    window.speechSynthesis.speak(utterance);
+                });
+            }
+
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('mobile-menu-open-icon');
+            const closeIcon = document.getElementById('mobile-menu-close-icon');
+            function closeMobileMenu(restoreFocus) {
+                if (!mobileMenu || mobileMenu.classList.contains('hidden')) return;
+                mobileMenu.classList.add('hidden');
+                if (mobileMenuBtn) {
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    mobileMenuBtn.setAttribute('aria-label', 'Open navigation menu');
+                    if (restoreFocus) mobileMenuBtn.focus();
+                }
+                if (openIcon) openIcon.classList.remove('hidden');
+                if (closeIcon) closeIcon.classList.add('hidden');
+            }
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function () {
+                    const isHidden = mobileMenu.classList.contains('hidden');
+                    mobileMenu.classList.toggle('hidden', !isHidden);
+                    mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+                    mobileMenuBtn.setAttribute('aria-label', isHidden ? 'Close navigation menu' : 'Open navigation menu');
+                    if (openIcon) openIcon.classList.toggle('hidden', isHidden);
+                    if (closeIcon) closeIcon.classList.toggle('hidden', !isHidden);
+                });
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key !== 'Escape') return;
+                closeSearchModal();
+                closeMobileMenu(true);
+            });
+
+            // Mobile products submenu
+            const mobileProductsBtn = document.getElementById('mobile-products-btn');
+            const mobileProductsMenu = document.getElementById('mobile-products-menu');
+            const mobileProductsChevron = document.getElementById('mobile-products-chevron');
+            if (mobileProductsBtn && mobileProductsMenu) {
+                mobileProductsBtn.addEventListener('click', function () {
+                    const isHidden = mobileProductsMenu.classList.contains('hidden');
+                    mobileProductsMenu.classList.toggle('hidden', !isHidden);
+                    mobileProductsBtn.setAttribute('aria-expanded', String(isHidden));
+                    if (mobileProductsChevron) mobileProductsChevron.classList.toggle('rotate-180', isHidden);
+                });
+            }
+
+            // Legal Tabs (Privacy Policy / Cookie Policy / Terms & Conditions)
+            const legalTablist = document.getElementById('legal-tablist');
+            const legalHeading = document.getElementById('legal-hero-heading');
+            const legalBreadcrumb = document.getElementById('legal-breadcrumb');
+            const tabs = {
+                privacy: {
+                    btn: document.getElementById('tab-privacy'),
+                    panel: document.getElementById('panel-privacy'),
+                    heading: 'LOTUS Bank Privacy &amp;<br class="hidden sm:inline"> Cookie Policy',
+                    breadcrumb: 'Privacy &amp; Cookie Policy'
+                },
+                cookies: {
+                    btn: document.getElementById('tab-cookies'),
+                    panel: document.getElementById('panel-cookies'),
+                    heading: 'LOTUS Bank Privacy &amp;<br class="hidden sm:inline"> Cookie Policy',
+                    breadcrumb: 'Privacy &amp; Cookie Policy'
+                },
+                terms: {
+                    btn: document.getElementById('tab-terms'),
+                    panel: document.getElementById('panel-terms'),
+                    heading: 'LOTUS Bank Terms &amp;<br class="hidden sm:inline"> Conditions',
+                    breadcrumb: 'Terms &amp; Conditions'
+                }
+            };
+            const tabOrder = ['privacy', 'cookies', 'terms'];
+            let currentLegalTab = 'privacy';
+
+            function positionLegalIndicator(activeBtn) {
+                if (!legalTablist || !activeBtn) return;
+                legalTablist.style.setProperty('--tab-x', activeBtn.offsetLeft + 'px');
+                legalTablist.style.setProperty('--tab-w', activeBtn.offsetWidth + 'px');
+            }
+
+            function switchLegalTab(mode, options) {
+                if (!tabs[mode]) mode = 'privacy';
+                const opts = options || {};
+                const focusTab = Boolean(opts.focusTab);
+                const skipAnimation = Boolean(opts.skipAnimation);
+                const target = tabs[mode];
+
+                if (mode === currentLegalTab && !skipAnimation) {
+                    if (focusTab && target.btn) target.btn.focus();
+                    return;
+                }
+
+                currentLegalTab = mode;
+                if (legalTablist) legalTablist.setAttribute('data-active-tab', mode);
+
+                tabOrder.forEach((key) => {
+                    const entry = tabs[key];
+                    const isActive = key === mode;
+                    if (entry.panel) {
+                        if (!isActive) {
+                            entry.panel.classList.add('hidden');
+                        } else if (skipAnimation) {
+                            entry.panel.removeAttribute('data-entering');
+                            entry.panel.classList.remove('hidden');
+                        } else {
+                            entry.panel.setAttribute('data-entering', 'true');
+                            entry.panel.classList.remove('hidden');
+                            requestAnimationFrame(() => {
+                                requestAnimationFrame(() => entry.panel.removeAttribute('data-entering'));
+                            });
+                        }
+                    }
+
+                    if (entry.btn) {
+                        entry.btn.setAttribute('aria-selected', String(isActive));
+                        entry.btn.setAttribute('tabindex', isActive ? '0' : '-1');
+                        entry.btn.className = isActive
+                            ? 'relative z-10 rounded-full font-figtree font-semibold text-[11.5px] sm:text-[13px] px-3.5 sm:px-5 py-2 sm:py-2.5 text-white whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]'
+                            : 'relative z-10 rounded-full font-figtree font-medium text-[11.5px] sm:text-[13px] px-3.5 sm:px-5 py-2 sm:py-2.5 text-[#17183F] hover:text-[#1E0089] whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]';
+                    }
+                });
+
+                if (legalHeading) legalHeading.innerHTML = target.heading;
+                if (legalBreadcrumb) legalBreadcrumb.innerHTML = target.breadcrumb;
+
+                positionLegalIndicator(target.btn);
+                if (focusTab && target.btn) target.btn.focus();
+            }
+
+            function resolveHashTab() {
+                const h = window.location.hash.toLowerCase();
+                if (h === '#cookies' || h === '#cookie') return 'cookies';
+                if (h === '#terms') return 'terms';
+                return 'privacy';
+            }
+
+            if (legalTablist) {
+                const initialMode = resolveHashTab();
+                switchLegalTab(initialMode, { skipAnimation: true });
+                requestAnimationFrame(() => {
+                    positionLegalIndicator(tabs[currentLegalTab].btn);
+                    requestAnimationFrame(() => legalTablist.setAttribute('data-ready', 'true'));
+                });
+
+                if (document.fonts && document.fonts.ready) {
+                    document.fonts.ready.then(() => positionLegalIndicator(tabs[currentLegalTab].btn));
+                }
+
+                window.addEventListener('resize', () => positionLegalIndicator(tabs[currentLegalTab].btn));
+                window.addEventListener('hashchange', () => switchLegalTab(resolveHashTab(), { skipAnimation: false }));
+
+                tabOrder.forEach((key) => {
+                    const btn = tabs[key].btn;
+                    if (btn) btn.addEventListener('click', () => {
+                        history.replaceState(null, '', '#' + key);
+                        switchLegalTab(key, { focusTab: false });
+                    });
+                });
+
+                legalTablist.addEventListener('keydown', function (e) {
+                    const idx = tabOrder.indexOf(currentLegalTab);
+                    let nextKey = null;
+                    if (e.key === 'ArrowRight') nextKey = tabOrder[(idx + 1) % tabOrder.length];
+                    else if (e.key === 'ArrowLeft') nextKey = tabOrder[(idx - 1 + tabOrder.length) % tabOrder.length];
+                    else if (e.key === 'Home') nextKey = tabOrder[0];
+                    else if (e.key === 'End') nextKey = tabOrder[tabOrder.length - 1];
+                    if (nextKey) {
+                        e.preventDefault();
+                        history.replaceState(null, '', '#' + nextKey);
+                        switchLegalTab(nextKey, { focusTab: true });
+                    }
+                });
+
+                document.querySelectorAll('[data-switch-legal]').forEach((btn) => {
+                    btn.addEventListener('click', function () {
+                        const target = this.getAttribute('data-switch-legal');
+                        if (target && tabs[target]) {
+                            history.replaceState(null, '', '#' + target);
+                            switchLegalTab(target, { focusTab: false });
+                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                        }
+                    });
+                });
+            }
+
+            // Footer Sitemap toggle
+            const sitemapBtn = document.getElementById('sitemap-toggle-btn');
+            const sitemapPanel = document.getElementById('footer-sitemap');
+            const sitemapChevron = document.getElementById('sitemap-chevron');
+            if (sitemapBtn && sitemapPanel) {
+                sitemapBtn.addEventListener('click', function () {
+                    const willOpen = this.getAttribute('aria-expanded') !== 'true';
+                    this.setAttribute('aria-expanded', String(willOpen));
+                    sitemapPanel.setAttribute('data-open', String(willOpen));
+                    sitemapPanel.inert = !willOpen;
+                    if (sitemapChevron) sitemapChevron.classList.toggle('rotate-180', willOpen);
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>

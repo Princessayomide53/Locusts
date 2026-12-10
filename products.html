@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products — LOTUS Bank | Ethical, Non-Interest Banking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="node_modules/aos/dist/aos.css">
+    <link rel="stylesheet" href="dist/output.css">
+</head>
+
+<body class="font-figtree bg-white text-[#000000] dark:bg-slate-950 dark:text-slate-100 antialiased">
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-white focus:text-brand focus:px-4 focus:py-2 focus:rounded-md focus:font-semibold focus:shadow-lg focus:outline-2 focus:outline-offset-2 focus:outline-accent-cyan">
+        Skip to content
+    </a>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 w-full">
+        <!-- Top Utility Bar -->
+        <div class="bg-brand text-white">
+            <div
+                class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 py-2.5 sm:py-3.5 md:py-4 lg:py-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5 md:gap-3 lg:gap-6">
+                <p
+                    class="font-figtree text-[11px] sm:text-[13px] font-normal tracking-wide text-white/95 text-center lg:text-start">
+                    Ethical, non-interest banking. Licensed by the Central Bank of Nigeria.
+                </p>
+
+                <div
+                    class="hidden md:flex items-center justify-between lg:justify-end w-full lg:w-auto gap-4 lg:gap-6 font-figtree text-[12px] font-medium">
+                    <!-- Read aloud -->
+                    <button type="button" id="read-aloud-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-pressed="false">
+                        <i data-iconsax="volume-high" data-type="linear" class="w-4 h-4 shrink-0"
+                            aria-hidden="true"></i>
+                        <span class="whitespace-nowrap">Read aloud</span>
+                    </button>
+
+                    <!-- Dark mode -->
+                    <button type="button" id="dark-mode-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-pressed="false">
+                        <i data-iconsax="moon" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                        <span id="dark-mode-label" class="whitespace-nowrap">Dark mode</span>
+                    </button>
+
+                    <!-- Search -->
+                    <button type="button" id="search-toggle-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-expanded="false" aria-controls="header-search-modal">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                        <span class="whitespace-nowrap">Search</span>
+                    </button>
+
+                    <!-- Select Language -->
+                    <div class="relative">
+                        <button type="button" id="language-btn"
+                            class="inline-flex items-center gap-2 border border-white/60 hover:border-white rounded-full px-4 py-2.5 text-[12px] font-medium text-white transition-[border-color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="language-menu">
+                            <span id="language-label" class="whitespace-nowrap">Select Language</span>
+                            <i data-iconsax="arrow-down" data-type="linear" id="language-chevron"
+                                class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150"
+                                aria-hidden="true"></i>
+                        </button>
+
+                        <ul id="language-menu"
+                            class="hidden absolute right-0 mt-2 w-40 max-h-64 overflow-y-auto overscroll-contain rounded-xl bg-white dark:bg-slate-900 text-[#000000] dark:text-slate-100 shadow-lg ring-1 ring-black/10 dark:ring-white/10 py-1.5 z-50"
+                            role="menu">
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="English">English</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Hausa">Hausa</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Yoruba">Yoruba</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Igbo">Igbo</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="French">French</button></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Search Modal (Mobile & Desktop) -->
+        <div id="header-search-modal"
+            class="hidden [&:not(.hidden)]:flex fixed inset-0 z-[90] items-start justify-center pt-16 sm:pt-24 px-4 pb-6 bg-[#0D1321]/65 backdrop-blur-xs overflow-y-auto overscroll-contain"
+            role="dialog" aria-modal="true" aria-labelledby="header-search-modal-title">
+            <div
+                class="w-full max-w-[620px] rounded-[20px] sm:rounded-[24px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-5 sm:p-6 text-[#0D1321] dark:text-white">
+                <div class="flex items-center justify-between gap-3 mb-4">
+                    <h2 id="header-search-modal-title"
+                        class="font-manrope font-bold text-[17px] sm:text-[18px] text-[#0D1321] dark:text-white">
+                        Search LOTUS Bank
+                    </h2>
+                    <button type="button" id="search-close-btn"
+                        class="w-9 h-9 rounded-full inline-flex items-center justify-center text-[#687588] hover:text-[#0D1321] dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                        aria-label="Close search">
+                        <i data-iconsax="add" data-type="linear" class="w-5 h-5 rotate-45" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <form action="search.html" method="get"
+                    class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5" role="search">
+                    <div
+                        class="flex-1 flex items-center gap-2.5 rounded-[14px] sm:rounded-full bg-[#F4F6FA] dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 px-3.5 min-h-[44px] focus-within:border-[#1E0089] dark:focus-within:border-[#20D5D5] transition-colors">
+                        <svg class="w-4 h-4 text-[#687588] dark:text-slate-400 shrink-0" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                        <label for="header-search-input" class="sr-only">Search LOTUS Bank</label>
+                        <input type="search" id="header-search-input" name="q" autocomplete="off"
+                            placeholder="Products, branches, open roles, FAQs..."
+                            class="w-full bg-transparent border-0 outline-none ring-0 text-base sm:text-[14px] text-[#0D1321] dark:text-white placeholder:text-[#687588] dark:placeholder:text-slate-400 focus:outline-none focus-visible:outline-none [&::-webkit-search-cancel-button]:hidden py-2">
+                    </div>
+                    <button type="submit"
+                        class="min-h-[44px] inline-flex items-center justify-center rounded-[14px] sm:rounded-full bg-[#1E0089] hover:bg-[#16006B] text-white font-figtree font-semibold text-[13.5px] px-6 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                        Search
+                    </button>
+                </form>
+
+                <div
+                    class="mt-4 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <span class="font-figtree text-[11.5px] text-[#687588] dark:text-slate-400 me-1">Quick
+                            links:</span>
+                        <a href="search.html?q=Zakat"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Zakat</a>
+                        <a href="career-open-roles.html"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Open
+                            roles</a>
+                        <a href="resources.html"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Forms</a>
+                        <a href="contact.html#locate-us"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Branches</a>
+                    </div>
+                    <a href="search.html"
+                        class="font-figtree text-[12px] font-semibold text-[#1E0089] dark:text-[#20D5D5] hover:underline">
+                        All search results &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navbar -->
+        <nav class="relative bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 shadow-xs"
+            aria-label="Main navigation">
+            <div
+                class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 min-h-16 sm:min-h-20 py-2.5 sm:py-3 flex items-center justify-between gap-4 sm:gap-6">
+                <!-- Logo -->
+                <a href="index.html"
+                    class="flex items-center shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+                    aria-label="LOTUS Bank Home">
+                    <img src="images/LOTUS Bank.svg" alt="LOTUS Bank" class="h-8 sm:h-10 w-auto dark:hidden">
+                    <img src="images/darklogo.svg" alt="LOTUS Bank" class="hidden dark:block h-8 sm:h-10 w-auto">
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <ul
+                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] font-semibold text-[#000000] dark:text-slate-100">
+                    <li class="relative">
+                        <button type="button" id="products-btn" aria-current="page"
+                            class="inline-flex items-center gap-1.5 bg-[#1E0089] hover:bg-[#16006B] text-white rounded-full px-4 py-1.5 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="products-menu">
+                            <span>Products</span>
+                            <i data-iconsax="arrow-down" data-type="linear" id="products-chevron"
+                                class="w-3.5 h-3.5 text-white motion-safe:transition-transform duration-150"
+                                aria-hidden="true"></i>
+                        </button>
+
+                        <!-- Products Dropdown -->
+                        <div id="products-menu"
+                            class="hidden absolute left-0 mt-2 w-60 max-h-80 overflow-y-auto overscroll-contain rounded-xl bg-white dark:bg-slate-900 shadow-xl ring-1 ring-black/8 dark:ring-white/10 py-2 z-50"
+                            role="menu">
+                            <a href="products.html"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">All Products</a>
+                            <a href="products.html#personal"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Personal Banking</a>
+                            <a href="products.html#corporate"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Corporate Banking</a>
+                            <a href="products.html#sme"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">SME Banking</a>
+                            <a href="product-digital.html"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Digital Banking</a>
+                            <a href="products.html#islamic"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Islamic Banking</a>
+                        </div>
+                    </li>
+                    <li><a href="about.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">About
+                            us</a></li>
+                    <li><a href="news.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">News</a>
+                    </li>
+                    <li><a href="careers.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Careers</a>
+                    </li>
+                    <li><a href="resources.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Resources</a>
+                    </li>
+                    <li><a href="contact.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Customer
+                            support</a></li>
+                </ul>
+
+                <!-- Right CTA & Mobile Controls -->
+                <div class="flex items-center gap-3">
+                    <a href="#"
+                        class="hidden sm:inline-flex items-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-[13px] font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-sm shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                        <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                        <span class="whitespace-nowrap">Internet Banking</span>
+                        <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
+                            aria-hidden="true"></i>
+                    </a>
+
+                    <button type="button" id="mobile-header-search-btn"
+                        class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-slate-200 dark:border-slate-700 text-[#17183F] dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                        aria-expanded="false" aria-controls="header-search-modal" aria-label="Search">
+                        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                    </button>
+
+                    <button type="button" id="mobile-menu-btn"
+                        class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-brand hover:bg-brand-hover text-white transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                        aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+                        <i data-iconsax="hamberger-menu" data-type="linear" id="mobile-menu-open-icon" class="w-5 h-5"
+                            aria-hidden="true"></i>
+                        <i data-iconsax="add" data-type="linear" id="mobile-menu-close-icon"
+                            class="w-5 h-5 rotate-45 hidden" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Drawer -->
+            <div id="mobile-menu"
+                class="hidden lg:hidden absolute left-0 right-0 top-full z-40 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl max-h-[75dvh] overflow-y-auto overscroll-contain">
+                <div class="max-w-[1340px] mx-auto px-4 sm:px-6 py-4 space-y-3">
+                    <ul class="space-y-1 font-figtree text-sm font-semibold text-[#000000] dark:text-slate-100">
+                        <li>
+                            <button type="button" id="mobile-products-btn"
+                                class="w-full flex items-center justify-between py-2.5 px-2 rounded-lg text-brand dark:text-accent-cyan hover:bg-slate-50 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-brand cursor-pointer"
+                                aria-expanded="false" aria-controls="mobile-products-menu">
+                                <span>Products</span>
+                                <i data-iconsax="arrow-down" data-type="linear" id="mobile-products-chevron"
+                                    class="w-4 h-4 text-brand dark:text-accent-cyan motion-safe:transition-transform duration-150"
+                                    aria-hidden="true"></i>
+                            </button>
+                            <ul id="mobile-products-menu"
+                                class="hidden ps-4 space-y-1 pb-2 font-medium text-slate-700 dark:text-slate-300">
+                                <li><a href="products.html"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">All
+                                        Products</a></li>
+                                <li><a href="products.html#personal"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Personal
+                                        Banking</a></li>
+                                <li><a href="products.html#corporate"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Corporate
+                                        Banking</a></li>
+                                <li><a href="products.html#sme"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">SME
+                                        Banking</a></li>
+                                <li><a href="product-digital.html"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Digital
+                                        Banking</a></li>
+                                <li><a href="products.html#islamic"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Islamic
+                                        Banking</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="about.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">About
+                                us</a></li>
+                        <li><a href="news.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">News</a>
+                        </li>
+                        <li><a href="careers.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Careers</a>
+                        </li>
+                        <li><a href="resources.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Resources</a>
+                        </li>
+                        <li><a href="contact.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Customer
+                                support</a></li>
+                    </ul>
+
+                    <div
+                        class="md:hidden pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                        <a href="#"
+                            class="sm:hidden w-full inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-sm font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96]">
+                            <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                            <span>Internet Banking</span>
+                            <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
+                                aria-hidden="true"></i>
+                        </a>
+
+                        <div
+                            class="md:hidden flex flex-wrap items-center gap-6 text-xs font-medium text-slate-700 dark:text-slate-300 w-full pt-1">
+                            <button type="button" id="mobile-dark-mode-btn"
+                                class="inline-flex items-center gap-1.5 py-1.5 cursor-pointer">
+                                <i data-iconsax="moon" data-type="linear" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                                <span>Dark mode</span>
+                            </button>
+                            <button type="button" id="mobile-search-btn"
+                                class="inline-flex items-center gap-1.5 py-1.5 cursor-pointer">
+                                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                                </svg>
+                                <span>Search</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Products Hero Banner -->
+        <section class="overflow-x-clip bg-white dark:bg-slate-950 pt-7 sm:pt-8 lg:pt-9 pb-8 sm:pb-12" aria-labelledby="products-hero-heading">
+            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="relative">
+                    <div
+                    class="relative z-10 overflow-hidden rounded-[20px] sm:rounded-[24px] min-h-[360px] sm:min-h-[430px] lg:min-h-[460px] bg-[#1E0089] flex flex-col">
+                    <!-- Background Image -->
+                    <img src="images/about-hero-team.png"
+                        alt="LOTUS Bank team members joining hands around a collaborative table"
+                        class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]">
+                    <!-- Contrast Scrim -->
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#1E0089]/75 via-[#1E0089]/45 to-[#1E0089]/25 pointer-events-none"
+                        aria-hidden="true"></div>
+
+                    <!-- Hero Content -->
+                    <div
+                        class="relative z-10 flex-1 flex flex-col justify-between px-6 py-7 sm:px-10 sm:py-9 lg:px-12 lg:py-10">
+                        <div>
+                            <!-- Breadcrumb -->
+                            <nav aria-label="Breadcrumb" data-aos="fade-up"
+                                class="font-figtree text-[12px] font-medium text-white/85 flex items-center gap-2">
+                                <a href="index.html"
+                                    class="underline underline-offset-4 decoration-white/80 hover:text-white transition-colors rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Home</a>
+                                <span aria-hidden="true" class="text-white/60">/</span>
+                                <span aria-current="page" class="text-white/95">Products</span>
+                            </nav>
+
+                            <!-- Eyebrow -->
+                            <p data-aos="fade-up"
+                                class="mt-6 sm:mt-8 font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-3">
+                                PRODUCTS
+                            </p>
+
+                            <!-- Headline -->
+                            <h1 id="products-hero-heading" data-aos="fade-up" data-aos-delay="100"
+                                class="font-manrope font-bold text-white text-[32px] sm:text-[46px] lg:text-[56px] leading-[1.1] tracking-[-0.03em] text-balance max-w-[660px] mb-4">
+                                Banking that fits how<br class="hidden sm:inline">
+                                you live and grow
+                            </h1>
+
+                            <!-- Subtitle -->
+                            <p data-aos="fade-up" data-aos-delay="200"
+                                class="font-figtree font-normal text-[14px] sm:text-[15px] leading-[1.6] text-white/90 text-pretty max-w-[540px]">
+                                Non-interest accounts, savings and financing for individuals, schools, healthcare
+                                providers and businesses, all built on Shariah-compliant structures.
+                            </p>
+                        </div>
+
+                        <!-- Bottom Animated 5-Tab Pill Switcher -->
+                        <div class="mt-8 sm:mt-10 max-w-full overflow-x-auto no-scrollbar" data-aos="fade-up"
+                            data-aos-delay="300">
+                            <div id="products-tablist" data-active-tab="personal" data-ready="false"
+                                class="relative inline-flex items-center bg-white rounded-full p-1.5 shadow-md whitespace-nowrap"
+                                role="tablist" aria-label="Product categories">
+                                <span
+                                    class="about-tab-indicator pointer-events-none absolute top-1.5 bottom-1.5 left-0 rounded-full bg-[#1E0089] shadow-xs"
+                                    aria-hidden="true"></span>
+                                <button type="button" id="tab-personal" role="tab" aria-selected="true"
+                                    aria-controls="panel-personal" tabindex="0"
+                                    class="relative z-10 rounded-full font-figtree font-semibold text-[12px] sm:text-[13px] px-4 sm:px-5 py-2 sm:py-2.5 text-white whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                    Personal
+                                </button>
+                                <button type="button" id="tab-corporate" role="tab" aria-selected="false"
+                                    aria-controls="panel-corporate" tabindex="-1"
+                                    class="relative z-10 rounded-full font-figtree font-medium text-[12px] sm:text-[13px] px-4 sm:px-5 py-2 sm:py-2.5 text-[#17183F] hover:text-[#1E0089] whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                                    Corporate
+                                </button>
+                                <button type="button" id="tab-sme" role="tab" aria-selected="false"
+                                    aria-controls="panel-sme" tabindex="-1"
+                                    class="relative z-10 rounded-full font-figtree font-medium text-[12px] sm:text-[13px] px-4 sm:px-5 py-2 sm:py-2.5 text-[#17183F] hover:text-[#1E0089] whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                                    SME
+                                </button>
+                                <button type="button" id="tab-digital" role="tab" aria-selected="false"
+                                    aria-controls="panel-digital" tabindex="-1"
+                                    class="relative z-10 rounded-full font-figtree font-medium text-[12px] sm:text-[13px] px-4 sm:px-5 py-2 sm:py-2.5 text-[#17183F] hover:text-[#1E0089] whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                                    Digital Banking
+                                </button>
+                                <button type="button" id="tab-islamic" role="tab" aria-selected="false"
+                                    aria-controls="panel-islamic" tabindex="-1"
+                                    class="relative z-10 rounded-full font-figtree font-medium text-[12px] sm:text-[13px] px-4 sm:px-5 py-2 sm:py-2.5 text-[#17183F] hover:text-[#1E0089] whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                                    Islamic Banking
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    <img src="images/shapes.svg" alt="" aria-hidden="true"
+                        class="pointer-events-none select-none absolute -top-[15px] -right-[16px] sm:-top-[20px] sm:-right-[24px] lg:-top-[24px] lg:-right-[40px] min-[1360px]:-top-[26px] min-[1360px]:-right-[60px] min-[1400px]:-top-[28px] min-[1400px]:-right-[68px] z-0 w-[96px] sm:w-[128px] lg:w-[154px] min-[1360px]:w-[168px] min-[1400px]:w-[172px] h-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Category Panels (AOS on outer container only so tab swaps remain crisp) -->
+        <section class="bg-white dark:bg-slate-950 pt-2 sm:pt-4 pb-10 sm:pb-16" aria-label="Product catalog">
+            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10" data-aos="fade-up" data-aos-delay="100">
+
+                <!-- Panel 1: Personal -->
+                <div id="panel-personal" role="tabpanel" aria-labelledby="tab-personal" class="about-tab-panel">
+                    <div class="mb-7 sm:mb-9">
+                        <p
+                            class="font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
+                            PERSONAL
+                        </p>
+                        <h2
+                            class="font-manrope font-bold text-[26px] sm:text-[32px] lg:text-[36px] leading-[1.2] tracking-[-0.025em] text-[#17183F] dark:text-white text-balance">
+                            Accounts and savings for you, your children and life abroad.
+                        </h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                        <!-- Card 1: LOTUS Non Resident Nigerian Account -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="9.25" />
+                                        <path d="M3 12h18" />
+                                        <path d="M12 2.75a14.5 14.5 0 0 1 0 18.5 14.5 14.5 0 0 1 0-18.5Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    LOTUS Non Resident Nigerian Account
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Nigerian citizens who live abroad can maintain a banking relationship in Nigeria and
+                                    transact through LOTUS Bank.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-personal-nrn.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 2: LOTUS Wave -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 10L12 5 2 10l10 5 10-5Z" />
+                                        <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+                                        <path d="M22 10v5" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    LOTUS Wave
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    LOTUS Wave is a profit-sharing savings account for undergraduates aged 16–25 at
+                                    recognized tertiary institutions.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-personal-wave.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 3: LOTUS Spark & Spark Plus -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#F8FAFC] dark:bg-slate-900 ring-1 ring-slate-100 dark:ring-slate-800 hover:shadow-md hover:ring-[#1E0089]/20 dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] shadow-2xs flex items-center justify-center mb-6"
+                                    aria-hidden="true">
+                                    <img src="images/lotus%20spark.svg" alt="" class="w-5 h-5" aria-hidden="true">
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    LOTUS Spark &amp; Spark Plus
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Mudarabah savings accounts to help parents and guardians save in a child&rsquo;s
+                                    name.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-personal-spark.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 4: LOTUS Nisa -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="8" r="3.5" />
+                                        <path d="M5.5 19.5a6.5 6.5 0 0 1 13 0" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    LOTUS Nisa
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    LOTUS Nisa is the Bank&rsquo;s Woman Banking proposition. Its initial financing
+                                    offers serve eligible women-owned and women-led businesses in education and&hellip;
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-personal-nisa.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Panel 2: Corporate -->
+                <div id="panel-corporate" role="tabpanel" aria-labelledby="tab-corporate"
+                    class="about-tab-panel hidden">
+                    <div class="mb-7 sm:mb-9">
+                        <p
+                            class="font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
+                            CORPORATE
+                        </p>
+                        <h2
+                            class="font-manrope font-bold text-[26px] sm:text-[32px] lg:text-[36px] leading-[1.2] tracking-[-0.025em] text-[#17183F] dark:text-white text-balance">
+                            Non-interest financing for schools and healthcare providers.
+                        </h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                        <!-- Card 1: LOTUS Wellness -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 21h18" />
+                                        <path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16" />
+                                        <path d="M12 7v4" />
+                                        <path d="M10 9h4" />
+                                        <path d="M9.5 21v-4a2.5 2.5 0 0 1 5 0v4" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    LOTUS Wellness
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    LOTUS Wellness provides non-interest financing for eligible healthcare providers to
+                                    acquire medical equipment through Ijarah wa Iqtina, a lease-to-own&hellip;
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-corporate-wellness.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 2: LOTUS EduPartner -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] shadow-2xs flex items-center justify-center mb-6"
+                                    aria-hidden="true">
+                                    <img src="images/lotus-edu.svg" alt="" class="w-5 h-5" aria-hidden="true">
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    LOTUS EduPartner
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    EduPartner helps eligible private primary and secondary schools pay for supplies,
+                                    equipment and improvements.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-corporate-edupartner.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Panel 3: SME -->
+                <div id="panel-sme" role="tabpanel" aria-labelledby="tab-sme" class="about-tab-panel hidden">
+                    <div class="mb-7 sm:mb-9">
+                        <p
+                            class="font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
+                            SME
+                        </p>
+                        <h2
+                            class="font-manrope font-bold text-[26px] sm:text-[32px] lg:text-[36px] leading-[1.2] tracking-[-0.025em] text-[#17183F] dark:text-white text-balance">
+                            Financing and savings built for growing businesses.
+                        </h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                        <!-- Card 1: Creative & Technology Business Financing Programme -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <!-- vuesax/outline/setting-5 -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M19 22.75C18.59 22.75 18.25 22.41 18.25 22V11C18.25 10.59 18.59 10.25 19 10.25C19.41 10.25 19.75 10.59 19.75 11V22C19.75 22.41 19.41 22.75 19 22.75Z" />
+                                        <path d="M19 7.75C18.59 7.75 18.25 7.41 18.25 7V2C18.25 1.59 18.59 1.25 19 1.25C19.41 1.25 19.75 1.59 19.75 2V7C19.75 7.41 19.41 7.75 19 7.75Z" />
+                                        <path d="M12 22.75C11.59 22.75 11.25 22.41 11.25 22V17C11.25 16.59 11.59 16.25 12 16.25C12.41 16.25 12.75 16.59 12.75 17V22C12.75 22.41 12.41 22.75 12 22.75Z" />
+                                        <path d="M12 13.75C11.59 13.75 11.25 13.41 11.25 13V2C11.25 1.59 11.59 1.25 12 1.25C12.41 1.25 12.75 1.59 12.75 2V13C12.75 13.41 12.41 13.75 12 13.75Z" />
+                                        <path d="M5 22.75C4.59 22.75 4.25 22.41 4.25 22V11C4.25 10.59 4.59 10.25 5 10.25C5.41 10.25 5.75 10.59 5.75 11V22C5.75 22.41 5.41 22.75 5 22.75Z" />
+                                        <path d="M5 7.75C4.59 7.75 4.25 7.41 4.25 7V2C4.25 1.59 4.59 1.25 5 1.25C5.41 1.25 5.75 1.59 5.75 2V7C5.75 7.41 5.41 7.75 5 7.75Z" />
+                                        <path d="M7 11.75H3C2.59 11.75 2.25 11.41 2.25 11C2.25 10.59 2.59 10.25 3 10.25H7C7.41 10.25 7.75 10.59 7.75 11C7.75 11.41 7.41 11.75 7 11.75Z" />
+                                        <path d="M21 11.75H17C16.59 11.75 16.25 11.41 16.25 11C16.25 10.59 16.59 10.25 17 10.25H21C21.41 10.25 21.75 10.59 21.75 11C21.75 11.41 21.41 11.75 21 11.75Z" />
+                                        <path d="M14 13.75H10C9.59 13.75 9.25 13.41 9.25 13C9.25 12.59 9.59 12.25 10 12.25H14C14.41 12.25 14.75 12.59 14.75 13C14.75 13.41 14.41 13.75 14 13.75Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    Creative &amp; Technology Business Financing Programme
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    The Creative &amp; Technology Business Financing Programme supports eligible
+                                    Nigerian
+                                    technology and creative businesses through single-digit financing.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-sme-creative.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 2: LOTUS FlexiSave -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <!-- vuesax/outline/wallet-1 (matches Figma SME LOTUS FlexiSave icon) -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M5.19994 10.4599C5.00994 10.4599 4.80994 10.3799 4.66994 10.2399C4.45994 10.0199 4.38994 9.69988 4.50994 9.41988L6.36994 4.97988C6.40994 4.88988 6.42994 4.82988 6.45994 4.77988C7.93994 1.36988 9.82994 0.539877 13.1699 1.81988C13.3599 1.88988 13.5099 2.03988 13.5899 2.22988C13.6699 2.41988 13.6699 2.62988 13.5899 2.81988L10.6599 9.61988C10.5399 9.89988 10.2699 10.0699 9.96994 10.0699H7.11994C6.54994 10.0699 6.00994 10.1799 5.48994 10.3999C5.39994 10.4399 5.29994 10.4599 5.19994 10.4599ZM10.6099 2.74988C9.36994 2.74988 8.60994 3.55988 7.81994 5.39988C7.80994 5.42988 7.78994 5.45988 7.77994 5.48988L6.46994 8.59988C6.68994 8.57988 6.89994 8.56988 7.11994 8.56988H9.46994L11.8799 2.96988C11.4099 2.81988 10.9899 2.74988 10.6099 2.74988Z" />
+                                        <path d="M18.29 10.2702C18.22 10.2702 18.14 10.2602 18.07 10.2402C17.69 10.1302 17.29 10.0702 16.87 10.0702H9.96998C9.71998 10.0702 9.47998 9.94024 9.33998 9.73024C9.20998 9.52024 9.17998 9.25024 9.27998 9.02024L12.18 2.29024C12.33 1.93024 12.77 1.68024 13.14 1.81024C13.26 1.85024 13.37 1.90024 13.49 1.95024L15.85 2.94024C17.23 3.51024 18.15 4.11024 18.75 4.83024C18.87 4.97024 18.97 5.12024 19.07 5.28024C19.18 5.45024 19.28 5.65024 19.35 5.86024C19.38 5.93024 19.43 6.06024 19.46 6.20024C19.74 7.15024 19.6 8.31024 19 9.81024C18.87 10.0902 18.59 10.2702 18.29 10.2702ZM11.11 8.57024H16.88C17.2 8.57024 17.51 8.60024 17.82 8.65024C18.1 7.78024 18.16 7.11024 18 6.57024C17.98 6.48024 17.96 6.44024 17.95 6.40024C17.89 6.24024 17.85 6.15024 17.8 6.07024C17.73 5.96024 17.68 5.87024 17.6 5.78024C17.17 5.26024 16.41 4.78024 15.27 4.31024L13.3 3.49024L11.11 8.57024Z" />
+                                        <path d="M15.9 22.7503H8.1C7.82 22.7503 7.56 22.7303 7.3 22.7003C3.79 22.4703 1.79 20.4603 1.55 16.9103C1.52 16.6903 1.5 16.4203 1.5 16.1503V14.2003C1.5 11.9503 2.84 9.92031 4.91 9.02031C5.62 8.72031 6.36 8.57031 7.13 8.57031H16.89C17.46 8.57031 18.01 8.65031 18.52 8.81031C20.87 9.52031 22.52 11.7403 22.52 14.2003V16.1503C22.52 16.3703 22.51 16.5803 22.5 16.7803C22.28 20.6903 20 22.7503 15.9 22.7503ZM7.12 10.0703C6.55 10.0703 6.01 10.1803 5.49 10.4003C3.97 11.0603 2.99 12.5503 2.99 14.2003V16.1503C2.99 16.3603 3.01 16.5703 3.03 16.7703C3.22 19.6203 4.62 21.0203 7.43 21.2103C7.68 21.2403 7.88 21.2603 8.09 21.2603H15.89C19.19 21.2603 20.81 19.8103 20.97 16.7103C20.98 16.5303 20.99 16.3503 20.99 16.1503V14.2003C20.99 12.3903 19.78 10.7703 18.06 10.2403C17.68 10.1303 17.28 10.0703 16.86 10.0703H7.12Z" />
+                                        <path d="M2.23999 14.9498C1.82999 14.9498 1.48999 14.6098 1.48999 14.1998V11.2698C1.48999 8.1198 3.71999 5.3998 6.79999 4.7998C7.06999 4.7498 7.34999 4.8498 7.52999 5.0598C7.69999 5.2698 7.74999 5.5698 7.63999 5.8198L5.88999 9.9998C5.80999 10.1798 5.66999 10.3198 5.49999 10.3998C3.97999 11.0598 2.99999 12.5498 2.99999 14.1998C2.98999 14.6098 2.65999 14.9498 2.23999 14.9498ZM5.59999 6.8198C4.31999 7.5398 3.38999 8.7998 3.09999 10.2698C3.53999 9.8198 4.04999 9.4398 4.62999 9.1598L5.59999 6.8198Z" />
+                                        <path d="M21.7599 14.9498C21.3499 14.9498 21.0099 14.6098 21.0099 14.1998C21.0099 12.3898 19.7999 10.7698 18.0799 10.2398C17.8799 10.1798 17.7099 10.0398 17.6199 9.84978C17.5299 9.65978 17.5199 9.43978 17.5999 9.24978C18.0699 8.07978 18.1899 7.22978 17.9999 6.56978C17.9799 6.47978 17.9599 6.43978 17.9499 6.39978C17.8199 6.10978 17.8899 5.76978 18.1199 5.54978C18.3499 5.32978 18.6999 5.27978 18.9799 5.42978C21.1599 6.56978 22.5099 8.80978 22.5099 11.2698V14.1998C22.5099 14.6098 22.1699 14.9498 21.7599 14.9498ZM19.2499 9.08978C19.8799 9.37978 20.4399 9.78978 20.9099 10.2798C20.7199 9.29978 20.2499 8.40978 19.5599 7.70978C19.5099 8.12978 19.4099 8.58978 19.2499 9.08978Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    LOTUS FlexiSave
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    FlexiSave combines profit-sharing savings with features that businesses and
+                                    organization&rsquo;s use for day-to-day banking.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-sme-flexisave.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Panel 4: Digital Banking -->
+                <div id="panel-digital" role="tabpanel" aria-labelledby="tab-digital" class="about-tab-panel hidden">
+                    <div class="mb-7 sm:mb-9">
+                        <p
+                            class="font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
+                            DIGITAL BANKING
+                        </p>
+                        <h2
+                            class="font-manrope font-bold text-[26px] sm:text-[32px] lg:text-[36px] leading-[1.2] tracking-[-0.025em] text-[#17183F] dark:text-white text-balance max-w-[660px]">
+                            Digital banking to manage your finance wherever you are.
+                        </h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                        <!-- Card 1: USSD Banking -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="9.25" />
+                                        <path d="M3 12h18" />
+                                        <path d="M12 2.75a14.5 14.5 0 0 1 0 18.5 14.5 14.5 0 0 1 0-18.5Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    USSD Banking
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Open an account, transfer funds, pay bills, buy airtime and bank with *5045# even
+                                    without mobile data.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-digital.html#ussd"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 2: Cards -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 10L12 5 2 10l10 5 10-5Z" />
+                                        <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+                                        <path d="M22 10v5" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    Cards
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Request Verve Debit, Verve Prepaid, Co-branded Multipurpose and LOTUS Mastercard
+                                    cards
+                                    for ATM, POS and online payments.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-digital.html#cards"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 3: Mobile Banking -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#F8FAFC] dark:bg-slate-900 ring-1 ring-slate-100 dark:ring-slate-800 hover:shadow-md hover:ring-[#1E0089]/20 dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] shadow-2xs flex items-center justify-center mb-6"
+                                    aria-hidden="true">
+                                    <img src="images/lotus%20spark.svg" alt="" class="w-5 h-5" aria-hidden="true">
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    Mobile Banking
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Access LOTUS Bank Ahead on iOS and Android, Khaira on WhatsApp, LOTUS Edge and
+                                    Internet Banking.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-digital.html#mobile"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 4: eNaira -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="8" r="3.5" />
+                                        <path d="M5.5 19.5a6.5 6.5 0 0 1 13 0" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    eNaira
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Use Nigeria&rsquo;s digital currency issued by the CBN for fast, secure 1:1 Naira
+                                    wallet payments.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-digital.html#enaira"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 5: E-Solutions -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="8" r="3.5" />
+                                        <path d="M5.5 19.5a6.5 6.5 0 0 1 13 0" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    E-Solutions
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Empower your business with the Lotus Lenz portal and real-time POS Terminal
+                                    collections management.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-digital.html#esolutions"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Panel 5: Islamic Banking -->
+                <div id="panel-islamic" role="tabpanel" aria-labelledby="tab-islamic" class="about-tab-panel hidden">
+                    <div class="mb-7 sm:mb-9">
+                        <p
+                            class="font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
+                            ISLAMIC BANKING
+                        </p>
+                        <h2
+                            class="font-manrope font-bold text-[26px] sm:text-[32px] lg:text-[36px] leading-[1.2] tracking-[-0.025em] text-[#17183F] dark:text-white text-balance">
+                            Shariah-compliant structures behind every LOTUS product.
+                        </h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                        <!-- Card 1: Sale-Based Financing Solutions -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <!-- vuesax/outline/moon -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12.4599 22.7501C12.2899 22.7501 12.1199 22.7501 11.9499 22.7401C6.34995 22.4901 1.66995 17.9801 1.27995 12.4801C0.939948 7.76011 3.66995 3.35011 8.06995 1.50011C9.31995 0.980114 9.97995 1.38011 10.2599 1.67011C10.5399 1.95011 10.9299 2.60011 10.4099 3.79011C9.94995 4.85011 9.71995 5.98011 9.72995 7.14011C9.74995 11.5701 13.4299 15.3301 17.9199 15.5101C18.5699 15.5401 19.2099 15.4901 19.8299 15.3801C21.1499 15.1401 21.6999 15.6701 21.9099 16.0101C22.1199 16.3501 22.3599 17.0801 21.5599 18.1601C19.4399 21.0601 16.0699 22.7501 12.4599 22.7501ZM2.76995 12.3701C3.10995 17.1301 7.16995 21.0301 12.0099 21.2401C15.2999 21.4001 18.4199 19.9001 20.3399 17.2801C20.4899 17.0701 20.5599 16.9201 20.5899 16.8401C20.4999 16.8301 20.3399 16.8201 20.0899 16.8701C19.3599 17.0001 18.5999 17.0501 17.8499 17.0201C12.5699 16.8101 8.24995 12.3801 8.21995 7.16011C8.21995 5.78011 8.48995 4.45011 9.03995 3.20011C9.13995 2.98011 9.15995 2.83011 9.16995 2.75011C9.07995 2.75011 8.91995 2.77011 8.65995 2.88011C4.84995 4.48011 2.48995 8.30011 2.76995 12.3701Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    Sale-Based Financing Solutions
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Murabaha, Istisna&rsquo;, Bai Muajjal
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-islamic-sale-based.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 2: Lease-Based Financing Solutions -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <!-- vuesax/outline/moon -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12.4599 22.7501C12.2899 22.7501 12.1199 22.7501 11.9499 22.7401C6.34995 22.4901 1.66995 17.9801 1.27995 12.4801C0.939948 7.76011 3.66995 3.35011 8.06995 1.50011C9.31995 0.980114 9.97995 1.38011 10.2599 1.67011C10.5399 1.95011 10.9299 2.60011 10.4099 3.79011C9.94995 4.85011 9.71995 5.98011 9.72995 7.14011C9.74995 11.5701 13.4299 15.3301 17.9199 15.5101C18.5699 15.5401 19.2099 15.4901 19.8299 15.3801C21.1499 15.1401 21.6999 15.6701 21.9099 16.0101C22.1199 16.3501 22.3599 17.0801 21.5599 18.1601C19.4399 21.0601 16.0699 22.7501 12.4599 22.7501ZM2.76995 12.3701C3.10995 17.1301 7.16995 21.0301 12.0099 21.2401C15.2999 21.4001 18.4199 19.9001 20.3399 17.2801C20.4899 17.0701 20.5599 16.9201 20.5899 16.8401C20.4999 16.8301 20.3399 16.8201 20.0899 16.8701C19.3599 17.0001 18.5999 17.0501 17.8499 17.0201C12.5699 16.8101 8.24995 12.3801 8.21995 7.16011C8.21995 5.78011 8.48995 4.45011 9.03995 3.20011C9.13995 2.98011 9.15995 2.83011 9.16995 2.75011C9.07995 2.75011 8.91995 2.77011 8.65995 2.88011C4.84995 4.48011 2.48995 8.30011 2.76995 12.3701Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    Lease-Based Financing Solutions
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Ijarah for Service, Ijarah
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-islamic-lease-based.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 3: Equity/Partnership-Based Solutions -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#F8FAFC] dark:bg-slate-900 ring-1 ring-slate-100 dark:ring-slate-800 hover:shadow-md hover:ring-[#1E0089]/20 dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <!-- vuesax/outline/moon -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12.4599 22.7501C12.2899 22.7501 12.1199 22.7501 11.9499 22.7401C6.34995 22.4901 1.66995 17.9801 1.27995 12.4801C0.939948 7.76011 3.66995 3.35011 8.06995 1.50011C9.31995 0.980114 9.97995 1.38011 10.2599 1.67011C10.5399 1.95011 10.9299 2.60011 10.4099 3.79011C9.94995 4.85011 9.71995 5.98011 9.72995 7.14011C9.74995 11.5701 13.4299 15.3301 17.9199 15.5101C18.5699 15.5401 19.2099 15.4901 19.8299 15.3801C21.1499 15.1401 21.6999 15.6701 21.9099 16.0101C22.1199 16.3501 22.3599 17.0801 21.5599 18.1601C19.4399 21.0601 16.0699 22.7501 12.4599 22.7501ZM2.76995 12.3701C3.10995 17.1301 7.16995 21.0301 12.0099 21.2401C15.2999 21.4001 18.4199 19.9001 20.3399 17.2801C20.4899 17.0701 20.5599 16.9201 20.5899 16.8401C20.4999 16.8301 20.3399 16.8201 20.0899 16.8701C19.3599 17.0001 18.5999 17.0501 17.8499 17.0201C12.5699 16.8101 8.24995 12.3801 8.21995 7.16011C8.21995 5.78011 8.48995 4.45011 9.03995 3.20011C9.13995 2.98011 9.15995 2.83011 9.16995 2.75011C9.07995 2.75011 8.91995 2.77011 8.65995 2.88011C4.84995 4.48011 2.48995 8.30011 2.76995 12.3701Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    Equity/Partnership-Based Solutions
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Musharakah, Mudarabah
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-islamic-equity-partnership.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 4: Fee/Service-Based Solutions -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <!-- vuesax/outline/moon -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12.4599 22.7501C12.2899 22.7501 12.1199 22.7501 11.9499 22.7401C6.34995 22.4901 1.66995 17.9801 1.27995 12.4801C0.939948 7.76011 3.66995 3.35011 8.06995 1.50011C9.31995 0.980114 9.97995 1.38011 10.2599 1.67011C10.5399 1.95011 10.9299 2.60011 10.4099 3.79011C9.94995 4.85011 9.71995 5.98011 9.72995 7.14011C9.74995 11.5701 13.4299 15.3301 17.9199 15.5101C18.5699 15.5401 19.2099 15.4901 19.8299 15.3801C21.1499 15.1401 21.6999 15.6701 21.9099 16.0101C22.1199 16.3501 22.3599 17.0801 21.5599 18.1601C19.4399 21.0601 16.0699 22.7501 12.4599 22.7501ZM2.76995 12.3701C3.10995 17.1301 7.16995 21.0301 12.0099 21.2401C15.2999 21.4001 18.4199 19.9001 20.3399 17.2801C20.4899 17.0701 20.5599 16.9201 20.5899 16.8401C20.4999 16.8301 20.3399 16.8201 20.0899 16.8701C19.3599 17.0001 18.5999 17.0501 17.8499 17.0201C12.5699 16.8101 8.24995 12.3801 8.21995 7.16011C8.21995 5.78011 8.48995 4.45011 9.03995 3.20011C9.13995 2.98011 9.15995 2.83011 9.16995 2.75011C9.07995 2.75011 8.91995 2.77011 8.65995 2.88011C4.84995 4.48011 2.48995 8.30011 2.76995 12.3701Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    Fee/Service-Based Solutions
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Wakalah, Kafalah
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-islamic-fee-service.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Card 5: Other Financing Solutions -->
+                        <article
+                            class="group relative overflow-hidden rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 hover:shadow-md dark:hover:ring-[#20D5D5]/40 p-6 sm:p-7 flex flex-col justify-between transition-[box-shadow,translate,border-color] duration-150 ease-out motion-safe:hover:-translate-y-0.5">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs flex items-center justify-center text-[#1E0089] dark:text-[#20D5D5] mb-6"
+                                    aria-hidden="true">
+                                    <!-- vuesax/outline/moon -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12.4599 22.7501C12.2899 22.7501 12.1199 22.7501 11.9499 22.7401C6.34995 22.4901 1.66995 17.9801 1.27995 12.4801C0.939948 7.76011 3.66995 3.35011 8.06995 1.50011C9.31995 0.980114 9.97995 1.38011 10.2599 1.67011C10.5399 1.95011 10.9299 2.60011 10.4099 3.79011C9.94995 4.85011 9.71995 5.98011 9.72995 7.14011C9.74995 11.5701 13.4299 15.3301 17.9199 15.5101C18.5699 15.5401 19.2099 15.4901 19.8299 15.3801C21.1499 15.1401 21.6999 15.6701 21.9099 16.0101C22.1199 16.3501 22.3599 17.0801 21.5599 18.1601C19.4399 21.0601 16.0699 22.7501 12.4599 22.7501ZM2.76995 12.3701C3.10995 17.1301 7.16995 21.0301 12.0099 21.2401C15.2999 21.4001 18.4199 19.9001 20.3399 17.2801C20.4899 17.0701 20.5599 16.9201 20.5899 16.8401C20.4999 16.8301 20.3399 16.8201 20.0899 16.8701C19.3599 17.0001 18.5999 17.0501 17.8499 17.0201C12.5699 16.8101 8.24995 12.3801 8.21995 7.16011C8.21995 5.78011 8.48995 4.45011 9.03995 3.20011C9.13995 2.98011 9.15995 2.83011 9.16995 2.75011C9.07995 2.75011 8.91995 2.77011 8.65995 2.88011C4.84995 4.48011 2.48995 8.30011 2.76995 12.3701Z" />
+                                    </svg>
+                                </div>
+                                <h3
+                                    class="font-manrope font-bold text-[18px] sm:text-[20px] leading-[1.3] text-[#17183F] dark:text-white mb-2.5">
+                                    Other Financing Solutions
+                                </h3>
+                                <p
+                                    class="font-figtree text-[13px] sm:text-[13.5px] leading-[1.6] text-[#64748B] dark:text-slate-300 mb-6">
+                                    Qard
+                                </p>
+                            </div>
+                            <div>
+                                <a href="product-islamic-other.html"
+                                    class="inline-flex items-center gap-2 font-figtree font-semibold text-[13px] text-[#1E0089] dark:text-[#20D5D5] after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E0089] rounded-xs">
+                                    <span>Learn more</span>
+                                    <i data-iconsax="arrow-right-01" data-type="linear"
+                                        class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1"
+                                        aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ready to Bank CTA Banner -->
+        <section class="bg-white dark:bg-slate-950 pt-6 sm:pt-10 pb-0 overflow-hidden"
+            aria-labelledby="ready-to-bank-heading">
+            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10" data-aos="fade-up">
+                <div class="relative pt-4 sm:pt-5 pb-7 sm:pb-9 lg:pb-11">
+                    <div
+                        class="rounded-[16px] sm:rounded-[20px] bg-[#1E0089] px-6 py-7 sm:px-10 sm:py-8 lg:px-12 lg:py-9 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 sm:pr-[95px] md:pr-[105px] lg:pr-[115px]">
+                        <div class="relative z-10">
+                            <h2 id="ready-to-bank-heading"
+                                class="font-manrope font-bold text-[20px] sm:text-[24px] leading-[1.25] text-white mb-1.5">
+                                Ready to bank with LOTUS?
+                            </h2>
+                            <p class="font-figtree text-[13px] sm:text-[14px] text-white/85">
+                                Open an account online in a few steps.
+                            </p>
+                        </div>
+                        <div class="relative z-10 shrink-0">
+                            <a href="contact.html#contact-form"
+                                class="inline-flex items-center justify-center gap-2.5 bg-[#20D5D5] hover:bg-[#19BEBE] font-figtree font-semibold text-[13px] sm:text-[14px] text-[#0D1321] px-6 py-3 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                                <span>Open an account</span>
+                                <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
+                                    aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <img src="images/footer2.png" alt="" aria-hidden="true"
+                        class="hidden sm:block pointer-events-none select-none absolute -bottom-[40px] md:-bottom-[45px] lg:-bottom-[50px] -right-4 md:-right-6 lg:-right-8 w-[210px] md:w-[235px] lg:w-[260px] h-auto object-contain z-20">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1E0089] text-white font-figtree relative overflow-hidden" aria-label="Site footer">
+        <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 pt-10 sm:pt-16 pb-8 sm:pb-10 relative z-10">
+            <!-- Top Header, Mission Statement & Legal Bar -->
+            <div class="flex flex-col">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-7 mb-7">
+                    <div class="order-2 sm:order-1 flex items-center justify-between sm:justify-start gap-6 sm:gap-8">
+                        <img src="images/footer.svg" alt="LOTUS Bank" class="h-[44px] sm:h-[60px] w-auto dark:hidden">
+                        <img src="images/darklogo2.svg" alt="LOTUS Bank" class="hidden dark:block h-[44px] sm:h-[60px] w-auto">
+                        <img src="images/Vector (1).svg" alt="NIFI Non-Interest Financial Institution"
+                            class="h-[44px] sm:h-[60px] w-auto">
+                    </div>
+
+                    <div class="order-1 sm:order-2 flex justify-center sm:justify-end">
+                        <button type="button" id="sitemap-toggle-btn"
+                            class="inline-flex items-center gap-2 min-h-[44px] px-2 font-figtree text-[14px] sm:text-[15px] font-medium text-white/95 hover:text-white transition-[color,scale] duration-150 ease-out motion-safe:active:scale-[0.97] cursor-pointer rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]"
+                            aria-expanded="false" aria-controls="footer-sitemap">
+                            <span>View Sitemap</span>
+                            <svg id="sitemap-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150 ease-out" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M19.9201 8.9502L13.4001 15.4702C12.6301 16.2402 11.3701 16.2402 10.6001 15.4702L4.08008 8.9502" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mission Statement (below Legal on mobile, above Legal on desktop) -->
+                <p
+                    class="order-3 sm:order-2 font-figtree text-[12px] sm:text-[13px] font-normal leading-[1.65] text-white/85 max-w-[560px] mb-7">
+                    We are committed to deepening financial inclusion and broadening<br class="hidden sm:inline">
+                    the array of non-interest products available to the banked, unbanked, and under-banked population
+                </p>
+
+                <!-- Legal Links (above Mission on mobile, below Mission on desktop) -->
+                <nav aria-label="Legal"
+                    class="order-2 sm:order-3 flex flex-wrap items-center justify-between sm:justify-start gap-4 sm:gap-14 font-figtree text-[12px] sm:text-[13px] font-normal text-white/90 mb-7 sm:mb-0">
+                    <a href="legal.html#privacy"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Privacy
+                        Policy</a>
+                    <a href="legal.html#cookies"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Cookie
+                        Policy</a>
+                    <a href="legal.html#terms"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Terms
+                        of use</a>
+                </nav>
+            </div>
+
+            <!-- Collapsible Sitemap -->
+            <div id="footer-sitemap" class="faq-panel" data-open="false" inert>
+                <div class="faq-panel-inner">
+                    <div class="pt-7 sm:pt-10 pb-2 grid grid-cols-1 lg:grid-cols-[180px_minmax(280px,360px)_1fr] gap-8 lg:gap-10 xl:gap-14">
+                        <!-- Social Links -->
+                        <div class="flex flex-wrap items-start content-start gap-3 lg:max-w-[180px]">
+                            <!-- bxl:facebook -->
+                            <a href="https://www.facebook.com/LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on Facebook"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M13.397 20.997v-8.196h2.765l.411-3.209h-3.176V7.548c0-.926.258-1.56 1.587-1.56h1.684V3.127A22.336 22.336 0 0 0 14.201 3c-2.444 0-4.122 1.492-4.122 4.231v2.355H7.332v3.209h2.753v8.202h3.312z" />
+                                </svg>
+                            </a>
+                            <!-- bi:twitter-x -->
+                            <a href="https://x.com/LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on X"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-4 h-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                            </a>
+                            <!-- akar-icons:instagram-fill -->
+                            <a href="https://www.instagram.com/lotusbankng" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on Instagram"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M7.465 1.066C8.638 1.012 9.012 1 12 1s3.362.013 4.534.066c1.172.053 1.972.24 2.672.511.733.277 1.398.71 1.948 1.27.56.549.992 1.213 1.268 1.947.272.7.458 1.5.512 2.67C22.988 8.639 23 9.013 23 12s-.013 3.362-.066 4.535c-.053 1.17-.24 1.97-.512 2.67a5.396 5.396 0 0 1-1.268 1.949 5.39 5.39 0 0 1-1.948 1.268c-.7.272-1.5.458-2.67.512-1.174.054-1.548.066-4.536.066-2.988 0-3.362-.013-4.535-.066-1.17-.053-1.97-.24-2.67-.512a5.397 5.397 0 0 1-1.949-1.268 5.392 5.392 0 0 1-1.269-1.948c-.271-.7-.457-1.5-.511-2.67C1.012 15.361 1 14.987 1 12s.013-3.362.066-4.534c.053-1.172.24-1.972.511-2.672a5.396 5.396 0 0 1 1.27-1.948 5.392 5.392 0 0 1 1.947-1.269c.7-.271 1.5-.457 2.67-.511Zm8.98 1.98c-1.16-.053-1.508-.064-4.445-.064-2.937 0-3.285.011-4.445.064-1.073.049-1.655.228-2.043.379-.513.2-.88.437-1.265.822a3.412 3.412 0 0 0-.822 1.265c-.151.388-.33.97-.379 2.043-.053 1.16-.064 1.508-.064 4.445 0 2.937.011 3.285.064 4.445.049 1.073.228 1.655.379 2.043.176.477.457.91.822 1.265.355.365.788.646 1.265.822.388.151.97.33 2.043.379 1.16.053 1.507.064 4.445.064 2.938 0 3.285-.011 4.445-.064 1.073-.049 1.655-.228 2.043-.379.513-.2.88-.437 1.265-.822.365-.355.646-.788.822-1.265.151-.388.33-.97.379-2.043.053-1.16.064-1.508.064-4.445 0-2.937-.011-3.285-.064-4.445-.049-1.073-.228-1.655-.379-2.043-.2-.513-.437-.88-.822-1.265a3.413 3.413 0 0 0-1.265-.822c-.388-.151-.97-.33-2.043-.379Zm-5.85 12.345a3.669 3.669 0 0 0 4-5.986 3.67 3.67 0 1 0-4 5.986ZM8.002 8.002a5.654 5.654 0 1 1 7.996 7.996 5.654 5.654 0 0 1-7.996-7.996Zm10.906-.814a1.337 1.337 0 1 0-1.89-1.89 1.337 1.337 0 0 0 1.89 1.89Z" />
+                                </svg>
+                            </a>
+                            <!-- YouTube logo -->
+                            <a href="https://www.youtube.com/@LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on YouTube"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.1V8.9L15.4 12 10 15.1Z" />
+                                </svg>
+                            </a>
+                            <!-- LinkedIn_logo_In-Black -->
+                            <a href="https://www.linkedin.com/company/lotusbankng" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on LinkedIn"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <!-- Contact Us -->
+                        <div class="font-figtree text-[13px] text-white/85 space-y-2.5">
+                            <p class="font-figtree font-semibold text-white text-[13px] mb-3">Contact Us</p>
+                            <p class="font-figtree tabular-nums">Phone: <a href="tel:0700568872265" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">0700 568 872 265 (0700 LOTUS BANK)</a></p>
+                            <p class="font-figtree">Email: <a href="mailto:support@lotusbank.com" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">support@lotusbank.com</a></p>
+                            <p class="font-figtree"><a href="mailto:complaints@lotusbank.com" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">complaints@lotusbank.com</a></p>
+                            <p class="font-figtree">39c Ahmed Onibudo Street, Victoria Island, Lagos.</p>
+                            <div class="pt-3">
+                                <a href="https://wa.me/2349119888880" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#2DA771] hover:bg-[#258E5F] border border-white/25 text-white font-figtree font-semibold text-[14px] leading-[22px] tracking-[0px] align-middle px-6 py-3 transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                                    <span>Chat with us on WhatsApp</span>
+                                    <!-- fi-rs-comment-check -->
+                                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path
+                                            d="M12 2.25C6.615 2.25 2.25 6.615 2.25 12V21.75H12C17.385 21.75 21.75 17.385 21.75 12C21.75 6.615 17.385 2.25 12 2.25Z" />
+                                        <path d="M8.5 12.25L10.9 14.65L15.75 9.6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Services & Quick Links -->
+                        <div class="grid grid-cols-2 lg:grid-cols-[165px_1fr] gap-6 sm:gap-10 font-figtree text-[13px]">
+                            <nav aria-label="Services" class="order-2 sm:order-1 font-figtree">
+                                <p class="font-figtree font-semibold text-white mb-3">Services</p>
+                                <ul class="space-y-2 text-white/85 font-figtree">
+                                    <li><a href="product-digital.html#mobile" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Online Banking</a></li>
+                                    <li><a href="product-digital.html#esolutions" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS Lenz</a></li>
+                                    <li><a href="product-digital.html#ussd" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">USSD Banking</a></li>
+                                    <li><a href="product-digital.html#enaira" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">eNaira</a></li>
+                                    <li><a href="product-digital.html#mobile" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Mobile Banking</a></li>
+                                    <li><a href="product-digital.html#esolutions" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">E-Solutions</a></li>
+                                    <li><a href="resources.html#financial-statements" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Investor relations</a></li>
+                                </ul>
+                            </nav>
+
+                            <nav aria-label="Quick Links" class="order-1 sm:order-2 font-figtree">
+                                <p class="font-figtree font-semibold text-white mb-3">Quick Links</p>
+                                <ul class="space-y-2 text-white/85 font-figtree">
+                                    <li><a href="contact.html#contact-form" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Create Account</a></li>
+                                    <li class="sm:hidden"><a href="about.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">About Us</a></li>
+                                    <li><a href="whistleblowing-statement.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Whistle Blower</a></li>
+                                    <li><a href="aml-statement.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Anti-Money Laundering Statement</a></li>
+                                    <li><a href="whistleblowing-report.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Whistleblowing Channel</a></li>
+                                    <li><a href="resources.html#financial-statements" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Financial Statement</a></li>
+                                    <li><a href="ims-policy.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">IMS Policy Statement</a></li>
+                                    <li><a href="careers.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Careers</a></li>
+                                    <li><a href="security-tips.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Security Tips</a></li>
+                                    <li><a href="dormant-accounts.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Dormant Account</a></li>
+                                    <li><a href="agent-list.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Agency Banking Agents</a></li>
+                                    <li><a href="insider-trading-policy.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Bank Insider Trading And Related Party Transaction Policy</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Regulatory Badges -->
+            <div
+                class="mt-10 sm:mt-14 pt-7 sm:pt-0 border-t border-white/10 sm:border-t-0 flex flex-col sm:flex-row items-start sm:items-center sm:justify-center gap-4 sm:gap-8">
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/flag.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Licensed by the CBN</span>
+                </div>
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/ndic.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Deposits insured by NDIC</span>
+                </div>
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/nifi.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Non-Interest Financial Institution</span>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-10 sm:mt-12 pt-6 border-t border-white/10 text-center">
+                <p class="font-figtree text-[11px] sm:text-[12px] font-normal text-[#20D5D5]">
+                    &copy; 2026 LOTUS Bank. All Right Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="node_modules/aos/dist/aos.js"></script>
+    <script>
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            AOS.init({
+                duration: 300,
+                easing: 'ease-out',
+                once: true,
+                offset: 60,
+                disable: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+            });
+        }
+    </script>
+
+    <!-- Iconsax Icons & Interactive Logic -->
+    <script>
+        (function () {
+            const ICONSAX_SVGS = {
+                'volume-high:linear': '<path d="M2 9.99979V13.9998C2 15.9998 3 16.9998 5 16.9998H6.43C6.8 16.9998 7.17 17.1098 7.49 17.2998L10.41 19.1298C12.93 20.7098 15 19.5598 15 16.5898V7.40979C15 4.42979 12.93 3.28979 10.41 4.86979L7.49 6.69979C7.17 6.88979 6.8 6.99979 6.43 6.99979H5C3 6.99979 2 7.99979 2 9.99979Z" stroke="currentColor" stroke-width="1.5"/><path d="M18 8C19.78 10.37 19.78 13.63 18 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.83 5.5C22.72 9.35 22.72 14.65 19.83 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'moon:linear': '<path d="M2.02997 12.42C2.38997 17.57 6.75997 21.76 11.99 21.99C15.68 22.15 18.98 20.43 20.96 17.72C21.78 16.61 21.34 15.87 19.97 16.12C19.3 16.24 18.61 16.29 17.89 16.26C13 16.06 8.99997 11.97 8.97997 7.13996C8.96997 5.83996 9.23997 4.60996 9.72997 3.48996C10.27 2.24996 9.61997 1.65996 8.36997 2.18996C4.40997 3.85996 1.69997 7.84996 2.02997 12.42Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'arrow-down:linear': '<path d="M19.9201 8.9502L13.4001 15.4702C12.6301 16.2402 11.3701 16.2402 10.6001 15.4702L4.08008 8.9502" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>',
+                'lock:linear': '<rect width="18" height="11" x="3" y="11" rx="2" ry="2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+                'arrow-right-01:linear': '<path d="M14.4302 5.92969L20.5002 11.9997L14.4302 18.0697" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 12H20.33" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>',
+                'add:linear': '<path d="M6 12H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 18V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'hamberger-menu:linear': '<path d="M3 7H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 12H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 17H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>'
+            };
+
+            document.querySelectorAll('i[data-iconsax]').forEach((el) => {
+                const name = el.getAttribute('data-iconsax');
+                const type = el.getAttribute('data-type') || 'linear';
+                const inner = ICONSAX_SVGS[`${name}:${type}`];
+                if (!inner) return;
+                const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+                svg.setAttribute('viewBox', '0 0 24 24');
+                svg.setAttribute('fill', 'none');
+                for (const attr of el.attributes) {
+                    if (attr.name !== 'data-iconsax' && attr.name !== 'data-type') {
+                        svg.setAttribute(attr.name, attr.value);
+                    }
+                }
+                svg.innerHTML = inner;
+                el.replaceWith(svg);
+            });
+
+            const html = document.documentElement;
+
+            function setupDropdown(btnId, menuId, chevronId) {
+                const btn = document.getElementById(btnId);
+                const menu = document.getElementById(menuId);
+                const chevron = chevronId ? document.getElementById(chevronId) : null;
+                if (!btn || !menu) return;
+
+                btn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    const isOpen = !menu.classList.contains('hidden');
+                    closeAllDropdowns();
+                    if (!isOpen) {
+                        menu.classList.remove('hidden');
+                        btn.setAttribute('aria-expanded', 'true');
+                        if (chevron) chevron.classList.add('rotate-180');
+                    }
+                });
+            }
+
+            function closeAllDropdowns() {
+                const pairs = [
+                    ['products-btn', 'products-menu', 'products-chevron'],
+                    ['language-btn', 'language-menu', 'language-chevron']
+                ];
+                pairs.forEach(([bId, mId, cId]) => {
+                    const b = document.getElementById(bId);
+                    const m = document.getElementById(mId);
+                    const c = document.getElementById(cId);
+                    if (m && !m.classList.contains('hidden')) m.classList.add('hidden');
+                    if (b) b.setAttribute('aria-expanded', 'false');
+                    if (c) c.classList.remove('rotate-180');
+                });
+            }
+
+            setupDropdown('products-btn', 'products-menu', 'products-chevron');
+            setupDropdown('language-btn', 'language-menu', 'language-chevron');
+
+            document.addEventListener('click', closeAllDropdowns);
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeAllDropdowns();
+            });
+
+            // Language selection
+            const languageLabel = document.getElementById('language-label');
+            document.querySelectorAll('.lang-option').forEach((item) => {
+                item.addEventListener('click', function () {
+                    if (languageLabel) {
+                        languageLabel.textContent = this.dataset.lang || 'Select Language';
+                    }
+                    closeAllDropdowns();
+                });
+            });
+
+            // Dark mode toggle with transition suppression
+            function toggleDarkMode() {
+                html.classList.add('theme-switching');
+                const isDark = html.classList.toggle('dark');
+                void html.offsetHeight;
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => html.classList.remove('theme-switching'));
+                });
+
+                const btn = document.getElementById('dark-mode-btn');
+                const label = document.getElementById('dark-mode-label');
+                if (btn) btn.setAttribute('aria-pressed', String(isDark));
+                if (label) label.textContent = isDark ? 'Light mode' : 'Dark mode';
+            }
+
+            const darkBtn = document.getElementById('dark-mode-btn');
+            const mobileDarkBtn = document.getElementById('mobile-dark-mode-btn');
+            if (darkBtn) darkBtn.addEventListener('click', toggleDarkMode);
+            if (mobileDarkBtn) mobileDarkBtn.addEventListener('click', toggleDarkMode);
+
+            // Search Modal toggle (Mobile & Desktop)
+            const searchModal = document.getElementById('header-search-modal');
+            const searchToggle = document.getElementById('search-toggle-btn');
+            const searchClose = document.getElementById('search-close-btn');
+            const searchInput = document.getElementById('header-search-input');
+            const mobileSearchBtn = document.getElementById('mobile-search-btn');
+            const mobileHeaderSearchBtn = document.getElementById('mobile-header-search-btn');
+            let lastSearchTrigger = null;
+
+            function setSearchExpanded(expanded) {
+                if (searchToggle) searchToggle.setAttribute('aria-expanded', String(expanded));
+                if (mobileHeaderSearchBtn) mobileHeaderSearchBtn.setAttribute('aria-expanded', String(expanded));
+                if (mobileSearchBtn) mobileSearchBtn.setAttribute('aria-expanded', String(expanded));
+            }
+
+            function openSearchModal(triggerEl) {
+                if (!searchModal) return;
+                lastSearchTrigger = triggerEl || document.activeElement;
+                if (typeof closeMobileMenu === 'function') closeMobileMenu(false);
+                searchModal.classList.remove('hidden');
+                setSearchExpanded(true);
+                if (searchInput) setTimeout(() => searchInput.focus(), 10);
+            }
+
+            function closeSearchModal() {
+                if (!searchModal || searchModal.classList.contains('hidden')) return;
+                searchModal.classList.add('hidden');
+                setSearchExpanded(false);
+                if (lastSearchTrigger && lastSearchTrigger.offsetParent !== null && typeof lastSearchTrigger.focus === 'function') {
+                    lastSearchTrigger.focus();
+                } else if (mobileHeaderSearchBtn && mobileHeaderSearchBtn.offsetParent !== null) {
+                    mobileHeaderSearchBtn.focus();
+                } else if (searchToggle) {
+                    searchToggle.focus();
+                }
+            }
+
+            if (searchToggle) searchToggle.addEventListener('click', () => openSearchModal(searchToggle));
+            if (mobileSearchBtn) mobileSearchBtn.addEventListener('click', () => openSearchModal(mobileSearchBtn));
+            if (mobileHeaderSearchBtn) mobileHeaderSearchBtn.addEventListener('click', () => openSearchModal(mobileHeaderSearchBtn));
+            if (searchClose) searchClose.addEventListener('click', closeSearchModal);
+            if (searchModal) {
+                searchModal.addEventListener('click', function (e) {
+                    if (e.target === searchModal) closeSearchModal();
+                });
+            }
+
+            // Read aloud (Web Speech API)
+            const readAloudBtn = document.getElementById('read-aloud-btn');
+            if (readAloudBtn) {
+                readAloudBtn.addEventListener('click', function () {
+                    if (!('speechSynthesis' in window)) return;
+                    if (window.speechSynthesis.speaking) {
+                        window.speechSynthesis.cancel();
+                        readAloudBtn.setAttribute('aria-pressed', 'false');
+                        return;
+                    }
+                    const utterance = new SpeechSynthesisUtterance(
+                        'LOTUS Bank Products. Banking that fits how you live and grow. Non-interest accounts, savings and financing built on Shariah-compliant structures.'
+                    );
+                    utterance.onend = () => readAloudBtn.setAttribute('aria-pressed', 'false');
+                    readAloudBtn.setAttribute('aria-pressed', 'true');
+                    window.speechSynthesis.speak(utterance);
+                });
+            }
+
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('mobile-menu-open-icon');
+            const closeIcon = document.getElementById('mobile-menu-close-icon');
+            function closeMobileMenu(restoreFocus) {
+                if (!mobileMenu || mobileMenu.classList.contains('hidden')) return;
+                mobileMenu.classList.add('hidden');
+                if (mobileMenuBtn) {
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    mobileMenuBtn.setAttribute('aria-label', 'Open navigation menu');
+                    if (restoreFocus) mobileMenuBtn.focus();
+                }
+                if (openIcon) openIcon.classList.remove('hidden');
+                if (closeIcon) closeIcon.classList.add('hidden');
+            }
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function () {
+                    const isHidden = mobileMenu.classList.contains('hidden');
+                    mobileMenu.classList.toggle('hidden', !isHidden);
+                    mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+                    mobileMenuBtn.setAttribute('aria-label', isHidden ? 'Close navigation menu' : 'Open navigation menu');
+                    if (openIcon) openIcon.classList.toggle('hidden', isHidden);
+                    if (closeIcon) closeIcon.classList.toggle('hidden', !isHidden);
+                });
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key !== 'Escape') return;
+                closeSearchModal();
+                closeMobileMenu(true);
+            });
+
+            // Mobile products submenu
+            const mobileProductsBtn = document.getElementById('mobile-products-btn');
+            const mobileProductsMenu = document.getElementById('mobile-products-menu');
+            const mobileProductsChevron = document.getElementById('mobile-products-chevron');
+            if (mobileProductsBtn && mobileProductsMenu) {
+                mobileProductsBtn.addEventListener('click', function () {
+                    const isHidden = mobileProductsMenu.classList.contains('hidden');
+                    mobileProductsMenu.classList.toggle('hidden', !isHidden);
+                    mobileProductsBtn.setAttribute('aria-expanded', String(isHidden));
+                    if (mobileProductsChevron) mobileProductsChevron.classList.toggle('rotate-180', isHidden);
+                });
+            }
+
+            // Product Category Tabs (accessible roving tabindex + animated indicator)
+            const productsTablist = document.getElementById('products-tablist');
+            const tabs = {
+                personal: {
+                    btn: document.getElementById('tab-personal'),
+                    panel: document.getElementById('panel-personal')
+                },
+                corporate: {
+                    btn: document.getElementById('tab-corporate'),
+                    panel: document.getElementById('panel-corporate')
+                },
+                sme: {
+                    btn: document.getElementById('tab-sme'),
+                    panel: document.getElementById('panel-sme')
+                },
+                digital: {
+                    btn: document.getElementById('tab-digital'),
+                    panel: document.getElementById('panel-digital')
+                },
+                islamic: {
+                    btn: document.getElementById('tab-islamic'),
+                    panel: document.getElementById('panel-islamic')
+                }
+            };
+            const tabOrder = ['personal', 'corporate', 'sme', 'digital', 'islamic'];
+            let currentTab = 'personal';
+
+            function positionIndicator(activeBtn) {
+                if (!productsTablist || !activeBtn) return;
+                productsTablist.style.setProperty('--tab-x', activeBtn.offsetLeft + 'px');
+                productsTablist.style.setProperty('--tab-w', activeBtn.offsetWidth + 'px');
+            }
+
+            function switchProductTab(mode, options) {
+                if (!tabs[mode]) mode = 'personal';
+                const opts = options || {};
+                const focusTab = Boolean(opts.focusTab);
+                const skipAnimation = Boolean(opts.skipAnimation);
+                const target = tabs[mode];
+
+                if (mode === currentTab && !skipAnimation) {
+                    if (focusTab && target.btn) target.btn.focus();
+                    return;
+                }
+
+                currentTab = mode;
+                if (productsTablist) productsTablist.setAttribute('data-active-tab', mode);
+
+                tabOrder.forEach((key) => {
+                    const entry = tabs[key];
+                    const isActive = key === mode;
+                    if (entry.panel) {
+                        if (!isActive) {
+                            entry.panel.classList.add('hidden');
+                        } else if (skipAnimation) {
+                            entry.panel.removeAttribute('data-entering');
+                            entry.panel.classList.remove('hidden');
+                        } else {
+                            entry.panel.setAttribute('data-entering', 'true');
+                            entry.panel.classList.remove('hidden');
+                            requestAnimationFrame(() => {
+                                requestAnimationFrame(() => entry.panel.removeAttribute('data-entering'));
+                            });
+                        }
+                    }
+
+                    if (entry.btn) {
+                        entry.btn.setAttribute('aria-selected', String(isActive));
+                        entry.btn.setAttribute('tabindex', isActive ? '0' : '-1');
+                        entry.btn.className = isActive
+                            ? 'relative z-10 rounded-full font-figtree font-semibold text-[12px] sm:text-[13px] px-4 sm:px-5 py-2 sm:py-2.5 text-white whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]'
+                            : 'relative z-10 rounded-full font-figtree font-medium text-[12px] sm:text-[13px] px-4 sm:px-5 py-2 sm:py-2.5 text-[#17183F] hover:text-[#1E0089] whitespace-nowrap transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]';
+                    }
+                });
+
+                positionIndicator(target.btn);
+                if (target.btn && typeof target.btn.scrollIntoView === 'function' && !skipAnimation) {
+                    target.btn.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+                }
+                if (focusTab && target.btn) target.btn.focus();
+            }
+
+            function resolveHashTab() {
+                const h = window.location.hash.toLowerCase();
+                if (h === '#corporate') return 'corporate';
+                if (h === '#sme') return 'sme';
+                if (h === '#digital' || h === '#digital-banking') return 'digital';
+                if (h === '#islamic' || h === '#islamic-banking') return 'islamic';
+                return 'personal';
+            }
+
+            if (productsTablist) {
+                const initialMode = resolveHashTab();
+                switchProductTab(initialMode, { skipAnimation: true });
+                requestAnimationFrame(() => {
+                    positionIndicator(tabs[currentTab].btn);
+                    requestAnimationFrame(() => productsTablist.setAttribute('data-ready', 'true'));
+                });
+
+                if (document.fonts && document.fonts.ready) {
+                    document.fonts.ready.then(() => positionIndicator(tabs[currentTab].btn));
+                }
+
+                window.addEventListener('resize', () => positionIndicator(tabs[currentTab].btn));
+                window.addEventListener('hashchange', () => switchProductTab(resolveHashTab(), { skipAnimation: false }));
+
+                tabOrder.forEach((key) => {
+                    const btn = tabs[key].btn;
+                    if (btn) btn.addEventListener('click', () => {
+                        history.replaceState(null, '', '#' + key);
+                        switchProductTab(key, { focusTab: false });
+                    });
+                });
+
+                productsTablist.addEventListener('keydown', function (e) {
+                    const idx = tabOrder.indexOf(currentTab);
+                    let nextKey = null;
+                    if (e.key === 'ArrowRight') nextKey = tabOrder[(idx + 1) % tabOrder.length];
+                    else if (e.key === 'ArrowLeft') nextKey = tabOrder[(idx - 1 + tabOrder.length) % tabOrder.length];
+                    else if (e.key === 'Home') nextKey = tabOrder[0];
+                    else if (e.key === 'End') nextKey = tabOrder[tabOrder.length - 1];
+                    if (nextKey) {
+                        e.preventDefault();
+                        history.replaceState(null, '', '#' + nextKey);
+                        switchProductTab(nextKey, { focusTab: true });
+                    }
+                });
+            }
+
+            // Footer Sitemap toggle
+            const sitemapBtn = document.getElementById('sitemap-toggle-btn');
+            const sitemapPanel = document.getElementById('footer-sitemap');
+            const sitemapChevron = document.getElementById('sitemap-chevron');
+            if (sitemapBtn && sitemapPanel) {
+                sitemapBtn.addEventListener('click', function () {
+                    const willOpen = this.getAttribute('aria-expanded') !== 'true';
+                    this.setAttribute('aria-expanded', String(willOpen));
+                    sitemapPanel.setAttribute('data-open', String(willOpen));
+                    sitemapPanel.inert = !willOpen;
+                    if (sitemapChevron) sitemapChevron.classList.toggle('rotate-180', willOpen);
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>
