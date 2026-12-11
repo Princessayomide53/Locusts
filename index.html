@@ -1065,11 +1065,9 @@
 
                 <!-- Map + Branch List Card -->
                 <div data-aos="fade-up" data-aos-delay="100"
-                    class="rounded-tl-none rounded-tr-[28px] sm:rounded-tr-[48px] lg:rounded-tr-[72px] rounded-br-none rounded-bl-[28px] sm:rounded-bl-[48px] lg:rounded-bl-[72px] bg-white dark:bg-slate-900 p-4 sm:px-[30px] sm:py-6 shadow-xs ring-1 ring-slate-100 dark:ring-slate-800 flex flex-col lg:flex-row lg:justify-between items-center lg:items-start gap-6 lg:gap-8 xl:gap-10">
                     class="rounded-tl-none rounded-tr-[28px] sm:rounded-tr-[48px] lg:rounded-tr-[72px] rounded-br-none rounded-bl-[28px] sm:rounded-bl-[48px] lg:rounded-bl-[72px] bg-white dark:bg-slate-900 p-4 sm:px-[30px] sm:py-6 shadow-xs ring-1 ring-slate-100 dark:ring-slate-800 grid grid-cols-1 lg:grid-cols-12 items-start gap-6 lg:gap-8 xl:gap-10">
                     <!-- Live Google Map -->
                     <div
-                        class="w-full max-w-[642px] lg:w-[440px] xl:w-[540px] min-[1340px]:w-[580px] shrink-0 h-[200px] sm:h-[380px] lg:h-[487px] rounded-[20px] sm:rounded-[24px] overflow-hidden opacity-100 bg-[#E4F4F5] dark:bg-slate-800 p-2.5 sm:p-3">
                         class="lg:col-span-6 xl:col-span-7 w-full h-[240px] sm:h-[360px] lg:h-[487px] rounded-[20px] sm:rounded-[24px] overflow-hidden opacity-100 bg-[#E4F4F5] dark:bg-slate-800 p-2.5 sm:p-3">
                         <iframe id="lotus-google-map" title="LOTUS Bank branch and ATM map"
                             class="w-full h-full rounded-[10px] sm:rounded-[12px] border-0" loading="lazy"
@@ -1078,7 +1076,6 @@
                     </div>
 
                     <!-- Branch List -->
-                    <div id="branch-list-scroll" class="w-full lg:w-[400px] xl:w-[557px] shrink-0 flex flex-col justify-start max-h-[360px] lg:max-h-none lg:h-[487px] overflow-y-auto overscroll-contain pr-1 sm:pr-2">
                     <div id="branch-list-scroll" class="lg:col-span-6 xl:col-span-5 w-full flex flex-col justify-start items-stretch max-h-[360px] lg:max-h-none lg:h-[487px] overflow-y-auto overscroll-contain pr-1 sm:pr-2">
                         <ul id="branch-list"
                             class="divide-y divide-slate-100 dark:divide-slate-800 w-full flex flex-col">
@@ -2636,8 +2633,8 @@
                 let charIdx = 0;
                 let isErasing = false;
                 const totalChars = textTargets.reduce((sum, t) => sum + t.text.length, 0);
-                const typeDelayMs = totalChars > 55 ? 24 : 34;
-                const eraseDelayMs = 18;
+                const typeDelayMs = totalChars > 55 ? 60 : 85;
+                const eraseDelayMs = 50;
 
                 function step() {
                     if (!isErasing) {
