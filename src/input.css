@@ -338,3 +338,134 @@
     filter: blur(4px);
   }
 }
+
+/* Hero Headline Typing Cursor */
+@keyframes lotus-typing-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.hero-typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 0.9em;
+  margin-inline-start: 4px;
+  vertical-align: -0.08em;
+  background-color: #20D5D5;
+  animation: lotus-typing-blink 0.8s step-end infinite;
+}
+
+/* Mobile App Phone Mockup Entrance on Section Mount */
+.phone-mount-anim {
+  will-change: opacity, translate, scale;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .phone-mount-anim[data-mounted="false"] {
+    opacity: 0;
+    translate: 0 28px;
+    scale: 0.96;
+    transition: none;
+  }
+
+  .phone-mount-anim[data-mounted="true"] {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+    will-change: auto;
+    transition:
+      opacity 550ms cubic-bezier(0.2, 0, 0, 1),
+      translate 550ms cubic-bezier(0.2, 0, 0, 1),
+      scale 550ms cubic-bezier(0.2, 0, 0, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-typing-cursor {
+    display: none !important;
+  }
+
+  .phone-mount-anim[data-mounted="false"],
+  .phone-mount-anim[data-mounted="true"] {
+    opacity: 1 !important;
+    translate: none !important;
+    scale: 1 !important;
+    transition: none !important;
+  }
+}
+
+/* License Badges Horizontal Marquee */
+@keyframes lotus-license-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.license-marquee-viewport {
+  overflow: hidden;
+  width: 100%;
+  container-type: inline-size;
+}
+
+.license-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: lotus-license-marquee 12s linear infinite;
+}
+
+.license-marquee-viewport:hover .license-marquee-track,
+.license-marquee-viewport:focus-within .license-marquee-track {
+  animation-play-state: paused;
+}
+
+.license-marquee-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  min-width: 100cqi;
+  gap: 2.25rem;
+  padding-inline: 1.125rem;
+}
+
+@media (min-width: 640px) {
+  .license-marquee-group {
+    gap: 3rem;
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .license-marquee-group {
+    justify-content: space-around;
+    padding-inline: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .license-marquee-track {
+    animation: none !important;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .license-marquee-group {
+    flex-wrap: wrap;
+    justify-content: center;
+    min-width: 0;
+    width: 100%;
+    gap: 1.5rem 2.5rem;
+    padding-inline: 1rem;
+  }
+
+  .license-marquee-clone {
+    display: none !important;
+  }
+}

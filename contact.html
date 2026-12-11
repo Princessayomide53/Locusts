@@ -11,6 +11,7 @@
         href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="node_modules/aos/dist/aos.css">
+        <script>try{if(localStorage.getItem('lotus_theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
     <link rel="stylesheet" href="dist/output.css">
 </head>
 
@@ -200,7 +201,7 @@
                             <a href="products.html#sme"
                                 class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
                                 role="menuitem">SME Banking</a>
-                            <a href="product-digital.html"
+                            <a href="products.html#digital"
                                 class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
                                 role="menuitem">Digital Banking</a>
                             <a href="products.html#islamic"
@@ -227,13 +228,25 @@
 
                 <!-- Right CTA & Mobile Controls -->
                 <div class="flex items-center gap-3">
-                    <a href="#"
-                        class="hidden sm:inline-flex items-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-[13px] font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-sm shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
-                        <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
-                        <span class="whitespace-nowrap">Internet Banking</span>
-                        <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
-                            aria-hidden="true"></i>
-                    </a>
+                    <div class="relative hidden sm:block shrink-0">
+                        <button type="button" id="internet-banking-btn"
+                            class="inline-flex items-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-[13px] font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-sm shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="internet-banking-menu">
+                            <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                            <span class="whitespace-nowrap">Internet Banking</span>
+                            <i data-iconsax="arrow-right-01" data-type="linear" id="internet-banking-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                        </button>
+                        <div id="internet-banking-menu"
+                            class="hidden absolute right-0 mt-2 w-52 rounded-xl bg-white dark:bg-slate-900 shadow-xl ring-1 ring-black/8 dark:ring-white/10 py-2 z-50"
+                            role="menu" aria-label="Internet Banking options">
+                            <a href="products.html#personal"
+                                class="block px-4 py-2.5 text-sm font-figtree font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand dark:hover:text-[#20D5D5] transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Retail Banking</a>
+                            <a href="products.html#corporate"
+                                class="block px-4 py-2.5 text-sm font-figtree font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand dark:hover:text-[#20D5D5] transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Corporate Banking</a>
+                        </div>
+                    </div>
 
                     <button type="button" id="mobile-header-search-btn"
                         class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-slate-200 dark:border-slate-700 text-[#17183F] dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
@@ -284,7 +297,7 @@
                                 <li><a href="products.html#sme"
                                         class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">SME
                                         Banking</a></li>
-                                <li><a href="product-digital.html"
+                                <li><a href="products.html#digital"
                                         class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Digital
                                         Banking</a></li>
                                 <li><a href="products.html#islamic"
@@ -311,13 +324,25 @@
 
                     <div
                         class="md:hidden pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
-                        <a href="#"
-                            class="sm:hidden w-full inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-sm font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96]">
-                            <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
-                            <span>Internet Banking</span>
-                            <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
-                                aria-hidden="true"></i>
-                        </a>
+                        <div class="sm:hidden w-full">
+                            <button type="button" id="mobile-internet-banking-btn"
+                                class="w-full inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-sm font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] cursor-pointer"
+                                aria-expanded="false" aria-haspopup="true" aria-controls="mobile-internet-banking-menu">
+                                <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                                <span>Internet Banking</span>
+                                <i data-iconsax="arrow-right-01" data-type="linear" id="mobile-internet-banking-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                            </button>
+                            <ul id="mobile-internet-banking-menu"
+                                class="hidden mt-2 w-full rounded-xl bg-slate-50 dark:bg-slate-800/90 text-[#000000] dark:text-slate-100 border border-slate-200 dark:border-slate-700 py-1.5 font-figtree text-sm font-medium"
+                                role="menu" aria-label="Internet Banking options">
+                                <li><a href="products.html#personal"
+                                        class="block px-4 py-2 hover:bg-white dark:hover:bg-slate-700/70 hover:text-brand dark:hover:text-[#20D5D5] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                        role="menuitem">Retail Banking</a></li>
+                                <li><a href="products.html#corporate"
+                                        class="block px-4 py-2 hover:bg-white dark:hover:bg-slate-700/70 hover:text-brand dark:hover:text-[#20D5D5] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                        role="menuitem">Corporate Banking</a></li>
+                            </ul>
+                        </div>
 
                         <div class="md:hidden flex flex-col gap-3 w-full pt-1">
                             <div
@@ -674,10 +699,12 @@
 
                 <!-- Map + Branch List Card -->
                 <div data-aos="fade-up" data-aos-delay="100"
-                    class="rounded-tl-none rounded-tr-[28px] sm:rounded-tr-[48px] lg:rounded-tr-[72px] rounded-br-none rounded-bl-[28px] sm:rounded-bl-[48px] lg:rounded-bl-[72px] bg-white dark:bg-slate-900 p-4 sm:px-[30px] sm:py-6 shadow-xs ring-1 ring-slate-100 dark:ring-slate-800 flex flex-col lg:flex-row lg:justify-between items-center gap-6 lg:gap-8 xl:gap-10">
+                    class="rounded-tl-none rounded-tr-[28px] sm:rounded-tr-[48px] lg:rounded-tr-[72px] rounded-br-none rounded-bl-[28px] sm:rounded-bl-[48px] lg:rounded-bl-[72px] bg-white dark:bg-slate-900 p-4 sm:px-[30px] sm:py-6 shadow-xs ring-1 ring-slate-100 dark:ring-slate-800 flex flex-col lg:flex-row lg:justify-between items-center lg:items-start gap-6 lg:gap-8 xl:gap-10">
+                    class="rounded-tl-none rounded-tr-[28px] sm:rounded-tr-[48px] lg:rounded-tr-[72px] rounded-br-none rounded-bl-[28px] sm:rounded-bl-[48px] lg:rounded-bl-[72px] bg-white dark:bg-slate-900 p-4 sm:px-[30px] sm:py-6 shadow-xs ring-1 ring-slate-100 dark:ring-slate-800 grid grid-cols-1 lg:grid-cols-12 items-start gap-6 lg:gap-8 xl:gap-10">
                     <!-- Live Google Map -->
                     <div
                         class="w-full max-w-[642px] lg:w-[440px] xl:w-[540px] min-[1340px]:w-[580px] shrink-0 h-[220px] sm:h-[380px] lg:h-[487px] rounded-[20px] sm:rounded-[24px] overflow-hidden opacity-100 bg-[#E4F4F5] dark:bg-slate-800 p-2.5 sm:p-3">
+                        class="lg:col-span-6 xl:col-span-7 w-full h-[240px] sm:h-[360px] lg:h-[487px] rounded-[20px] sm:rounded-[24px] overflow-hidden opacity-100 bg-[#E4F4F5] dark:bg-slate-800 p-2.5 sm:p-3">
                         <iframe id="lotus-google-map" title="LOTUS Bank branch and ATM map"
                             class="w-full h-full rounded-[10px] sm:rounded-[12px] border-0" loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade"
@@ -685,12 +712,13 @@
                     </div>
 
                     <!-- Branch List -->
-                    <div class="w-full lg:w-[400px] xl:w-[557px] shrink-0 flex flex-col justify-center">
+                    <div id="branch-list-scroll" class="w-full lg:w-[400px] xl:w-[557px] shrink-0 flex flex-col justify-start max-h-[360px] lg:max-h-none lg:h-[487px] overflow-y-auto overscroll-contain pr-1 sm:pr-2">
+                    <div id="branch-list-scroll" class="lg:col-span-6 xl:col-span-5 w-full flex flex-col justify-start items-stretch max-h-[360px] lg:max-h-none lg:h-[487px] overflow-y-auto overscroll-contain pr-1 sm:pr-2">
                         <ul id="branch-list"
                             class="divide-y divide-slate-100 dark:divide-slate-800 w-full flex flex-col">
-                            <li class="branch-item py-3 first:pt-0" data-state="Lagos">
+                            <li class="branch-item py-2.5 first:pt-0" data-state="Lagos">
                                 <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                    class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Adetokunbo Ademola Street Victoria Island Lagos">
                                     <span
                                         class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
@@ -703,9 +731,9 @@
                                 </button>
                             </li>
 
-                            <li class="branch-item py-3" data-state="Lagos">
+                            <li class="branch-item py-2.5" data-state="Lagos">
                                 <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                    class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Idumagbo Lagos Island Nigeria">
                                     <span
                                         class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
@@ -718,9 +746,9 @@
                                 </button>
                             </li>
 
-                            <li class="branch-item py-3" data-state="Lagos">
+                            <li class="branch-item py-2.5" data-state="Lagos">
                                 <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                    class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Allen Avenue Ikeja Lagos Nigeria">
                                     <span
                                         class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
@@ -733,9 +761,9 @@
                                 </button>
                             </li>
 
-                            <li class="branch-item py-3" data-state="Lagos">
+                            <li class="branch-item py-2.5" data-state="Lagos">
                                 <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                    class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="Oshodi Transport Interchange Lagos Nigeria">
                                     <span
                                         class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
@@ -748,9 +776,9 @@
                                 </button>
                             </li>
 
-                            <li class="branch-item py-3" data-state="Ogun">
+                            <li class="branch-item py-2.5" data-state="Ogun">
                                 <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                    class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Abeokuta Ogun State Nigeria">
                                     <span
                                         class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
@@ -763,9 +791,9 @@
                                 </button>
                             </li>
 
-                            <li class="branch-item py-3 last:pb-0" data-state="Abuja">
+                            <li class="branch-item py-2.5" data-state="Abuja">
                                 <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                    class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Wuse II Abuja Nigeria">
                                     <span
                                         class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
@@ -778,9 +806,9 @@
                                 </button>
                             </li>
 
-                            <li class="branch-item py-3 last:pb-0 hidden" data-state="Kano">
+                            <li class="branch-item py-2.5 last:pb-0" data-state="Kano">
                                 <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-2 py-1.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                    class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Kano State Nigeria">
                                     <span
                                         class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
@@ -1329,14 +1357,31 @@
                         item.classList.toggle('hidden', !match);
                     });
 
+                    const branchScroll = document.getElementById('branch-list-scroll');
+                    if (branchScroll) branchScroll.scrollTop = 0;
                     setMapQuery(stateQueries[state] || stateQueries.All);
                 });
             });
 
-            document.querySelectorAll('.branch-select-btn').forEach((btn) => {
+            const branchSelectBtns = document.querySelectorAll('.branch-select-btn');
+            branchSelectBtns.forEach((btn) => {
                 btn.addEventListener('click', function () {
                     const query = this.dataset.query;
                     if (query) setMapQuery(query);
+                    branchSelectBtns.forEach((b) => {
+                        const selected = b === this;
+                        b.setAttribute('aria-current', selected ? 'true' : 'false');
+                        b.classList.toggle('bg-[#F5F6FF]', selected);
+                        b.classList.toggle('dark:bg-slate-800', selected);
+                        b.classList.toggle('ring-1', selected);
+                        b.classList.toggle('ring-[#1E0089]/25', selected);
+                        b.classList.toggle('dark:ring-[#20D5D5]/40', selected);
+                        const titleEl = b.querySelector('span:first-child');
+                        if (titleEl) {
+                            titleEl.classList.toggle('text-[#1E0089]', selected);
+                            titleEl.classList.toggle('dark:text-[#20D5D5]', selected);
+                        }
+                    });
                 });
             });
 
@@ -1433,6 +1478,120 @@
                     }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
                 }
             }
+        
+            // Persistent Dark Mode across pages & full UI sync
+            (function initPersistentDarkMode() {
+                const syncThemeUI = () => {
+                    const isDark = document.documentElement.classList.contains('dark');
+                    try { localStorage.setItem('lotus_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+                    const dBtn = document.getElementById('dark-mode-btn');
+                    const dLbl = document.getElementById('dark-mode-label');
+                    const mBtn = document.getElementById('mobile-dark-mode-btn');
+                    const mLbl = document.getElementById('mobile-dark-mode-label');
+                    if (dBtn) dBtn.setAttribute('aria-pressed', String(isDark));
+                    if (dLbl) dLbl.textContent = isDark ? 'Light mode' : 'Dark mode';
+                    if (mBtn) mBtn.setAttribute('aria-pressed', String(isDark));
+                    if (mLbl) mLbl.textContent = isDark ? 'Light mode' : 'Dark mode';
+                };
+                syncThemeUI();
+                new MutationObserver(syncThemeUI).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+            })();
+
+            // Internet Banking dropdown (Desktop & Mobile)
+            (function initInternetBankingDropdown() {
+                const deskBtn = document.getElementById('internet-banking-btn');
+                const deskMenu = document.getElementById('internet-banking-menu');
+                const deskChev = document.getElementById('internet-banking-chevron');
+
+                function closeDeskMenu() {
+                    if (!deskMenu || deskMenu.classList.contains('hidden')) return;
+                    deskMenu.classList.add('hidden');
+                    if (deskBtn) deskBtn.setAttribute('aria-expanded', 'false');
+                    if (deskChev) deskChev.classList.remove('rotate-90');
+                }
+
+                if (deskBtn && deskMenu) {
+                    deskBtn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const willOpen = deskMenu.classList.contains('hidden');
+                        ['products', 'language'].forEach((prefix) => {
+                            document.getElementById(prefix + '-menu')?.classList.add('hidden');
+                            document.getElementById(prefix + '-btn')?.setAttribute('aria-expanded', 'false');
+                            document.getElementById(prefix + '-chevron')?.classList.remove('rotate-180');
+                        });
+                        deskMenu.classList.toggle('hidden', !willOpen);
+                        deskBtn.setAttribute('aria-expanded', String(willOpen));
+                        if (deskChev) deskChev.classList.toggle('rotate-90', willOpen);
+                    });
+
+                    ['products-btn', 'language-btn'].forEach((id) => {
+                        document.getElementById(id)?.addEventListener('click', closeDeskMenu);
+                    });
+                    document.addEventListener('click', function (e) {
+                        if (!deskMenu.contains(e.target) && !deskBtn.contains(e.target)) closeDeskMenu();
+                    });
+                    document.addEventListener('keydown', function (e) {
+                        if (e.key === 'Escape') closeDeskMenu();
+                    });
+                }
+
+                const mobBtn = document.getElementById('mobile-internet-banking-btn');
+                const mobMenu = document.getElementById('mobile-internet-banking-menu');
+                const mobChev = document.getElementById('mobile-internet-banking-chevron');
+
+                function closeMobMenu() {
+                    if (!mobMenu || mobMenu.classList.contains('hidden')) return;
+                    mobMenu.classList.add('hidden');
+                    if (mobBtn) mobBtn.setAttribute('aria-expanded', 'false');
+                    if (mobChev) mobChev.classList.remove('rotate-90');
+                }
+
+                if (mobBtn && mobMenu) {
+                    mobBtn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const willOpen = mobMenu.classList.contains('hidden');
+                        mobMenu.classList.toggle('hidden', !willOpen);
+                        mobBtn.setAttribute('aria-expanded', String(willOpen));
+                        if (mobChev) mobChev.classList.toggle('rotate-90', willOpen);
+                    });
+
+                    const mobileDrawerEl = document.getElementById('mobile-menu');
+                    if (mobileDrawerEl) {
+                        new MutationObserver(() => {
+                            if (mobileDrawerEl.classList.contains('hidden')) closeMobMenu();
+                        }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
+                    }
+                    document.addEventListener('keydown', function (e) {
+                        if (e.key === 'Escape') closeMobMenu();
+                    });
+                }
+            })();
+
+            // Mobile App Phone Mockup animation on every section mount
+            (function initPhoneMountAnim() {
+                const phones = document.querySelectorAll('.phone-mount-anim');
+                if (!phones.length) return;
+                const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduceMotion || !('IntersectionObserver' in window)) {
+                    phones.forEach((p) => p.setAttribute('data-mounted', 'true'));
+                    return;
+                }
+                const obs = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        const target = entry.target;
+                        if (entry.isIntersecting) {
+                            target.setAttribute('data-mounted', 'false');
+                            requestAnimationFrame(() => {
+                                requestAnimationFrame(() => target.setAttribute('data-mounted', 'true'));
+                            });
+                        } else {
+                            target.setAttribute('data-mounted', 'false');
+                        }
+                    });
+                }, { threshold: 0.15 });
+                phones.forEach((p) => obs.observe(p));
+            })();
+
         })();
     </script>
 </body>

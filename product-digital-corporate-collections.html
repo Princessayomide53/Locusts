@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Collections — Digital Banking — LOTUS Bank</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="node_modules/aos/dist/aos.css">
+    <script>try{if(localStorage.getItem('lotus_theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
+    <link rel="stylesheet" href="dist/output.css">
+</head>
+
+<body class="font-figtree bg-white text-[#000000] dark:bg-slate-950 dark:text-slate-100 antialiased">
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-white focus:text-brand focus:px-4 focus:py-2 focus:rounded-md focus:font-semibold focus:shadow-lg focus:outline-2 focus:outline-offset-2 focus:outline-accent-cyan">
+        Skip to content
+    </a>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 w-full">
+        <!-- Top Utility Bar -->
+        <div class="bg-brand text-white">
+            <div
+                class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 py-2.5 sm:py-3.5 md:py-4 lg:py-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5 md:gap-3 lg:gap-6">
+                <p
+                    class="font-figtree text-[11px] sm:text-[13px] font-normal tracking-wide text-white/95 text-center lg:text-start">
+                    Ethical, non-interest banking. Licensed by the Central Bank of Nigeria.
+                </p>
+
+                <div
+                    class="hidden md:flex items-center justify-between lg:justify-end w-full lg:w-auto gap-4 lg:gap-6 font-figtree text-[12px] font-medium">
+                    <button type="button" id="read-aloud-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-pressed="false">
+                        <i data-iconsax="volume-high" data-type="linear" class="w-4 h-4 shrink-0"
+                            aria-hidden="true"></i>
+                        <span class="whitespace-nowrap">Read aloud</span>
+                    </button>
+
+                    <button type="button" id="dark-mode-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-pressed="false">
+                        <i data-iconsax="moon" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                        <span id="dark-mode-label" class="whitespace-nowrap">Dark mode</span>
+                    </button>
+
+                    <button type="button" id="search-toggle-btn"
+                        class="inline-flex items-center gap-1.5 text-white/90 hover:text-white rounded-sm px-1 py-0.5 transition-[color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                        aria-expanded="false" aria-controls="header-search-modal">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                        <span class="whitespace-nowrap">Search</span>
+                    </button>
+
+                    <div class="relative">
+                        <button type="button" id="language-btn"
+                            class="inline-flex items-center gap-2 border border-white/60 hover:border-white rounded-full px-4 py-2.5 text-[12px] font-medium text-white transition-[border-color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-cyan cursor-pointer motion-safe:enabled:active:scale-[0.96]"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="language-menu">
+                            <span id="language-label" class="whitespace-nowrap">Select Language</span>
+                            <i data-iconsax="arrow-down" data-type="linear" id="language-chevron"
+                                class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150"
+                                aria-hidden="true"></i>
+                        </button>
+
+                        <ul id="language-menu"
+                            class="hidden absolute right-0 mt-2 w-40 max-h-64 overflow-y-auto overscroll-contain rounded-xl bg-white dark:bg-slate-900 text-[#000000] dark:text-slate-100 shadow-lg ring-1 ring-black/10 dark:ring-white/10 py-1.5 z-50"
+                            role="menu">
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="English">English</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Hausa">Hausa</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Yoruba">Yoruba</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="Igbo">Igbo</button></li>
+                            <li><button type="button"
+                                    class="lang-option w-full text-start px-4 py-1.5 text-xs hover:bg-slate-100 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                    role="menuitem" data-lang="French">French</button></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Search Modal -->
+        <div id="header-search-modal"
+            class="hidden [&:not(.hidden)]:flex fixed inset-0 z-[90] items-start justify-center pt-16 sm:pt-24 px-4 pb-6 bg-[#0D1321]/65 backdrop-blur-xs overflow-y-auto overscroll-contain"
+            role="dialog" aria-modal="true" aria-labelledby="header-search-modal-title">
+            <div
+                class="w-full max-w-[620px] rounded-[20px] sm:rounded-[24px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-5 sm:p-6 text-[#0D1321] dark:text-white">
+                <div class="flex items-center justify-between gap-3 mb-4">
+                    <h2 id="header-search-modal-title"
+                        class="font-manrope font-bold text-[17px] sm:text-[18px] text-[#0D1321] dark:text-white">
+                        Search LOTUS Bank
+                    </h2>
+                    <button type="button" id="search-close-btn"
+                        class="w-9 h-9 rounded-full inline-flex items-center justify-center text-[#687588] hover:text-[#0D1321] dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                        aria-label="Close search">
+                        <i data-iconsax="add" data-type="linear" class="w-5 h-5 rotate-45" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <form action="search.html" method="get"
+                    class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5" role="search">
+                    <div
+                        class="flex-1 flex items-center gap-2.5 rounded-[14px] sm:rounded-full bg-[#F4F6FA] dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 px-3.5 min-h-[44px] focus-within:border-[#1E0089] dark:focus-within:border-[#20D5D5] transition-colors">
+                        <svg class="w-4 h-4 text-[#687588] dark:text-slate-400 shrink-0" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                        <label for="header-search-input" class="sr-only">Search LOTUS Bank</label>
+                        <input type="search" id="header-search-input" name="q" autocomplete="off"
+                            placeholder="Products, branches, open roles, FAQs..."
+                            class="w-full bg-transparent border-0 outline-none ring-0 text-base sm:text-[14px] text-[#0D1321] dark:text-white placeholder:text-[#687588] dark:placeholder:text-slate-400 focus:outline-none focus-visible:outline-none [&::-webkit-search-cancel-button]:hidden py-2">
+                    </div>
+                    <button type="submit"
+                        class="min-h-[44px] inline-flex items-center justify-center rounded-[14px] sm:rounded-full bg-[#1E0089] hover:bg-[#16006B] text-white font-figtree font-semibold text-[13.5px] px-6 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                        Search
+                    </button>
+                </form>
+
+                <div
+                    class="mt-4 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <span class="font-figtree text-[11.5px] text-[#687588] dark:text-slate-400 me-1">Quick
+                            links:</span>
+                        <a href="search.html?q=Zakat"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Zakat</a>
+                        <a href="career-open-roles.html"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Open
+                            roles</a>
+                        <a href="resources.html"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Forms</a>
+                        <a href="contact.html#locate-us"
+                            class="px-2.5 py-1 rounded-full bg-[#F4F6FA] dark:bg-slate-800 hover:bg-[#E8ECF5] font-figtree text-[11.5px] font-medium text-[#17183F] dark:text-slate-200 transition-colors">Branches</a>
+                    </div>
+                    <a href="search.html"
+                        class="font-figtree text-[12px] font-semibold text-[#1E0089] dark:text-[#20D5D5] hover:underline">
+                        All search results &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navbar -->
+        <nav class="relative bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 shadow-xs"
+            aria-label="Main navigation">
+            <div
+                class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 min-h-16 sm:min-h-20 py-2.5 sm:py-3 flex items-center justify-between gap-4 sm:gap-6">
+                <a href="index.html"
+                    class="flex items-center shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+                    aria-label="LOTUS Bank Home">
+                    <img src="images/LOTUS Bank.svg" alt="LOTUS Bank" class="h-8 sm:h-10 w-auto dark:hidden">
+                    <img src="images/darklogo.svg" alt="LOTUS Bank" class="hidden dark:block h-8 sm:h-10 w-auto">
+                </a>
+
+                <ul
+                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] font-semibold text-[#000000] dark:text-slate-100">
+                    <li class="relative">
+                        <button type="button" id="products-btn" aria-current="page"
+                            class="inline-flex items-center gap-1.5 bg-[#1E0089] hover:bg-[#16006B] text-white rounded-full px-4 py-1.5 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="products-menu">
+                            <span>Products</span>
+                            <i data-iconsax="arrow-down" data-type="linear" id="products-chevron"
+                                class="w-3.5 h-3.5 text-white motion-safe:transition-transform duration-150"
+                                aria-hidden="true"></i>
+                        </button>
+
+                        <div id="products-menu"
+                            class="hidden absolute left-0 mt-2 w-60 max-h-80 overflow-y-auto overscroll-contain rounded-xl bg-white dark:bg-slate-900 shadow-xl ring-1 ring-black/8 dark:ring-white/10 py-2 z-50"
+                            role="menu">
+                            <a href="products.html"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">All Products</a>
+                            <a href="products.html#personal"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Personal Banking</a>
+                            <a href="products.html#corporate"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Corporate Banking</a>
+                            <a href="products.html#sme"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">SME Banking</a>
+                            <a href="products.html#digital"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Digital Banking</a>
+                            <a href="products.html#islamic"
+                                class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Islamic Banking</a>
+                        </div>
+                    </li>
+                    <li><a href="about.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">About
+                            us</a></li>
+                    <li><a href="news.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">News</a>
+                    </li>
+                    <li><a href="careers.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Careers</a>
+                    </li>
+                    <li><a href="resources.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Resources</a>
+                    </li>
+                    <li><a href="contact.html"
+                            class="text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand whitespace-nowrap">Customer
+                            support</a></li>
+                </ul>
+
+                <div class="flex items-center gap-3">
+                    <div class="relative hidden sm:block shrink-0">
+                        <button type="button" id="internet-banking-btn"
+                            class="inline-flex items-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-[13px] font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-sm shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="internet-banking-menu">
+                            <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                            <span class="whitespace-nowrap">Internet Banking</span>
+                            <i data-iconsax="arrow-right-01" data-type="linear" id="internet-banking-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                        </button>
+                        <div id="internet-banking-menu"
+                            class="hidden absolute right-0 mt-2 w-52 rounded-xl bg-white dark:bg-slate-900 shadow-xl ring-1 ring-black/8 dark:ring-white/10 py-2 z-50"
+                            role="menu" aria-label="Internet Banking options">
+                            <a href="products.html#personal"
+                                class="block px-4 py-2.5 text-sm font-figtree font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand dark:hover:text-[#20D5D5] transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Retail Banking</a>
+                            <a href="products.html#corporate"
+                                class="block px-4 py-2.5 text-sm font-figtree font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand dark:hover:text-[#20D5D5] transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Corporate Banking</a>
+                        </div>
+                    </div>
+
+                    <button type="button" id="mobile-header-search-btn"
+                        class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-slate-200 dark:border-slate-700 text-[#17183F] dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                        aria-expanded="false" aria-controls="header-search-modal" aria-label="Search">
+                        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z" />
+                        </svg>
+                    </button>
+
+                    <button type="button" id="mobile-menu-btn"
+                        class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-brand hover:bg-brand-hover text-white transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                        aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+                        <i data-iconsax="hamberger-menu" data-type="linear" id="mobile-menu-open-icon" class="w-5 h-5"
+                            aria-hidden="true"></i>
+                        <i data-iconsax="add" data-type="linear" id="mobile-menu-close-icon"
+                            class="w-5 h-5 rotate-45 hidden" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Drawer -->
+            <div id="mobile-menu"
+                class="hidden lg:hidden absolute left-0 right-0 top-full z-40 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl max-h-[75dvh] overflow-y-auto overscroll-contain">
+                <div class="max-w-[1340px] mx-auto px-4 sm:px-6 py-4 space-y-3">
+                    <ul class="space-y-1 font-figtree text-sm font-semibold text-[#000000] dark:text-slate-100">
+                        <li>
+                            <button type="button" id="mobile-products-btn"
+                                class="w-full flex items-center justify-between py-2.5 px-2 rounded-lg text-brand dark:text-accent-cyan hover:bg-slate-50 dark:hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-brand cursor-pointer"
+                                aria-expanded="false" aria-controls="mobile-products-menu">
+                                <span>Products</span>
+                                <i data-iconsax="arrow-down" data-type="linear" id="mobile-products-chevron"
+                                    class="w-4 h-4 text-brand dark:text-accent-cyan motion-safe:transition-transform duration-150"
+                                    aria-hidden="true"></i>
+                            </button>
+                            <ul id="mobile-products-menu"
+                                class="hidden ps-4 space-y-1 pb-2 font-medium text-slate-700 dark:text-slate-300">
+                                <li><a href="products.html"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">All
+                                        Products</a></li>
+                                <li><a href="products.html#personal"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Personal
+                                        Banking</a></li>
+                                <li><a href="products.html#corporate"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Corporate
+                                        Banking</a></li>
+                                <li><a href="products.html#sme"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">SME
+                                        Banking</a></li>
+                                <li><a href="products.html#digital"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Digital
+                                        Banking</a></li>
+                                <li><a href="products.html#islamic"
+                                        class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Islamic
+                                        Banking</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="about.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">About
+                                us</a></li>
+                        <li><a href="news.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">News</a>
+                        </li>
+                        <li><a href="careers.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Careers</a>
+                        </li>
+                        <li><a href="resources.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Resources</a>
+                        </li>
+                        <li><a href="contact.html"
+                                class="block py-2.5 px-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">Customer
+                                support</a></li>
+                    </ul>
+
+                    <div
+                        class="md:hidden pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                        <div class="sm:hidden w-full">
+                            <button type="button" id="mobile-internet-banking-btn"
+                                class="w-full inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-sm font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] cursor-pointer"
+                                aria-expanded="false" aria-haspopup="true" aria-controls="mobile-internet-banking-menu">
+                                <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                                <span>Internet Banking</span>
+                                <i data-iconsax="arrow-right-01" data-type="linear" id="mobile-internet-banking-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                            </button>
+                            <ul id="mobile-internet-banking-menu"
+                                class="hidden mt-2 w-full rounded-xl bg-slate-50 dark:bg-slate-800/90 text-[#000000] dark:text-slate-100 border border-slate-200 dark:border-slate-700 py-1.5 font-figtree text-sm font-medium"
+                                role="menu" aria-label="Internet Banking options">
+                                <li><a href="products.html#personal"
+                                        class="block px-4 py-2 hover:bg-white dark:hover:bg-slate-700/70 hover:text-brand dark:hover:text-[#20D5D5] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                        role="menuitem">Retail Banking</a></li>
+                                <li><a href="products.html#corporate"
+                                        class="block px-4 py-2 hover:bg-white dark:hover:bg-slate-700/70 hover:text-brand dark:hover:text-[#20D5D5] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                        role="menuitem">Corporate Banking</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="md:hidden flex flex-col gap-3 w-full pt-1">
+                            <div
+                                class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] font-medium text-slate-700 dark:text-slate-300">
+                                <button type="button" id="mobile-read-aloud-btn"
+                                    class="inline-flex items-center gap-1.5 min-h-[44px] px-1 rounded-md hover:text-[#1E0089] dark:hover:text-[#20D5D5] aria-[pressed=true]:text-[#1E0089] dark:aria-[pressed=true]:text-[#20D5D5] aria-[pressed=true]:font-semibold transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-pressed="false">
+                                    <i data-iconsax="volume-high" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                                    <span>Read aloud</span>
+                                </button>
+                                <button type="button" id="mobile-dark-mode-btn"
+                                    class="inline-flex items-center gap-1.5 min-h-[44px] px-1 rounded-md hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-[color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-pressed="false">
+                                    <i data-iconsax="moon" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                                    <span id="mobile-dark-mode-label">Dark mode</span>
+                                </button>
+                            </div>
+
+                            <div class="w-full">
+                                <button type="button" id="mobile-language-btn"
+                                    class="w-full inline-flex items-center justify-between gap-2 min-h-[44px] border border-slate-200 dark:border-slate-700 hover:border-[#1E0089] dark:hover:border-[#20D5D5] rounded-full px-4 py-2 text-[13px] font-medium text-[#17183F] dark:text-slate-100 transition-[border-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.98] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                                    aria-expanded="false" aria-haspopup="true" aria-controls="mobile-language-menu">
+                                    <span id="mobile-language-label">Select Language</span>
+                                    <i data-iconsax="arrow-down" data-type="linear" id="mobile-language-chevron" class="w-3.5 h-3.5 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                                </button>
+                                <ul id="mobile-language-menu"
+                                    class="hidden mt-2 w-full rounded-xl bg-slate-50 dark:bg-slate-800/90 text-[#000000] dark:text-slate-100 border border-slate-200 dark:border-slate-700 py-1.5"
+                                    role="menu" aria-label="Select Language">
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="English">English</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Hausa">Hausa</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Yoruba">Yoruba</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="Igbo">Igbo</button></li>
+                                    <li><button type="button"
+                                            class="mobile-lang-option w-full text-start px-4 py-2 text-[13px] hover:bg-white dark:hover:bg-slate-700/70 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand cursor-pointer"
+                                            role="menuitem" data-lang="French">French</button></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Banner -->
+        <section class="overflow-x-clip bg-white dark:bg-slate-950 pt-6 sm:pt-7 lg:pt-9 pb-6 sm:pb-7 lg:pb-12"
+            aria-labelledby="collections-hero-heading">
+            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="relative">
+                    <div
+                        class="relative z-10 overflow-hidden rounded-[20px] sm:rounded-[24px] min-h-[340px] sm:min-h-[390px] lg:min-h-[420px] bg-[#1E0089] flex flex-col">
+                        <img src="images/about-hero-team.png"
+                            alt="LOTUS Bank team members joining hands around a collaborative table"
+                            class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]">
+                        <div class="absolute inset-0 bg-gradient-to-r from-[#1E0089]/80 via-[#1E0089]/50 to-[#1E0089]/30 pointer-events-none"
+                            aria-hidden="true"></div>
+
+                        <div
+                            class="relative z-10 flex-1 flex flex-col justify-between px-6 py-7 sm:px-10 sm:py-9 lg:px-12 lg:py-10">
+                            <div>
+                                <nav aria-label="Breadcrumb" data-aos="fade-up"
+                                    class="font-figtree text-[12px] font-medium text-white/85 flex flex-wrap items-center gap-2">
+                                    <a href="index.html"
+                                        class="underline underline-offset-4 decoration-white/80 hover:text-white transition-colors rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Home</a>
+                                    <span aria-hidden="true" class="text-white/60">/</span>
+                                    <a href="products.html"
+                                        class="underline underline-offset-4 decoration-white/80 hover:text-white transition-colors rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Products</a>
+                                    <span aria-hidden="true" class="text-white/60">/</span>
+                                    <a href="products.html#digital"
+                                        class="text-white/95 hover:text-white transition-colors rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Digital banking</a>
+                                </nav>
+
+                                <p data-aos="fade-up"
+                                    class="mt-6 sm:mt-8 font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-3">
+                                    DIGITAL BANKING
+                                </p>
+
+                                <h1 id="collections-hero-heading" data-aos="fade-up" data-aos-delay="100"
+                                    class="font-manrope font-bold text-white text-[34px] sm:text-[48px] lg:text-[56px] leading-[1.1] tracking-[-0.03em] text-balance max-w-[780px] mb-4">
+                                    CORPORATE COLLECTIONS
+                                </h1>
+
+                                <div data-aos="fade-up" data-aos-delay="200"
+                                    class="font-figtree font-normal text-[14px] sm:text-[15px] leading-[1.6] text-white/90 text-pretty max-w-[700px] space-y-2">
+                                    
+                                    <p>
+                                        Collection products are innovative electronic bill payment solutions designed to simplify and streamline the process of paying bills, fees, levies, taxes, and subscriptions. At LOTUS Bank, our key collection platforms include PayDirect, Remita and eBillsPay. They provide individuals, businesses, and government agencies with secure, reliable, and convenient channels to receive or make payments without the limitations of cash handling. By leveraging these platforms, users enjoy faster transactions, improved efficiency, and real-time tracking with automated reconciliation, ensuring transparency and accuracy in every transaction. These solutions integrate seamlessly across our branches, mobile banking app, internet banking, POS terminals, and agency banking network, empowering clients to manage revenue inflows efficiently, strengthen accountability, and enhance customer satisfaction. With collection platforms, there is no maximum payment limit.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="mt-7 sm:mt-9" data-aos="fade-up" data-aos-delay="300"><a href="contact.html#contact-form"
+                                    class="inline-flex items-center justify-center bg-[#20D5D5] hover:bg-[#19BEBE] text-[#0D1321] font-figtree font-semibold text-[13.5px] px-7 py-3.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                                    Get Started
+                                </a></div>
+                        </div>
+                    </div>
+                    <img src="images/shapes.svg" alt="" aria-hidden="true"
+                        class="pointer-events-none select-none absolute -top-[15px] -right-[16px] sm:-top-[20px] sm:-right-[24px] lg:-top-[24px] lg:-right-[40px] min-[1360px]:-top-[26px] min-[1360px]:-right-[60px] min-[1400px]:-top-[28px] min-[1400px]:-right-[68px] z-0 w-[96px] sm:w-[128px] lg:w-[154px] min-[1360px]:w-[168px] min-[1400px]:w-[172px] h-auto">
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white dark:bg-slate-950 pt-4 sm:pt-6 pb-12 sm:pb-16 lg:pb-20" aria-label="Corporate Collections details">
+            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="max-w-[820px] space-y-8 sm:space-y-10" data-aos="fade-up">
+                    <div>
+                        <h2 class="font-manrope font-bold text-[24px] sm:text-[28px] lg:text-[32px] leading-[1.2] tracking-[-0.02em] text-[#17183F] dark:text-white mb-5">
+                            Our Collection Platforms
+                        </h2>
+                        
+                            <div class="space-y-7">
+                                <div>
+                                    <h3 class="font-manrope font-bold text-[16px] sm:text-[18px] text-[#17183F] dark:text-white mb-2">
+                                        PayDirect
+                                    </h3>
+                                    <p class="font-figtree text-[13.5px] sm:text-[14.5px] leading-[1.65] text-[#585A7E] dark:text-slate-300 mb-3">
+                                        A robust, automated multi-channel collection solution that settles funds directly into designated bank accounts, supporting real-time monitoring across branches, ATMs, POS, online, and mobile touchpoints for schools, utility companies, and government agencies.
+                                    </p>
+                                    <p class="font-figtree font-semibold text-[13.5px] text-[#17183F] dark:text-white mb-1.5">Features:</p>
+                                    <ul class="list-disc ps-5 space-y-2.5 font-figtree text-[13.5px] sm:text-[14.5px] leading-[1.65] text-[#585A7E] dark:text-slate-300">
+                                <li>Accepts multiple payment methods: cash, cards, cheques, transfers.</li>
+                                <li>Real-time reporting and reconciliation</li>
+                                <li>Instant payment notifications and receipts</li>
+                                <li>Works across all bank branches (nationwide coverage)</li>
+                                <li>Unified view of all payments, regardless of channel</li>
+                            </ul>
+                                </div>
+
+                                <div>
+                                    <h3 class="font-manrope font-bold text-[16px] sm:text-[18px] text-[#17183F] dark:text-white mb-2">
+                                        Remita
+                                    </h3>
+                                    <p class="font-figtree text-[13.5px] sm:text-[14.5px] leading-[1.65] text-[#585A7E] dark:text-slate-300 mb-3">
+                                        One of Nigeria&rsquo;s most versatile payment platforms, handling Federal Government collections and bulk disbursements like salaries while letting customers pay via multiple sources with comprehensive tracking and reconciliation tools.
+                                    </p>
+                                    <p class="font-figtree font-semibold text-[13.5px] text-[#17183F] dark:text-white mb-1.5">Features:</p>
+                                    <ul class="list-disc ps-5 space-y-2.5 font-figtree text-[13.5px] sm:text-[14.5px] leading-[1.65] text-[#585A7E] dark:text-slate-300">
+                                <li>Same-day settlement to merchant accounts</li>
+                                <li>Real-time notifications and reporting</li>
+                                <li>Secure and convenient for both payers and receivers</li>
+                            </ul>
+                                </div>
+
+                                <div>
+                                    <h3 class="font-manrope font-bold text-[16px] sm:text-[18px] text-[#17183F] dark:text-white mb-2">
+                                        eBillsPay
+                                    </h3>
+                                    <p class="font-figtree text-[13.5px] sm:text-[14.5px] leading-[1.65] text-[#585A7E] dark:text-slate-300 mb-3">
+                                        An account-number-based electronic bill payment platform that links every payment to a specific service or customer for accurate reconciliation, with broad coverage across banks, online platforms, and mobile apps for utilities, schools, and government agencies.
+                                    </p>
+                                    <p class="font-figtree font-semibold text-[13.5px] text-[#17183F] dark:text-white mb-1.5">Features:</p>
+                                    <ul class="list-disc ps-5 space-y-2.5 font-figtree text-[13.5px] sm:text-[14.5px] leading-[1.65] text-[#585A7E] dark:text-slate-300">
+                                <li>Free biller onboarding</li>
+                                <li>Payments via web, mobile, and bank branches</li>
+                                <li>Real-time processing and instant settlement</li>
+                            </ul>
+                                    <p class="mt-3 font-figtree font-semibold text-[13.5px] sm:text-[14px] text-[#17183F] dark:text-white">
+                                        Fixed fee of &#8358;100 (avoids cashless charges)
+                                    </p>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div>
+                        <h2 class="font-manrope font-bold text-[24px] sm:text-[28px] lg:text-[32px] leading-[1.2] tracking-[-0.02em] text-[#17183F] dark:text-white mb-4">
+                            Who can use these platforms?
+                        </h2>
+                        <ul class="list-disc ps-5 space-y-2.5 font-figtree text-[13.5px] sm:text-[14.5px] leading-[1.65] text-[#585A7E] dark:text-slate-300">
+                                <li>Government agencies (Federal, State, Local)</li>
+                                <li>Corporate organizations (e.g., Telcos, FMCGs, Retailers)</li>
+                                <li>Utility companies</li>
+                                <li>Educational institutions</li>
+                                <li>E-commerce businesses</li>
+                            </ul>
+                    </div>
+
+                    <div>
+                        <h2 class="font-manrope font-bold text-[24px] sm:text-[28px] lg:text-[32px] leading-[1.2] tracking-[-0.02em] text-[#17183F] dark:text-white mb-4">
+                            What customers pay for?
+                        </h2>
+                        <ul class="list-disc ps-5 space-y-2.5 font-figtree text-[13.5px] sm:text-[14.5px] leading-[1.65] text-[#585A7E] dark:text-slate-300">
+                                <li>School fees (tuition, admission forms, exam fees)</li>
+                                <li>Government Levies &amp; Taxes (state and federal)</li>
+                                <li>Utility Bills (electricity, water)</li>
+                                <li>Telecom &amp; Internet (data plans, cable TV)</li>
+                                <li>Facility Repayments &amp; Regulatory Payments</li>
+                            </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1E0089] text-white font-figtree relative overflow-hidden" aria-label="Site footer">
+        <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 pt-10 sm:pt-16 pb-8 sm:pb-10 relative z-10">
+            <!-- Top Header, Mission Statement & Legal Bar -->
+            <div class="flex flex-col">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-7 mb-7">
+                    <div class="order-2 sm:order-1 flex items-center justify-between sm:justify-start gap-6 sm:gap-8">
+                        <img src="images/footer.svg" alt="LOTUS Bank" class="h-[44px] sm:h-[60px] w-auto dark:hidden">
+                        <img src="images/darklogo2.svg" alt="LOTUS Bank" class="hidden dark:block h-[44px] sm:h-[60px] w-auto">
+                        <img src="images/Vector (1).svg" alt="NIFI Non-Interest Financial Institution"
+                            class="h-[44px] sm:h-[60px] w-auto">
+                    </div>
+
+                    <div class="order-1 sm:order-2 flex justify-center sm:justify-end">
+                        <button type="button" id="sitemap-toggle-btn"
+                            class="inline-flex items-center gap-2 min-h-[44px] px-2 font-figtree text-[14px] sm:text-[15px] font-medium text-white/95 hover:text-white transition-[color,scale] duration-150 ease-out motion-safe:active:scale-[0.97] cursor-pointer rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]"
+                            aria-expanded="false" aria-controls="footer-sitemap">
+                            <span>View Sitemap</span>
+                            <svg id="sitemap-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150 ease-out" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M19.9201 8.9502L13.4001 15.4702C12.6301 16.2402 11.3701 16.2402 10.6001 15.4702L4.08008 8.9502" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mission Statement (below Legal on mobile, above Legal on desktop) -->
+                <p
+                    class="order-3 sm:order-2 font-figtree text-[12px] sm:text-[13px] font-normal leading-[1.65] text-white/85 max-w-[560px] mb-7">
+                    We are committed to deepening financial inclusion and broadening<br class="hidden sm:inline">
+                    the array of non-interest products available to the banked, unbanked, and under-banked population
+                </p>
+
+                <!-- Legal Links (above Mission on mobile, below Mission on desktop) -->
+                <nav aria-label="Legal"
+                    class="order-2 sm:order-3 flex flex-wrap items-center justify-between sm:justify-start gap-4 sm:gap-14 font-figtree text-[12px] sm:text-[13px] font-normal text-white/90 mb-7 sm:mb-0">
+                    <a href="legal.html#privacy"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Privacy
+                        Policy</a>
+                    <a href="legal.html#cookies"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Cookie
+                        Policy</a>
+                    <a href="legal.html#terms"
+                        class="inline-block py-1 hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Terms
+                        of use</a>
+                </nav>
+            </div>
+
+            <!-- Collapsible Sitemap -->
+            <div id="footer-sitemap" class="faq-panel" data-open="false" inert>
+                <div class="faq-panel-inner">
+                    <div class="pt-7 sm:pt-10 pb-2 grid grid-cols-1 lg:grid-cols-[180px_minmax(280px,360px)_1fr] gap-8 lg:gap-10 xl:gap-14">
+                        <!-- Social Links -->
+                        <div class="flex flex-wrap items-start content-start gap-3 lg:max-w-[180px]">
+                            <!-- bxl:facebook -->
+                            <a href="https://www.facebook.com/LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on Facebook"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M13.397 20.997v-8.196h2.765l.411-3.209h-3.176V7.548c0-.926.258-1.56 1.587-1.56h1.684V3.127A22.336 22.336 0 0 0 14.201 3c-2.444 0-4.122 1.492-4.122 4.231v2.355H7.332v3.209h2.753v8.202h3.312z" />
+                                </svg>
+                            </a>
+                            <!-- bi:twitter-x -->
+                            <a href="https://x.com/LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on X"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-4 h-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                            </a>
+                            <!-- akar-icons:instagram-fill -->
+                            <a href="https://www.instagram.com/lotusbankng" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on Instagram"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M7.465 1.066C8.638 1.012 9.012 1 12 1s3.362.013 4.534.066c1.172.053 1.972.24 2.672.511.733.277 1.398.71 1.948 1.27.56.549.992 1.213 1.268 1.947.272.7.458 1.5.512 2.67C22.988 8.639 23 9.013 23 12s-.013 3.362-.066 4.535c-.053 1.17-.24 1.97-.512 2.67a5.396 5.396 0 0 1-1.268 1.949 5.39 5.39 0 0 1-1.948 1.268c-.7.272-1.5.458-2.67.512-1.174.054-1.548.066-4.536.066-2.988 0-3.362-.013-4.535-.066-1.17-.053-1.97-.24-2.67-.512a5.397 5.397 0 0 1-1.949-1.268 5.392 5.392 0 0 1-1.269-1.948c-.271-.7-.457-1.5-.511-2.67C1.012 15.361 1 14.987 1 12s.013-3.362.066-4.534c.053-1.172.24-1.972.511-2.672a5.396 5.396 0 0 1 1.27-1.948 5.392 5.392 0 0 1 1.947-1.269c.7-.271 1.5-.457 2.67-.511Zm8.98 1.98c-1.16-.053-1.508-.064-4.445-.064-2.937 0-3.285.011-4.445.064-1.073.049-1.655.228-2.043.379-.513.2-.88.437-1.265.822a3.412 3.412 0 0 0-.822 1.265c-.151.388-.33.97-.379 2.043-.053 1.16-.064 1.508-.064 4.445 0 2.937.011 3.285.064 4.445.049 1.073.228 1.655.379 2.043.176.477.457.91.822 1.265.355.365.788.646 1.265.822.388.151.97.33 2.043.379 1.16.053 1.507.064 4.445.064 2.938 0 3.285-.011 4.445-.064 1.073-.049 1.655-.228 2.043-.379.513-.2.88-.437 1.265-.822.365-.355.646-.788.822-1.265.151-.388.33-.97.379-2.043.053-1.16.064-1.508.064-4.445 0-2.937-.011-3.285-.064-4.445-.049-1.073-.228-1.655-.379-2.043-.2-.513-.437-.88-.822-1.265a3.413 3.413 0 0 0-1.265-.822c-.388-.151-.97-.33-2.043-.379Zm-5.85 12.345a3.669 3.669 0 0 0 4-5.986 3.67 3.67 0 1 0-4 5.986ZM8.002 8.002a5.654 5.654 0 1 1 7.996 7.996 5.654 5.654 0 0 1-7.996-7.996Zm10.906-.814a1.337 1.337 0 1 0-1.89-1.89 1.337 1.337 0 0 0 1.89 1.89Z" />
+                                </svg>
+                            </a>
+                            <!-- YouTube logo -->
+                            <a href="https://www.youtube.com/@LotusBankNg" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on YouTube"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.1V8.9L15.4 12 10 15.1Z" />
+                                </svg>
+                            </a>
+                            <!-- LinkedIn_logo_In-Black -->
+                            <a href="https://www.linkedin.com/company/lotusbankng" target="_blank" rel="noopener noreferrer"
+                                aria-label="LOTUS Bank on LinkedIn"
+                                class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <!-- Contact Us -->
+                        <div class="font-figtree text-[13px] text-white/85 space-y-2.5">
+                            <p class="font-figtree font-semibold text-white text-[13px] mb-3">Contact Us</p>
+                            <p class="font-figtree tabular-nums">Phone: <a href="tel:0700568872265" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">0700 568 872 265 (0700 LOTUS BANK)</a></p>
+                            <p class="font-figtree">Email: <a href="mailto:support@lotusbank.com" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">support@lotusbank.com</a></p>
+                            <p class="font-figtree"><a href="mailto:complaints@lotusbank.com" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">complaints@lotusbank.com</a></p>
+                            <p class="font-figtree">39c Ahmed Onibudo Street, Victoria Island, Lagos.</p>
+                            <div class="pt-3">
+                                <a href="https://wa.me/2349119888880" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#2DA771] hover:bg-[#258E5F] border border-white/25 text-white font-figtree font-semibold text-[14px] leading-[22px] tracking-[0px] align-middle px-6 py-3 transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                                    <span>Chat with us on WhatsApp</span>
+                                    <!-- fi-rs-comment-check -->
+                                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path
+                                            d="M12 2.25C6.615 2.25 2.25 6.615 2.25 12V21.75H12C17.385 21.75 21.75 17.385 21.75 12C21.75 6.615 17.385 2.25 12 2.25Z" />
+                                        <path d="M8.5 12.25L10.9 14.65L15.75 9.6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Services & Quick Links -->
+                        <div class="grid grid-cols-2 lg:grid-cols-[165px_1fr] gap-6 sm:gap-10 font-figtree text-[13px]">
+                            <nav aria-label="Services" class="order-2 sm:order-1 font-figtree">
+                                <p class="font-figtree font-semibold text-white mb-3">Services</p>
+                                <ul class="space-y-2 text-white/85 font-figtree">
+                                    <li><a href="product-digital.html#mobile" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Online Banking</a></li>
+                                    <li><a href="product-digital.html#esolutions" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS Lenz</a></li>
+                                    <li><a href="product-digital.html#ussd" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">USSD Banking</a></li>
+                                    <li><a href="product-digital.html#enaira" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">eNaira</a></li>
+                                    <li><a href="product-digital.html#mobile" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Mobile Banking</a></li>
+                                    <li><a href="product-digital.html#esolutions" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">E-Solutions</a></li>
+                                    <li><a href="resources.html#financial-statements" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Investor relations</a></li>
+                                </ul>
+                            </nav>
+
+                            <nav aria-label="Quick Links" class="order-1 sm:order-2 font-figtree">
+                                <p class="font-figtree font-semibold text-white mb-3">Quick Links</p>
+                                <ul class="space-y-2 text-white/85 font-figtree">
+                                    <li><a href="contact.html#contact-form" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Create Account</a></li>
+                                    <li class="sm:hidden"><a href="about.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">About Us</a></li>
+                                    <li><a href="whistleblowing-statement.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Whistle Blower</a></li>
+                                    <li><a href="aml-statement.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Anti-Money Laundering Statement</a></li>
+                                    <li><a href="whistleblowing-report.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Whistleblowing Channel</a></li>
+                                    <li><a href="resources.html#financial-statements" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Financial Statement</a></li>
+                                    <li><a href="ims-policy.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">IMS Policy Statement</a></li>
+                                    <li><a href="careers.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Careers</a></li>
+                                    <li><a href="security-tips.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Security Tips</a></li>
+                                    <li><a href="dormant-accounts.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Dormant Account</a></li>
+                                    <li><a href="agent-list.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Agency Banking Agents</a></li>
+                                    <li><a href="insider-trading-policy.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Bank Insider Trading And Related Party Transaction Policy</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Regulatory Badges -->
+            <div
+                class="mt-10 sm:mt-14 pt-7 sm:pt-0 border-t border-white/10 sm:border-t-0 flex flex-col sm:flex-row items-start sm:items-center sm:justify-center gap-4 sm:gap-8">
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/flag.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Licensed by the CBN</span>
+                </div>
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/ndic.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Deposits insured by NDIC</span>
+                </div>
+                <div class="inline-flex items-center gap-2 font-figtree text-[12px] text-white/85">
+                    <img src="images/nifi.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true">
+                    <span>Non-Interest Financial Institution</span>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-10 sm:mt-12 pt-6 border-t border-white/10 text-center">
+                <p class="font-figtree text-[11px] sm:text-[12px] font-normal text-[#20D5D5]">
+                    &copy; 2026 LOTUS Bank. All Right Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="node_modules/aos/dist/aos.js"></script>
+    <script>
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            AOS.init({
+                duration: 300,
+                easing: 'ease-out',
+                once: true,
+                offset: 60,
+                disable: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+            });
+        }
+    </script>
+
+    <script>
+        (function () {
+            const ICONSAX_SVGS = {
+                'volume-high:linear': '<path d="M2 9.99979V13.9998C2 15.9998 3 16.9998 5 16.9998H6.43C6.8 16.9998 7.17 17.1098 7.49 17.2998L10.41 19.1298C12.93 20.7098 15 19.5598 15 16.5898V7.40979C15 4.42979 12.93 3.28979 10.41 4.86979L7.49 6.69979C7.17 6.88979 6.8 6.99979 6.43 6.99979H5C3 6.99979 2 7.99979 2 9.99979Z" stroke="currentColor" stroke-width="1.5"/><path d="M18 8C19.78 10.37 19.78 13.63 18 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.83 5.5C22.72 9.35 22.72 14.65 19.83 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'moon:linear': '<path d="M2.02997 12.42C2.38997 17.57 6.75997 21.76 11.99 21.99C15.68 22.15 18.98 20.43 20.96 17.72C21.78 16.61 21.34 15.87 19.97 16.12C19.3 16.24 18.61 16.29 17.89 16.26C13 16.06 8.99997 11.97 8.97997 7.13996C8.96997 5.83996 9.23997 4.60996 9.72997 3.48996C10.27 2.24996 9.61997 1.65996 8.36997 2.18996C4.40997 3.85996 1.69997 7.84996 2.02997 12.42Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'arrow-down:linear': '<path d="M19.9201 8.9502L13.4001 15.4702C12.6301 16.2402 11.3701 16.2402 10.6001 15.4702L4.08008 8.9502" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>',
+                'lock:linear': '<rect width="18" height="11" x="3" y="11" rx="2" ry="2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+                'arrow-right-01:linear': '<path d="M14.4302 5.92969L20.5002 11.9997L14.4302 18.0697" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 12H20.33" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>',
+                'add:linear': '<path d="M6 12H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 18V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+                'hamberger-menu:linear': '<path d="M3 7H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 12H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 17H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>'
+            };
+
+            document.querySelectorAll('i[data-iconsax]').forEach((el) => {
+                const name = el.getAttribute('data-iconsax');
+                const type = el.getAttribute('data-type') || 'linear';
+                const inner = ICONSAX_SVGS[`${name}:${type}`];
+                if (!inner) return;
+                const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+                svg.setAttribute('viewBox', '0 0 24 24');
+                svg.setAttribute('fill', 'none');
+                for (const attr of el.attributes) {
+                    if (attr.name !== 'data-iconsax' && attr.name !== 'data-type') {
+                        svg.setAttribute(attr.name, attr.value);
+                    }
+                }
+                svg.innerHTML = inner;
+                el.replaceWith(svg);
+            });
+
+            const html = document.documentElement;
+
+            function setupDropdown(btnId, menuId, chevronId) {
+                const btn = document.getElementById(btnId);
+                const menu = document.getElementById(menuId);
+                const chevron = chevronId ? document.getElementById(chevronId) : null;
+                if (!btn || !menu) return;
+
+                btn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    const isHidden = menu.classList.contains('hidden');
+                    menu.classList.toggle('hidden', !isHidden);
+                    btn.setAttribute('aria-expanded', String(isHidden));
+                    if (chevron) chevron.classList.toggle('rotate-180', isHidden);
+                });
+
+                document.addEventListener('click', function (e) {
+                    if (!menu.classList.contains('hidden') && !menu.contains(e.target) && !btn.contains(e.target)) {
+                        menu.classList.add('hidden');
+                        btn.setAttribute('aria-expanded', 'false');
+                        if (chevron) chevron.classList.remove('rotate-180');
+                    }
+                });
+
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape' && !menu.classList.contains('hidden')) {
+                        menu.classList.add('hidden');
+                        btn.setAttribute('aria-expanded', 'false');
+                        if (chevron) chevron.classList.remove('rotate-180');
+                        btn.focus();
+                    }
+                });
+            }
+
+            setupDropdown('language-btn', 'language-menu', 'language-chevron');
+            setupDropdown('products-btn', 'products-menu', 'products-chevron');
+
+            const langLabel = document.getElementById('language-label');
+            document.querySelectorAll('.lang-option').forEach((item) => {
+                item.addEventListener('click', function () {
+                    if (langLabel) langLabel.textContent = this.dataset.lang;
+                    document.getElementById('language-menu')?.classList.add('hidden');
+                    document.getElementById('language-btn')?.setAttribute('aria-expanded', 'false');
+                    document.getElementById('language-chevron')?.classList.remove('rotate-180');
+                });
+            });
+
+            function applyTheme(dark) {
+                html.classList.add('theme-switching');
+                html.classList.toggle('dark', dark);
+                void html.offsetHeight;
+                localStorage.setItem('lotus_theme', dark ? 'dark' : 'light');
+                const btn = document.getElementById('dark-mode-btn');
+                const label = document.getElementById('dark-mode-label');
+                if (btn) btn.setAttribute('aria-pressed', String(dark));
+                if (label) label.textContent = dark ? 'Light mode' : 'Dark mode';
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => html.classList.remove('theme-switching'));
+                });
+            }
+
+            const savedTheme = localStorage.getItem('lotus_theme');
+            if (savedTheme === 'dark') applyTheme(true);
+
+            [document.getElementById('dark-mode-btn'), document.getElementById('mobile-dark-mode-btn')].forEach((b) => {
+                if (b) b.addEventListener('click', () => applyTheme(!html.classList.contains('dark')));
+            });
+
+            const readAloudBtn = document.getElementById('read-aloud-btn');
+            if (readAloudBtn && 'speechSynthesis' in window) {
+                readAloudBtn.addEventListener('click', function () {
+                    if (window.speechSynthesis.speaking) {
+                        window.speechSynthesis.cancel();
+                        this.setAttribute('aria-pressed', 'false');
+                        return;
+                    }
+                    const main = document.getElementById('main-content');
+                    const text = main ? main.innerText.slice(0, 1200) : document.title;
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.onend = () => readAloudBtn.setAttribute('aria-pressed', 'false');
+                    window.speechSynthesis.speak(utterance);
+                    this.setAttribute('aria-pressed', 'true');
+                });
+            }
+
+            const searchToggle = document.getElementById('search-toggle-btn');
+            const mobileSearch = document.getElementById('mobile-search-btn');
+            const mobileHeaderSearch = document.getElementById('mobile-header-search-btn');
+            const searchModal = document.getElementById('header-search-modal');
+            const searchClose = document.getElementById('search-close-btn');
+            const searchInput = document.getElementById('header-search-input');
+            let lastSearchTrigger = null;
+
+            function closeSearchModal() {
+                if (!searchModal || searchModal.classList.contains('hidden')) return;
+                searchModal.classList.add('hidden');
+                if (searchToggle) searchToggle.setAttribute('aria-expanded', 'false');
+                if (mobileHeaderSearch) mobileHeaderSearch.setAttribute('aria-expanded', 'false');
+                if (lastSearchTrigger && typeof lastSearchTrigger.focus === 'function') lastSearchTrigger.focus();
+            }
+
+            function openSearchModal(trigger) {
+                if (!searchModal) return;
+                const willOpen = searchModal.classList.contains('hidden');
+                if (!willOpen) {
+                    closeSearchModal();
+                    return;
+                }
+                lastSearchTrigger = trigger || document.activeElement;
+                searchModal.classList.remove('hidden');
+                if (searchToggle) searchToggle.setAttribute('aria-expanded', 'true');
+                if (mobileHeaderSearch) mobileHeaderSearch.setAttribute('aria-expanded', 'true');
+                if (searchInput) searchInput.focus();
+            }
+
+            [searchToggle, mobileHeaderSearch].forEach((el) => {
+                if (el) el.addEventListener('click', function () { openSearchModal(this); });
+            });
+            if (mobileSearch) {
+                mobileSearch.addEventListener('click', function () {
+                    document.getElementById('mobile-menu')?.classList.add('hidden');
+                    openSearchModal(mobileHeaderSearch || this);
+                });
+            }
+            if (searchClose) searchClose.addEventListener('click', closeSearchModal);
+            if (searchModal) {
+                searchModal.addEventListener('click', function (e) {
+                    if (e.target === searchModal) closeSearchModal();
+                });
+            }
+
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('mobile-menu-open-icon');
+            const closeIcon = document.getElementById('mobile-menu-close-icon');
+
+            function closeMobileMenu(restoreFocus) {
+                if (!mobileMenu || mobileMenu.classList.contains('hidden')) return;
+                mobileMenu.classList.add('hidden');
+                if (mobileMenuBtn) {
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    mobileMenuBtn.setAttribute('aria-label', 'Open navigation menu');
+                }
+                if (openIcon) openIcon.classList.remove('hidden');
+                if (closeIcon) closeIcon.classList.add('hidden');
+                if (restoreFocus && mobileMenuBtn) mobileMenuBtn.focus();
+            }
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function () {
+                    const isHidden = mobileMenu.classList.contains('hidden');
+                    mobileMenu.classList.toggle('hidden', !isHidden);
+                    mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+                    mobileMenuBtn.setAttribute('aria-label', isHidden ? 'Close navigation menu' : 'Open navigation menu');
+                    if (openIcon) openIcon.classList.toggle('hidden', isHidden);
+                    if (closeIcon) closeIcon.classList.toggle('hidden', !isHidden);
+                });
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key !== 'Escape') return;
+                closeSearchModal();
+                closeMobileMenu(true);
+            });
+
+            const mobileProductsBtn = document.getElementById('mobile-products-btn');
+            const mobileProductsMenu = document.getElementById('mobile-products-menu');
+            const mobileProductsChevron = document.getElementById('mobile-products-chevron');
+            if (mobileProductsBtn && mobileProductsMenu) {
+                mobileProductsBtn.addEventListener('click', function () {
+                    const isHidden = mobileProductsMenu.classList.contains('hidden');
+                    mobileProductsMenu.classList.toggle('hidden', !isHidden);
+                    mobileProductsBtn.setAttribute('aria-expanded', String(isHidden));
+                    if (mobileProductsChevron) mobileProductsChevron.classList.toggle('rotate-180', isHidden);
+                });
+            }
+
+            const sitemapBtn = document.getElementById('sitemap-toggle-btn');
+            const sitemapPanel = document.getElementById('footer-sitemap');
+            const sitemapChevron = document.getElementById('sitemap-chevron');
+            if (sitemapBtn && sitemapPanel) {
+                sitemapBtn.addEventListener('click', function () {
+                    const willOpen = this.getAttribute('aria-expanded') !== 'true';
+                    this.setAttribute('aria-expanded', String(willOpen));
+                    sitemapPanel.setAttribute('data-open', String(willOpen));
+                    sitemapPanel.inert = !willOpen;
+                    if (sitemapChevron) sitemapChevron.classList.toggle('rotate-180', willOpen);
+                });
+            }
+        
+            // Mobile dropdown: Read aloud, Dark mode label sync & Select Language
+            const mobileReadBtn = document.getElementById('mobile-read-aloud-btn');
+            const desktopReadBtn = document.getElementById('read-aloud-btn');
+            if (mobileReadBtn && desktopReadBtn) {
+                const syncReadState = () => {
+                    mobileReadBtn.setAttribute('aria-pressed', desktopReadBtn.getAttribute('aria-pressed') || 'false');
+                };
+                syncReadState();
+                new MutationObserver(syncReadState).observe(desktopReadBtn, { attributes: true, attributeFilter: ['aria-pressed'] });
+                mobileReadBtn.addEventListener('click', () => desktopReadBtn.click());
+            }
+
+            const mobileDarkBtnEl = document.getElementById('mobile-dark-mode-btn');
+            const mobileDarkLabelEl = document.getElementById('mobile-dark-mode-label');
+            if (mobileDarkBtnEl || mobileDarkLabelEl) {
+                const syncMobileDark = () => {
+                    const isDarkNow = document.documentElement.classList.contains('dark');
+                    if (mobileDarkBtnEl) mobileDarkBtnEl.setAttribute('aria-pressed', String(isDarkNow));
+                    if (mobileDarkLabelEl) mobileDarkLabelEl.textContent = isDarkNow ? 'Light mode' : 'Dark mode';
+                };
+                syncMobileDark();
+                new MutationObserver(syncMobileDark).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+            }
+
+            const mobileLangBtn = document.getElementById('mobile-language-btn');
+            const mobileLangMenu = document.getElementById('mobile-language-menu');
+            const mobileLangLabel = document.getElementById('mobile-language-label');
+            const mobileLangChevron = document.getElementById('mobile-language-chevron');
+            const desktopLangLabel = document.getElementById('language-label');
+
+            function closeMobileLangMenu() {
+                if (!mobileLangMenu || mobileLangMenu.classList.contains('hidden')) return;
+                mobileLangMenu.classList.add('hidden');
+                if (mobileLangBtn) mobileLangBtn.setAttribute('aria-expanded', 'false');
+                if (mobileLangChevron) mobileLangChevron.classList.remove('rotate-180');
+            }
+
+            if (mobileLangBtn && mobileLangMenu) {
+                mobileLangBtn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    const isHidden = mobileLangMenu.classList.contains('hidden');
+                    mobileLangMenu.classList.toggle('hidden', !isHidden);
+                    this.setAttribute('aria-expanded', String(isHidden));
+                    if (mobileLangChevron) mobileLangChevron.classList.toggle('rotate-180', isHidden);
+                });
+
+                document.querySelectorAll('.mobile-lang-option').forEach((opt) => {
+                    opt.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const chosen = this.dataset.lang || 'Select Language';
+                        if (mobileLangLabel) mobileLangLabel.textContent = chosen;
+                        if (desktopLangLabel) desktopLangLabel.textContent = chosen;
+                        closeMobileLangMenu();
+                    });
+                });
+
+                document.querySelectorAll('.lang-option').forEach((opt) => {
+                    opt.addEventListener('click', function () {
+                        if (mobileLangLabel) mobileLangLabel.textContent = this.dataset.lang || 'Select Language';
+                    });
+                });
+
+                document.addEventListener('click', function (e) {
+                    if (!mobileLangMenu.classList.contains('hidden') && !mobileLangMenu.contains(e.target) && !mobileLangBtn.contains(e.target)) {
+                        closeMobileLangMenu();
+                    }
+                });
+
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape') closeMobileLangMenu();
+                });
+
+                const mobileDrawerEl = document.getElementById('mobile-menu');
+                if (mobileDrawerEl) {
+                    new MutationObserver(() => {
+                        if (mobileDrawerEl.classList.contains('hidden')) closeMobileLangMenu();
+                    }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
+                }
+            }
+        
+            // Persistent Dark Mode across pages & full UI sync
+            (function initPersistentDarkMode() {
+                const syncThemeUI = () => {
+                    const isDark = document.documentElement.classList.contains('dark');
+                    try { localStorage.setItem('lotus_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+                    const dBtn = document.getElementById('dark-mode-btn');
+                    const dLbl = document.getElementById('dark-mode-label');
+                    const mBtn = document.getElementById('mobile-dark-mode-btn');
+                    const mLbl = document.getElementById('mobile-dark-mode-label');
+                    if (dBtn) dBtn.setAttribute('aria-pressed', String(isDark));
+                    if (dLbl) dLbl.textContent = isDark ? 'Light mode' : 'Dark mode';
+                    if (mBtn) mBtn.setAttribute('aria-pressed', String(isDark));
+                    if (mLbl) mLbl.textContent = isDark ? 'Light mode' : 'Dark mode';
+                };
+                syncThemeUI();
+                new MutationObserver(syncThemeUI).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+            })();
+
+            // Internet Banking dropdown (Desktop & Mobile)
+            (function initInternetBankingDropdown() {
+                const deskBtn = document.getElementById('internet-banking-btn');
+                const deskMenu = document.getElementById('internet-banking-menu');
+                const deskChev = document.getElementById('internet-banking-chevron');
+
+                function closeDeskMenu() {
+                    if (!deskMenu || deskMenu.classList.contains('hidden')) return;
+                    deskMenu.classList.add('hidden');
+                    if (deskBtn) deskBtn.setAttribute('aria-expanded', 'false');
+                    if (deskChev) deskChev.classList.remove('rotate-90');
+                }
+
+                if (deskBtn && deskMenu) {
+                    deskBtn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const willOpen = deskMenu.classList.contains('hidden');
+                        ['products', 'language'].forEach((prefix) => {
+                            document.getElementById(prefix + '-menu')?.classList.add('hidden');
+                            document.getElementById(prefix + '-btn')?.setAttribute('aria-expanded', 'false');
+                            document.getElementById(prefix + '-chevron')?.classList.remove('rotate-180');
+                        });
+                        deskMenu.classList.toggle('hidden', !willOpen);
+                        deskBtn.setAttribute('aria-expanded', String(willOpen));
+                        if (deskChev) deskChev.classList.toggle('rotate-90', willOpen);
+                    });
+
+                    ['products-btn', 'language-btn'].forEach((id) => {
+                        document.getElementById(id)?.addEventListener('click', closeDeskMenu);
+                    });
+                    document.addEventListener('click', function (e) {
+                        if (!deskMenu.contains(e.target) && !deskBtn.contains(e.target)) closeDeskMenu();
+                    });
+                    document.addEventListener('keydown', function (e) {
+                        if (e.key === 'Escape') closeDeskMenu();
+                    });
+                }
+
+                const mobBtn = document.getElementById('mobile-internet-banking-btn');
+                const mobMenu = document.getElementById('mobile-internet-banking-menu');
+                const mobChev = document.getElementById('mobile-internet-banking-chevron');
+
+                function closeMobMenu() {
+                    if (!mobMenu || mobMenu.classList.contains('hidden')) return;
+                    mobMenu.classList.add('hidden');
+                    if (mobBtn) mobBtn.setAttribute('aria-expanded', 'false');
+                    if (mobChev) mobChev.classList.remove('rotate-90');
+                }
+
+                if (mobBtn && mobMenu) {
+                    mobBtn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const willOpen = mobMenu.classList.contains('hidden');
+                        mobMenu.classList.toggle('hidden', !willOpen);
+                        mobBtn.setAttribute('aria-expanded', String(willOpen));
+                        if (mobChev) mobChev.classList.toggle('rotate-90', willOpen);
+                    });
+
+                    const mobileDrawerEl = document.getElementById('mobile-menu');
+                    if (mobileDrawerEl) {
+                        new MutationObserver(() => {
+                            if (mobileDrawerEl.classList.contains('hidden')) closeMobMenu();
+                        }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
+                    }
+                    document.addEventListener('keydown', function (e) {
+                        if (e.key === 'Escape') closeMobMenu();
+                    });
+                }
+            })();
+
+            // Mobile App Phone Mockup animation on every section mount
+            (function initPhoneMountAnim() {
+                const phones = document.querySelectorAll('.phone-mount-anim');
+                if (!phones.length) return;
+                const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduceMotion || !('IntersectionObserver' in window)) {
+                    phones.forEach((p) => p.setAttribute('data-mounted', 'true'));
+                    return;
+                }
+                const obs = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        const target = entry.target;
+                        if (entry.isIntersecting) {
+                            target.setAttribute('data-mounted', 'false');
+                            requestAnimationFrame(() => {
+                                requestAnimationFrame(() => target.setAttribute('data-mounted', 'true'));
+                            });
+                        } else {
+                            target.setAttribute('data-mounted', 'false');
+                        }
+                    });
+                }, { threshold: 0.15 });
+                phones.forEach((p) => obs.observe(p));
+            })();
+
+        })();
+    </script>
+</body>
+
+</html>

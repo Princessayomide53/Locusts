@@ -188,7 +188,7 @@
                             <a href="products.html#sme"
                                 class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
                                 role="menuitem">SME Banking</a>
-                            <a href="product-digital.html"
+                            <a href="products.html#digital"
                                 class="block px-4 py-2 text-sm font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
                                 role="menuitem">Digital Banking</a>
                             <a href="products.html#islamic"
@@ -214,13 +214,25 @@
                 </ul>
 
                 <div class="flex items-center gap-3">
-                    <a href="#"
-                        class="hidden sm:inline-flex items-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-[13px] font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-sm shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
-                        <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
-                        <span class="whitespace-nowrap">Internet Banking</span>
-                        <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
-                            aria-hidden="true"></i>
-                    </a>
+                    <div class="relative hidden sm:block shrink-0">
+                        <button type="button" id="internet-banking-btn"
+                            class="inline-flex items-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-[13px] font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-sm shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
+                            aria-expanded="false" aria-haspopup="true" aria-controls="internet-banking-menu">
+                            <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                            <span class="whitespace-nowrap">Internet Banking</span>
+                            <i data-iconsax="arrow-right-01" data-type="linear" id="internet-banking-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                        </button>
+                        <div id="internet-banking-menu"
+                            class="hidden absolute right-0 mt-2 w-52 rounded-xl bg-white dark:bg-slate-900 shadow-xl ring-1 ring-black/8 dark:ring-white/10 py-2 z-50"
+                            role="menu" aria-label="Internet Banking options">
+                            <a href="products.html#personal"
+                                class="block px-4 py-2.5 text-sm font-figtree font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand dark:hover:text-[#20D5D5] transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Retail Banking</a>
+                            <a href="products.html#corporate"
+                                class="block px-4 py-2.5 text-sm font-figtree font-medium text-[#000000] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-brand dark:hover:text-[#20D5D5] transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                role="menuitem">Corporate Banking</a>
+                        </div>
+                    </div>
 
                     <button type="button" id="mobile-header-search-btn"
                         class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-slate-200 dark:border-slate-700 text-[#17183F] dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
@@ -267,7 +279,7 @@
                                 <li><a href="products.html#sme"
                                         class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">SME
                                         Banking</a></li>
-                                <li><a href="product-digital.html"
+                                <li><a href="products.html#digital"
                                         class="block py-1.5 px-2 rounded hover:bg-slate-50 dark:hover:bg-slate-800">Digital
                                         Banking</a></li>
                                 <li><a href="products.html#islamic"
@@ -294,13 +306,25 @@
 
                     <div
                         class="md:hidden pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
-                        <a href="#"
-                            class="sm:hidden w-full inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-sm font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96]">
-                            <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
-                            <span>Internet Banking</span>
-                            <i data-iconsax="arrow-right-01" data-type="linear" class="w-4 h-4 shrink-0"
-                                aria-hidden="true"></i>
-                        </a>
+                        <div class="sm:hidden w-full">
+                            <button type="button" id="mobile-internet-banking-btn"
+                                class="w-full inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-sm font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] cursor-pointer"
+                                aria-expanded="false" aria-haspopup="true" aria-controls="mobile-internet-banking-menu">
+                                <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                                <span>Internet Banking</span>
+                                <i data-iconsax="arrow-right-01" data-type="linear" id="mobile-internet-banking-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                            </button>
+                            <ul id="mobile-internet-banking-menu"
+                                class="hidden mt-2 w-full rounded-xl bg-slate-50 dark:bg-slate-800/90 text-[#000000] dark:text-slate-100 border border-slate-200 dark:border-slate-700 py-1.5 font-figtree text-sm font-medium"
+                                role="menu" aria-label="Internet Banking options">
+                                <li><a href="products.html#personal"
+                                        class="block px-4 py-2 hover:bg-white dark:hover:bg-slate-700/70 hover:text-brand dark:hover:text-[#20D5D5] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                        role="menuitem">Retail Banking</a></li>
+                                <li><a href="products.html#corporate"
+                                        class="block px-4 py-2 hover:bg-white dark:hover:bg-slate-700/70 hover:text-brand dark:hover:text-[#20D5D5] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
+                                        role="menuitem">Corporate Banking</a></li>
+                            </ul>
+                        </div>
 
                         <div class="md:hidden flex flex-col gap-3 w-full pt-1">
                             <div
@@ -379,7 +403,7 @@
                                 <a href="products.html"
                                     class="underline underline-offset-4 decoration-white/80 hover:text-white transition-colors rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Products</a>
                                 <span aria-hidden="true" class="text-white/60">/</span>
-                                <a href="product-digital.html#cards" aria-current="page"
+                                <a href="products.html#digital"
                                     class="text-white/95 hover:text-white transition-colors rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Digital
                                     banking</a>
                             </nav>
@@ -395,7 +419,7 @@
                             </h1>
 
                             <p data-aos="fade-up" data-aos-delay="200"
-                                class="font-figtree font-normal text-[14px] sm:text-[15px] leading-[1.6] text-white/90 text-pretty max-w-[600px]">
+                                class="font-figtree font-normal text-[14px] sm:text-[15px] leading-[1.6] text-white/90 text-pretty max-w-[680px]">
                                 The LOTUS Bank Co-Branded Multipurpose Debit Card combines everyday banking with
                                 capabilities for identification, payment functionalities, fund access, and designated
                                 services, carrying the identity of both LOTUS Bank and the partner institution or
@@ -406,7 +430,7 @@
                         <div class="mt-7 sm:mt-9" data-aos="fade-up" data-aos-delay="300">
                             <a href="contact.html#contact-form"
                                 class="inline-flex items-center justify-center bg-[#20D5D5] hover:bg-[#19BEBE] text-[#0D1321] font-figtree font-semibold text-[13.5px] px-7 py-3.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
-                                Request for Co-branded Multipurpose card
+                                Request for Co-Branded Multipurpose card
                             </a>
                         </div>
                     </div>
@@ -425,9 +449,9 @@
                     Card features
                 </h2>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
                     <article data-aos="fade-up"
-                        class="rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,translate] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
+                        class="rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,transform] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
                         <span
                             class="inline-flex items-center justify-center w-11 h-11 rounded-[10px] bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs font-manrope font-bold text-[24px] leading-[21.85px] tracking-[-0.19px] align-middle text-[#1E0089] dark:text-[#20D5D5] mb-6 tabular-nums"
                             aria-hidden="true">1</span>
@@ -440,7 +464,7 @@
                     </article>
 
                     <article data-aos="fade-up" data-aos-delay="100"
-                        class="rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,translate] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
+                        class="rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,transform] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
                         <span
                             class="inline-flex items-center justify-center w-11 h-11 rounded-[10px] bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs font-manrope font-bold text-[24px] leading-[21.85px] tracking-[-0.19px] align-middle text-[#1E0089] dark:text-[#20D5D5] mb-6 tabular-nums"
                             aria-hidden="true">2</span>
@@ -453,7 +477,7 @@
                     </article>
 
                     <article data-aos="fade-up" data-aos-delay="200"
-                        class="rounded-[20px] bg-[#F8FAFC] dark:bg-slate-900 ring-1 ring-slate-100 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,translate] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
+                        class="rounded-[20px] bg-[#F8FAFC] dark:bg-slate-900 ring-1 ring-slate-100 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,transform] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
                         <span
                             class="inline-flex items-center justify-center w-11 h-11 rounded-[10px] bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs font-manrope font-bold text-[24px] leading-[21.85px] tracking-[-0.19px] align-middle text-[#1E0089] dark:text-[#20D5D5] mb-6 tabular-nums"
                             aria-hidden="true">3</span>
@@ -466,7 +490,7 @@
                     </article>
 
                     <article data-aos="fade-up"
-                        class="rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,translate] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
+                        class="rounded-[20px] bg-[#EBF3FF] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,transform] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
                         <span
                             class="inline-flex items-center justify-center w-11 h-11 rounded-[10px] bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs font-manrope font-bold text-[24px] leading-[21.85px] tracking-[-0.19px] align-middle text-[#1E0089] dark:text-[#20D5D5] mb-6 tabular-nums"
                             aria-hidden="true">4</span>
@@ -479,7 +503,7 @@
                     </article>
 
                     <article data-aos="fade-up" data-aos-delay="100"
-                        class="rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,translate] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
+                        class="rounded-[20px] bg-[#ECFDF5] dark:bg-slate-900 dark:ring-1 dark:ring-slate-800 p-6 sm:p-7 transition-[box-shadow,transform] duration-150 ease-out hover:shadow-md motion-safe:hover:-translate-y-0.5">
                         <span
                             class="inline-flex items-center justify-center w-11 h-11 rounded-[10px] bg-[#F5F6FF] dark:bg-slate-800 shadow-2xs font-manrope font-bold text-[24px] leading-[21.85px] tracking-[-0.19px] align-middle text-[#1E0089] dark:text-[#20D5D5] mb-6 tabular-nums"
                             aria-hidden="true">5</span>
@@ -1013,6 +1037,120 @@
                     }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
                 }
             }
+        
+            // Persistent Dark Mode across pages & full UI sync
+            (function initPersistentDarkMode() {
+                const syncThemeUI = () => {
+                    const isDark = document.documentElement.classList.contains('dark');
+                    try { localStorage.setItem('lotus_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+                    const dBtn = document.getElementById('dark-mode-btn');
+                    const dLbl = document.getElementById('dark-mode-label');
+                    const mBtn = document.getElementById('mobile-dark-mode-btn');
+                    const mLbl = document.getElementById('mobile-dark-mode-label');
+                    if (dBtn) dBtn.setAttribute('aria-pressed', String(isDark));
+                    if (dLbl) dLbl.textContent = isDark ? 'Light mode' : 'Dark mode';
+                    if (mBtn) mBtn.setAttribute('aria-pressed', String(isDark));
+                    if (mLbl) mLbl.textContent = isDark ? 'Light mode' : 'Dark mode';
+                };
+                syncThemeUI();
+                new MutationObserver(syncThemeUI).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+            })();
+
+            // Internet Banking dropdown (Desktop & Mobile)
+            (function initInternetBankingDropdown() {
+                const deskBtn = document.getElementById('internet-banking-btn');
+                const deskMenu = document.getElementById('internet-banking-menu');
+                const deskChev = document.getElementById('internet-banking-chevron');
+
+                function closeDeskMenu() {
+                    if (!deskMenu || deskMenu.classList.contains('hidden')) return;
+                    deskMenu.classList.add('hidden');
+                    if (deskBtn) deskBtn.setAttribute('aria-expanded', 'false');
+                    if (deskChev) deskChev.classList.remove('rotate-90');
+                }
+
+                if (deskBtn && deskMenu) {
+                    deskBtn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const willOpen = deskMenu.classList.contains('hidden');
+                        ['products', 'language'].forEach((prefix) => {
+                            document.getElementById(prefix + '-menu')?.classList.add('hidden');
+                            document.getElementById(prefix + '-btn')?.setAttribute('aria-expanded', 'false');
+                            document.getElementById(prefix + '-chevron')?.classList.remove('rotate-180');
+                        });
+                        deskMenu.classList.toggle('hidden', !willOpen);
+                        deskBtn.setAttribute('aria-expanded', String(willOpen));
+                        if (deskChev) deskChev.classList.toggle('rotate-90', willOpen);
+                    });
+
+                    ['products-btn', 'language-btn'].forEach((id) => {
+                        document.getElementById(id)?.addEventListener('click', closeDeskMenu);
+                    });
+                    document.addEventListener('click', function (e) {
+                        if (!deskMenu.contains(e.target) && !deskBtn.contains(e.target)) closeDeskMenu();
+                    });
+                    document.addEventListener('keydown', function (e) {
+                        if (e.key === 'Escape') closeDeskMenu();
+                    });
+                }
+
+                const mobBtn = document.getElementById('mobile-internet-banking-btn');
+                const mobMenu = document.getElementById('mobile-internet-banking-menu');
+                const mobChev = document.getElementById('mobile-internet-banking-chevron');
+
+                function closeMobMenu() {
+                    if (!mobMenu || mobMenu.classList.contains('hidden')) return;
+                    mobMenu.classList.add('hidden');
+                    if (mobBtn) mobBtn.setAttribute('aria-expanded', 'false');
+                    if (mobChev) mobChev.classList.remove('rotate-90');
+                }
+
+                if (mobBtn && mobMenu) {
+                    mobBtn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        const willOpen = mobMenu.classList.contains('hidden');
+                        mobMenu.classList.toggle('hidden', !willOpen);
+                        mobBtn.setAttribute('aria-expanded', String(willOpen));
+                        if (mobChev) mobChev.classList.toggle('rotate-90', willOpen);
+                    });
+
+                    const mobileDrawerEl = document.getElementById('mobile-menu');
+                    if (mobileDrawerEl) {
+                        new MutationObserver(() => {
+                            if (mobileDrawerEl.classList.contains('hidden')) closeMobMenu();
+                        }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
+                    }
+                    document.addEventListener('keydown', function (e) {
+                        if (e.key === 'Escape') closeMobMenu();
+                    });
+                }
+            })();
+
+            // Mobile App Phone Mockup animation on every section mount
+            (function initPhoneMountAnim() {
+                const phones = document.querySelectorAll('.phone-mount-anim');
+                if (!phones.length) return;
+                const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reduceMotion || !('IntersectionObserver' in window)) {
+                    phones.forEach((p) => p.setAttribute('data-mounted', 'true'));
+                    return;
+                }
+                const obs = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        const target = entry.target;
+                        if (entry.isIntersecting) {
+                            target.setAttribute('data-mounted', 'false');
+                            requestAnimationFrame(() => {
+                                requestAnimationFrame(() => target.setAttribute('data-mounted', 'true'));
+                            });
+                        } else {
+                            target.setAttribute('data-mounted', 'false');
+                        }
+                    });
+                }, { threshold: 0.15 });
+                phones.forEach((p) => obs.observe(p));
+            })();
+
         })();
     </script>
 </body>
