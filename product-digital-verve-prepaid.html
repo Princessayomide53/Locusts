@@ -165,7 +165,7 @@
                 </a>
 
                 <ul
-                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] font-semibold text-[#000000] dark:text-slate-100">
+                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] lg:text-[16px] font-semibold text-[#000000] dark:text-slate-100">
                     <li class="relative">
                         <button type="button" id="products-btn" aria-current="page"
                             class="inline-flex items-center gap-1.5 bg-[#1E0089] hover:bg-[#16006B] text-white rounded-full px-4 py-1.5 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
@@ -935,7 +935,7 @@
             const readAloudBtn = document.getElementById('read-aloud-btn');
             if (readAloudBtn && 'speechSynthesis' in window) {
                 readAloudBtn.addEventListener('click', function () {
-                    if (window.speechSynthesis.speaking) {
+                    if (readAloudBtn.getAttribute('aria-pressed') === 'true' || window.speechSynthesis.speaking || window.speechSynthesis.pending) {
                         window.speechSynthesis.cancel();
                         this.setAttribute('aria-pressed', 'false');
                         return;
@@ -944,6 +944,7 @@
                     const text = main ? main.innerText.slice(0, 1200) : document.title;
                     const utterance = new SpeechSynthesisUtterance(text);
                     utterance.onend = () => readAloudBtn.setAttribute('aria-pressed', 'false');
+                    utterance.onerror = () => readAloudBtn.setAttribute('aria-pressed', 'false');
                     window.speechSynthesis.speak(utterance);
                     this.setAttribute('aria-pressed', 'true');
                 });
@@ -1249,6 +1250,7 @@
 
         })();
     </script>
+    <script src="src/site.js"></script>
 </body>
 
 </html>

@@ -11,7 +11,7 @@
         href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="node_modules/aos/dist/aos.css">
-        <script>try{if(localStorage.getItem('lotus_theme')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
+    <script>try { if (localStorage.getItem('lotus_theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) { }</script>
     <link rel="stylesheet" href="dist/output.css">
 </head>
 
@@ -174,7 +174,7 @@
 
                 <!-- Desktop Navigation Links -->
                 <ul
-                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] font-semibold text-[#000000] dark:text-slate-100">
+                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] lg:text-[16px] font-semibold text-[#000000] dark:text-slate-100">
                     <li class="relative">
                         <button type="button" id="products-btn"
                             class="inline-flex items-center gap-1.5 text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
@@ -234,7 +234,9 @@
                             aria-expanded="false" aria-haspopup="true" aria-controls="internet-banking-menu">
                             <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
                             <span class="whitespace-nowrap">Internet Banking</span>
-                            <i data-iconsax="arrow-right-01" data-type="linear" id="internet-banking-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                            <i data-iconsax="arrow-right-01" data-type="linear" id="internet-banking-chevron"
+                                class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150"
+                                aria-hidden="true"></i>
                         </button>
                         <div id="internet-banking-menu"
                             class="hidden absolute right-0 mt-2 w-52 rounded-xl bg-white dark:bg-slate-900 shadow-xl ring-1 ring-black/8 dark:ring-white/10 py-2 z-50"
@@ -328,9 +330,12 @@
                             <button type="button" id="mobile-internet-banking-btn"
                                 class="w-full inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-hover font-inter text-white text-sm font-medium px-5 py-2.5 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] cursor-pointer"
                                 aria-expanded="false" aria-haspopup="true" aria-controls="mobile-internet-banking-menu">
-                                <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                                <i data-iconsax="lock" data-type="linear" class="w-4 h-4 shrink-0"
+                                    aria-hidden="true"></i>
                                 <span>Internet Banking</span>
-                                <i data-iconsax="arrow-right-01" data-type="linear" id="mobile-internet-banking-chevron" class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150" aria-hidden="true"></i>
+                                <i data-iconsax="arrow-right-01" data-type="linear" id="mobile-internet-banking-chevron"
+                                    class="w-4 h-4 shrink-0 motion-safe:transition-transform duration-150"
+                                    aria-hidden="true"></i>
                             </button>
                             <ul id="mobile-internet-banking-menu"
                                 class="hidden mt-2 w-full rounded-xl bg-slate-50 dark:bg-slate-800/90 text-[#000000] dark:text-slate-100 border border-slate-200 dark:border-slate-700 py-1.5 font-figtree text-sm font-medium"
@@ -455,7 +460,7 @@
         </section>
 
         <!-- Get In Touch & Contact Form Section -->
-        <section class="bg-white dark:bg-slate-950 py-6 sm:py-7 lg:py-16" aria-labelledby="get-in-touch-heading">
+        <section class="bg-white dark:bg-slate-950 py-6 sm:py-7 lg:py-10" aria-labelledby="get-in-touch-heading">
             <div
                 class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
                 <!-- Left: Contact Channels -->
@@ -661,18 +666,19 @@
         </section>
 
         <!-- Locate Us Section -->
-        <section id="locate-us" class="bg-white dark:bg-slate-950 py-7 sm:py-8 lg:py-16"
+        <section id="locate-us" class="bg-white dark:bg-slate-950 py-6 sm:py-8 lg:py-10"
             aria-labelledby="locate-heading">
             <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
                 <div class="text-start sm:text-center max-w-xl sm:mx-auto mb-6 sm:mb-8" data-aos="fade-up">
-                    <p class="font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
+                    <p class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
                         LOCATE US
                     </p>
                     <h2 id="locate-heading"
                         class="font-manrope font-extrabold text-[26px] sm:text-[36px] lg:text-[40px] leading-[1.2] sm:leading-[1.428] tracking-[-0.039em] text-[#17183F] dark:text-white mb-2.5 sm:mb-3">
                         Find a branch or ATM
                     </h2>
-                    <p class="font-figtree text-[13px] sm:text-[15px] text-[#64748B] dark:text-slate-300 mb-5 sm:mb-6">
+                    <p
+                        class="font-inter text-[13px] sm:text-[15px] lg:text-[19px] text-[#64748B] dark:text-slate-300 mb-5 sm:mb-6">
                         Filter by state to see branches, ATMs and digital service centres
                     </p>
 
@@ -680,19 +686,19 @@
                     <div class="flex flex-wrap items-center justify-start sm:justify-center gap-1.5 sm:gap-2"
                         role="group" aria-label="Filter branches by state">
                         <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] font-figtree font-semibold bg-[#1E0089] text-white transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-semibold bg-[#1E0089] text-white transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
                             aria-pressed="true" data-state="All">All</button>
                         <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
                             aria-pressed="false" data-state="Lagos">Lagos</button>
                         <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
                             aria-pressed="false" data-state="Ogun">Ogun</button>
                         <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
                             aria-pressed="false" data-state="Abuja">Abuja</button>
                         <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
                             aria-pressed="false" data-state="Kano">Kano</button>
                     </div>
                 </div>
@@ -710,7 +716,8 @@
                     </div>
 
                     <!-- Branch List -->
-                    <div id="branch-list-scroll" class="lg:col-span-6 xl:col-span-5 w-full flex flex-col justify-start items-stretch max-h-[360px] lg:max-h-none lg:h-[487px] overflow-y-auto overscroll-contain pr-1 sm:pr-2">
+                    <div id="branch-list-scroll"
+                        class="lg:col-span-6 xl:col-span-5 w-full flex flex-col justify-start items-stretch max-h-[360px] lg:max-h-none lg:h-[487px] overflow-y-auto overscroll-contain pr-1 sm:pr-2">
                         <ul id="branch-list"
                             class="divide-y divide-slate-100 dark:divide-slate-800 w-full flex flex-col">
                             <li class="branch-item py-2.5 first:pt-0" data-state="Lagos">
@@ -718,11 +725,11 @@
                                     class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Adetokunbo Ademola Street Victoria Island Lagos">
                                     <span
-                                        class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
+                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
                                         Victoria Island (flagship)
                                     </span>
                                     <span
-                                        class="block font-figtree text-[12px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
                                         Adetokunbo Ademola Street, Victoria Island. Branch and ATM
                                     </span>
                                 </button>
@@ -733,11 +740,11 @@
                                     class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Idumagbo Lagos Island Nigeria">
                                     <span
-                                        class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
+                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
                                         Idumagbo
                                     </span>
                                     <span
-                                        class="block font-figtree text-[12px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
                                         Idumagbo, Lagos Island. Branch and ATM
                                     </span>
                                 </button>
@@ -748,11 +755,11 @@
                                     class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Allen Avenue Ikeja Lagos Nigeria">
                                     <span
-                                        class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
+                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
                                         Allen Avenue
                                     </span>
                                     <span
-                                        class="block font-figtree text-[12px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
                                         Allen Avenue, Ikeja, Lagos. Branch and ATM
                                     </span>
                                 </button>
@@ -763,11 +770,11 @@
                                     class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="Oshodi Transport Interchange Lagos Nigeria">
                                     <span
-                                        class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
+                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
                                         Oshodi Digital Service Centre
                                     </span>
                                     <span
-                                        class="block font-figtree text-[12px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
                                         Oshodi Transport Interchange. Digital service centre
                                     </span>
                                 </button>
@@ -778,11 +785,11 @@
                                     class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Abeokuta Ogun State Nigeria">
                                     <span
-                                        class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
+                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
                                         Abeokuta
                                     </span>
                                     <span
-                                        class="block font-figtree text-[12px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
                                         Address to be confirmed. Branch and ATM
                                     </span>
                                 </button>
@@ -793,11 +800,11 @@
                                     class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Wuse II Abuja Nigeria">
                                     <span
-                                        class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
+                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
                                         Abuja
                                     </span>
                                     <span
-                                        class="block font-figtree text-[12px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
                                         Wuse II, Abuja. Branch and ATM
                                     </span>
                                 </button>
@@ -808,11 +815,11 @@
                                     class="branch-select-btn w-full text-start rounded-xl px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
                                     data-query="LOTUS Bank Kano State Nigeria">
                                     <span
-                                        class="block font-figtree font-semibold text-[14px] text-[#17183F] dark:text-white">
+                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
                                         Kano
                                     </span>
                                     <span
-                                        class="block font-figtree text-[12px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
                                         Kano Metropolis, Kano. Branch and ATM
                                     </span>
                                 </button>
@@ -965,16 +972,36 @@
                             <nav aria-label="Services" class="order-2 sm:order-1 font-figtree">
                                 <p class="font-figtree font-semibold text-white mb-3">Services</p>
                                 <ul class="space-y-2 text-white/85 font-figtree">
-                                    <li><a href="product-digital-rib.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS Retail Internet Banking</a></li>
-                                    <li><a href="product-digital-ahead.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS Ahead</a></li>
-                                    <li><a href="product-digital-ussd.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">*5045# LOTUS USSD</a></li>
-                                    <li><a href="product-digital-edge.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS Edge</a></li>
-                                    <li><a href="product-digital-cards.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Cards</a></li>
-                                    <li><a href="product-digital-corporate-collections.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Corporate Collections</a></li>
-                                    <li><a href="product-digital-lenz.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Lenz by LOTUS</a></li>
-                                    <li><a href="product-digital-merchant-services.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Merchant Services</a></li>
-                                    <li><a href="product-digital-lotuspay.html" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUSPay</a></li>
-                                    <li><a href="resources.html#financial-statements" class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Investor relations</a></li>
+                                    <li><a href="product-digital-rib.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS
+                                            Retail Internet Banking</a></li>
+                                    <li><a href="product-digital-ahead.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS
+                                            Ahead</a></li>
+                                    <li><a href="product-digital-ussd.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">*5045#
+                                            LOTUS USSD</a></li>
+                                    <li><a href="product-digital-edge.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUS
+                                            Edge</a></li>
+                                    <li><a href="product-digital-cards.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Cards</a>
+                                    </li>
+                                    <li><a href="product-digital-corporate-collections.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Corporate
+                                            Collections</a></li>
+                                    <li><a href="product-digital-lenz.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Lenz
+                                            by LOTUS</a></li>
+                                    <li><a href="product-digital-merchant-services.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Merchant
+                                            Services</a></li>
+                                    <li><a href="product-digital-lotuspay.html"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">LOTUSPay</a>
+                                    </li>
+                                    <li><a href="resources.html#financial-statements"
+                                            class="inline-block py-0.5 font-figtree hover:text-white transition-[color] duration-150 ease-out rounded-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">Investor
+                                            relations</a></li>
                                 </ul>
                             </nav>
 
@@ -1224,7 +1251,7 @@
             if (readAloudBtn) {
                 readAloudBtn.addEventListener('click', function () {
                     if (!('speechSynthesis' in window)) return;
-                    if (window.speechSynthesis.speaking) {
+                    if (readAloudBtn.getAttribute('aria-pressed') === 'true' || window.speechSynthesis.speaking || window.speechSynthesis.pending) {
                         window.speechSynthesis.cancel();
                         readAloudBtn.setAttribute('aria-pressed', 'false');
                         return;
@@ -1233,6 +1260,7 @@
                         'Customer Support at LOTUS Bank. Let us make something awesome together. Call, chat, email or visit us. For complaints, we acknowledge every case and keep you updated until it is resolved.'
                     );
                     utterance.onend = () => readAloudBtn.setAttribute('aria-pressed', 'false');
+                    utterance.onerror = () => readAloudBtn.setAttribute('aria-pressed', 'false');
                     readAloudBtn.setAttribute('aria-pressed', 'true');
                     window.speechSynthesis.speak(utterance);
                 });
@@ -1334,8 +1362,8 @@
                         const active = b === this;
                         b.setAttribute('aria-pressed', String(active));
                         b.className = active
-                            ? 'state-filter-btn px-4 py-2 rounded-full text-[13px] font-figtree font-semibold bg-[#1E0089] text-white transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]'
-                            : 'state-filter-btn px-4 py-2 rounded-full text-[13px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]';
+                            ? 'state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-semibold bg-[#1E0089] text-white transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]'
+                            : 'state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]';
                     });
 
                     branchItems.forEach((item) => {
@@ -1464,12 +1492,12 @@
                     }).observe(mobileDrawerEl, { attributes: true, attributeFilter: ['class'] });
                 }
             }
-        
+
             // Persistent Dark Mode across pages & full UI sync
             (function initPersistentDarkMode() {
                 const syncThemeUI = () => {
                     const isDark = document.documentElement.classList.contains('dark');
-                    try { localStorage.setItem('lotus_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+                    try { localStorage.setItem('lotus_theme', isDark ? 'dark' : 'light'); } catch (e) { }
                     const dBtn = document.getElementById('dark-mode-btn');
                     const dLbl = document.getElementById('dark-mode-label');
                     const mBtn = document.getElementById('mobile-dark-mode-btn');
@@ -1580,6 +1608,7 @@
 
         })();
     </script>
+    <script src="src/site.js"></script>
 </body>
 
 </html>

@@ -5,6 +5,7 @@
   --font-figtree: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-inter: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-manrope: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-bricolage: "Bricolage Grotesque", sans-serif;
 
   --color-brand: #1E0089;
   --color-brand-hover: #16006B;
@@ -341,10 +342,14 @@
 
 /* Hero Headline Typing Cursor */
 @keyframes lotus-typing-blink {
-  0%, 49% {
+
+  0%,
+  49% {
     opacity: 1;
   }
-  50%, 100% {
+
+  50%,
+  100% {
     opacity: 0;
   }
 }
@@ -403,6 +408,7 @@
   from {
     transform: translateX(0);
   }
+
   to {
     transform: translateX(-50%);
   }
