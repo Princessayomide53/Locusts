@@ -167,7 +167,7 @@
                 </a>
 
                 <ul
-                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] font-semibold text-[#000000] dark:text-slate-100">
+                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] lg:text-[16px] font-semibold text-[#000000] dark:text-slate-100">
                     <li class="relative">
                         <button type="button" id="products-btn"
                             class="inline-flex items-center gap-1.5 bg-[#1E0089] hover:bg-[#16006B] text-white rounded-full px-4 py-1.5 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
@@ -1005,7 +1005,7 @@
             if (readAloudBtn) {
                 readAloudBtn.addEventListener('click', function () {
                     if (!('speechSynthesis' in window)) return;
-                    if (window.speechSynthesis.speaking) {
+                    if (readAloudBtn.getAttribute('aria-pressed') === 'true' || window.speechSynthesis.speaking || window.speechSynthesis.pending) {
                         window.speechSynthesis.cancel();
                         readAloudBtn.setAttribute('aria-pressed', 'false');
                         return;
@@ -1014,6 +1014,7 @@
                         'LOTUS Non Resident Nigerian Account. Nigerian citizens who live abroad can maintain a banking relationship in Nigeria and transact through LOTUS Bank.'
                     );
                     utterance.onend = () => readAloudBtn.setAttribute('aria-pressed', 'false');
+                    utterance.onerror = () => readAloudBtn.setAttribute('aria-pressed', 'false');
                     readAloudBtn.setAttribute('aria-pressed', 'true');
                     window.speechSynthesis.speak(utterance);
                 });
@@ -1272,6 +1273,7 @@
 
         })();
     </script>
+    <script src="src/site.js"></script>
 </body>
 
 </html>

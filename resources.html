@@ -174,7 +174,7 @@
 
                 <!-- Desktop Navigation Links -->
                 <ul
-                    class="hidden lg:flex items-center gap-7 xl:gap-8 font-figtree text-[14px] font-semibold text-[#000000] dark:text-slate-100">
+                    class="hidden lg:flex items-center gap-7 xl:gap-8 font-figtree text-[14px] lg:text-[16px] font-semibold text-[#000000] dark:text-slate-100">
                     <li class="relative">
                         <button type="button" id="products-btn"
                             class="inline-flex items-center gap-1.5 text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
@@ -1049,7 +1049,7 @@
                         Licensed by the Central Bank of Nigeria
                     </h2>
                     <p
-                        class="font-figtree text-[13px] sm:text-[14px] text-[#404040] dark:text-slate-300 leading-relaxed max-w-3xl sm:mx-auto mb-9 sm:mb-14">
+                        class="font-figtree text-[13px] sm:text-[14px] lg:text-[19px] text-[#404040] dark:text-slate-300 leading-relaxed max-w-5xl sm:mx-auto mb-9 sm:mb-14">
                         Regarding compliance and information security, we adhere to the regulatory guidelines and global
                         best practices.
                     </p>
@@ -1059,28 +1059,28 @@
                     <div class="license-marquee-track">
                         <div class="license-marquee-group">
                             <img src="images/lincense1.png" alt="ISO/IEC 20000-1:2018 MSECB Certified"
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
                             <img src="images/lincense2.png" alt="ISO 22301:2019 MSECB Certified"
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
                             <img src="images/lincense3.png" alt="ISO/IEC 27001:2022 MSECB Certified"
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
                             <img src="images/lincense4.png" alt="LOTUS Bank Limited Non-Interest Bank License"
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
                             <img src="images/lincense5.png" alt="LOTUS Bank Limited Non-Interest Bank License"
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
 
                         </div>
                         <div class="license-marquee-group license-marquee-clone" aria-hidden="true">
                             <img src="images/lincense1.png" alt=""
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
                             <img src="images/lincense2.png" alt=""
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
                             <img src="images/lincense3.png" alt=""
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
                             <img src="images/lincense4.png" alt=""
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
                             <img src="images/lincense5.png" alt="LOTUS Bank Limited Non-Interest Bank License"
-                                class="h-[44px] sm:h-[64px] lg:h-[76px] w-auto object-contain shrink-0">
+                                class="h-[44px] sm:h-[64px] lg:h-[100px] w-auto object-contain shrink-0">
 
                         </div>
                     </div>
@@ -1508,7 +1508,7 @@
             if (readAloudBtn) {
                 readAloudBtn.addEventListener('click', function () {
                     if (!('speechSynthesis' in window)) return;
-                    if (window.speechSynthesis.speaking) {
+                    if (readAloudBtn.getAttribute('aria-pressed') === 'true' || window.speechSynthesis.speaking || window.speechSynthesis.pending) {
                         window.speechSynthesis.cancel();
                         readAloudBtn.setAttribute('aria-pressed', 'false');
                         return;
@@ -1517,6 +1517,7 @@
                         'Documents and downloads at LOTUS Bank. Access account opening forms, indemnity forms, and annual financial statements.'
                     );
                     utterance.onend = () => readAloudBtn.setAttribute('aria-pressed', 'false');
+                    utterance.onerror = () => readAloudBtn.setAttribute('aria-pressed', 'false');
                     readAloudBtn.setAttribute('aria-pressed', 'true');
                     window.speechSynthesis.speak(utterance);
                 });
@@ -1797,6 +1798,7 @@
 
         })();
     </script>
+    <script src="src/site.js"></script>
 </body>
 
 </html>

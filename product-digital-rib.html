@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="node_modules/aos/dist/aos.css">
     <script>try { if (localStorage.getItem('lotus_theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) { }</script>
@@ -167,7 +167,7 @@
                 </a>
 
                 <ul
-                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] font-semibold text-[#000000] dark:text-slate-100">
+                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] lg:text-[16px] font-semibold text-[#000000] dark:text-slate-100">
                     <li class="relative">
                         <button type="button" id="products-btn" aria-current="page"
                             class="inline-flex items-center gap-1.5 bg-[#1E0089] hover:bg-[#16006B] text-white rounded-full px-4 py-1.5 transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
@@ -571,14 +571,14 @@
                                     FOR PERSONAL CUSTOMERS
                                 </p>
                                 <h3
-                                    class="font-manrope font-bold text-[26px] sm:text-[32px] leading-[1.15] tracking-[-0.02em] text-white">
+                                    class="font-bricolage font-bold text-[26px] sm:text-[32px] lg:text-[44px] leading-[1.15] tracking-[-0.02em] text-white">
                                     LOTUS Retail Internet Banking
                                 </h3>
                             </div>
 
                             <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-6">
                                 <div
-                                    class="flex-1 min-w-0 font-figtree font-normal text-[13.5px] sm:text-[14px] leading-[1.6] text-white/90">
+                                    class="flex-1 min-w-0 font-figtree font-normal text-[13.5px] sm:text-[14px] leading-[1.6] text-[#CFD1F5]">
                                     <p class="max-w-[260px] ">
                                         Open an account in minutes, send money, pay bills and manage your card from your
                                         phone.
@@ -589,7 +589,7 @@
                                 <div class="shrink-0 flex justify-center sm:justify-end self-center sm:self-start">
                                     <img src="images/lotusretail.png"
                                         alt="LOTUS Retail Internet Banking mobile app interface"
-                                        class="w-[180px] sm:w-[190px] md:w-[235px] h-auto object-contain block drop-shadow-2xl phone-mount-anim"
+                                        class="w-[180px] sm:w-[190px] md:w-[235px] h-auto object-contain block lg:-mt-12 phone-mount-anim"
                                         data-mounted="false">
                                 </div>
                             </div>
@@ -959,7 +959,7 @@
             const readAloudBtn = document.getElementById('read-aloud-btn');
             if (readAloudBtn && 'speechSynthesis' in window) {
                 readAloudBtn.addEventListener('click', function () {
-                    if (window.speechSynthesis.speaking) {
+                    if (readAloudBtn.getAttribute('aria-pressed') === 'true' || window.speechSynthesis.speaking || window.speechSynthesis.pending) {
                         window.speechSynthesis.cancel();
                         this.setAttribute('aria-pressed', 'false');
                         return;
@@ -968,6 +968,7 @@
                     const text = main ? main.innerText.slice(0, 1200) : document.title;
                     const utterance = new SpeechSynthesisUtterance(text);
                     utterance.onend = () => readAloudBtn.setAttribute('aria-pressed', 'false');
+                    utterance.onerror = () => readAloudBtn.setAttribute('aria-pressed', 'false');
                     window.speechSynthesis.speak(utterance);
                     this.setAttribute('aria-pressed', 'true');
                 });
@@ -1273,6 +1274,7 @@
 
         })();
     </script>
+    <script src="src/site.js"></script>
 </body>
 
 </html>
