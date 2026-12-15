@@ -437,20 +437,21 @@
   align-items: center;
   flex-shrink: 0;
   min-width: 100cqi;
-  gap: 2.25rem;
-  padding-inline: 1.125rem;
+  gap: 1.25rem;
+  padding-inline: 0.625rem;
 }
 
 @media (min-width: 640px) {
   .license-marquee-group {
-    gap: 3rem;
-    padding-inline: 1.5rem;
+    gap: 2.5rem;
+    padding-inline: 1.25rem;
   }
 }
 
 @media (min-width: 1024px) {
   .license-marquee-group {
     justify-content: space-around;
+    gap: 3rem;
     padding-inline: 0;
   }
 }
