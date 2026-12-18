@@ -174,7 +174,7 @@
 
                 <!-- Desktop Navigation Links -->
                 <ul
-                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] lg:text-[16px] font-semibold text-[#000000] dark:text-slate-100">
+                    class="hidden lg:flex items-center gap-6 xl:gap-7 font-figtree text-[14px] xl:text-[16px] font-semibold text-[#000000] dark:text-slate-100">
                     <li class="relative">
                         <button type="button" id="products-btn"
                             class="inline-flex items-center gap-1.5 text-[#000000] dark:text-slate-100 hover:text-brand dark:hover:text-accent-cyan transition-colors rounded-sm py-2 px-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand cursor-pointer"
@@ -340,10 +340,12 @@
                             <ul id="mobile-internet-banking-menu"
                                 class="hidden mt-2 w-full rounded-xl bg-slate-50 dark:bg-slate-800/90 text-[#000000] dark:text-slate-100 border border-slate-200 dark:border-slate-700 py-1.5 font-figtree text-sm font-medium"
                                 role="menu" aria-label="Internet Banking options">
-                                <li><a href="https://ibank.lotusbank.com/ilogin" target="_blank" rel="noopener noreferrer"
+                                <li><a href="https://ibank.lotusbank.com/ilogin" target="_blank"
+                                        rel="noopener noreferrer"
                                         class="block px-4 py-2 hover:bg-white dark:hover:bg-slate-700/70 hover:text-brand dark:hover:text-[#20D5D5] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
                                         role="menuitem">Retail Banking</a></li>
-                                <li><a href="https://icorporate.lotusbank.com/ilogin" target="_blank" rel="noopener noreferrer"
+                                <li><a href="https://icorporate.lotusbank.com/ilogin" target="_blank"
+                                        rel="noopener noreferrer"
                                         class="block px-4 py-2 hover:bg-white dark:hover:bg-slate-700/70 hover:text-brand dark:hover:text-[#20D5D5] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-brand"
                                         role="menuitem">Corporate Banking</a></li>
                             </ul>
@@ -451,6 +453,23 @@
                                 Call, chat, email or visit us. For complaints, we acknowledge every case and keep you
                                 updated until it is resolved.
                             </p>
+
+                            <!-- Support Tab Switcher -->
+                            <div data-aos="fade-up" data-aos-delay="250" class="mt-6 sm:mt-8">
+                                <div role="tablist" aria-label="Customer support options"
+                                    class="inline-flex max-w-full flex-wrap sm:flex-nowrap items-center gap-1 rounded-full bg-white p-1 sm:p-1.5 shadow-sm">
+                                    <button type="button" id="tab-contact-us" role="tab" aria-selected="true"
+                                        aria-controls="panel-contact-us"
+                                        class="support-tab-btn rounded-full px-4 sm:px-6 py-2 sm:py-2.5 font-figtree font-semibold text-[12px] sm:text-[14px] bg-[#1E0089] text-white transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089] whitespace-nowrap">
+                                        Contact Us
+                                    </button>
+                                    <button type="button" id="tab-make-complaint" role="tab" aria-selected="false"
+                                        aria-controls="panel-make-complaint"
+                                        class="support-tab-btn rounded-full px-4 sm:px-6 py-2 sm:py-2.5 font-figtree font-semibold text-[12px] sm:text-[14px] text-[#17183F] hover:text-[#1E0089] transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089] whitespace-nowrap">
+                                        Make a Complaint
+                                    </button>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -458,375 +477,697 @@
         </section>
 
         <!-- Get In Touch & Contact Form Section -->
-        <section class="bg-white dark:bg-slate-950 py-6 sm:py-7 lg:py-10" aria-labelledby="get-in-touch-heading">
-            <div
-                class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-                <!-- Left: Contact Channels -->
-                <div class="lg:col-span-6 md:text-center lg:text-start" data-aos="fade-up">
-                    <p class="font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2.5">
-                        GET IN TOUCH
-                    </p>
-                    <h2 id="get-in-touch-heading"
-                        class="font-manrope font-bold text-[28px] sm:text-[36px] lg:text-[60px] leading-[1.15] tracking-[-0.025em] text-[#17183F] dark:text-white mb-3.5">
-                        We&rsquo;re here to help
-                    </h2>
-                    <p
-                        class="font-figtree font-normal text-[14px] sm:text-[18px] leading-[1.6] text-[#4A5565] dark:text-slate-300 max-w-[440px] md:mx-auto lg:mx-0 mb-8 sm:mb-10">
-                        We&rsquo;re here to answer your questions, resolve issues, and make your banking experience
-                        easier, faster, and seamless.
-                    </p>
-
-                    <ul
-                        class="divide-y divide-slate-100 dark:divide-slate-800 max-w-[500px] md:mx-auto lg:mx-0 md:text-start">
-                        <!-- Call us for inquiries -->
-                        <li class="py-5 first:pt-0 flex items-start gap-4">
-                            <span
-                                class="w-10 h-10 rounded-full bg-[#EEF2FF] dark:bg-slate-800 text-[#1E0089] dark:text-[#20D5D5] inline-flex items-center justify-center shrink-0 mt-0.5">
-                                <i data-iconsax="call-calling" data-type="outline" class="w-4.5 h-4.5"
-                                    aria-hidden="true"></i>
-                            </span>
-                            <div>
-                                <h3
-                                    class="font-figtree font-semibold text-[20px] text-[#17183F] dark:text-white mb-2 leading-snug">
-                                    Call us for inquiries
-                                </h3>
-                                <div
-                                    class="font-figtree font-semibold text-[14px] sm:text-[16px] leading-[1.6] text-[#585A7E] dark:text-slate-300 space-y-1.5">
-                                    <a href="tel:0700568872265"
-                                        class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">0700
-                                        568 872 265 (0700 LOTUS BANK)</a>
-                                    <a href="tel:07000100000"
-                                        class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">0700
-                                        010 0000</a>
-                                    <a href="tel:02018875045"
-                                        class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">02
-                                        018 875 045</a>
-                                </div>
-                            </div>
-                        </li>
-
-                        <!-- Email us for inquiries -->
-                        <li class="py-5 flex items-start gap-4">
-                            <span
-                                class="w-10 h-10 rounded-full bg-[#EEF2FF] dark:bg-slate-800 text-[#1E0089] dark:text-[#20D5D5] inline-flex items-center justify-center shrink-0 mt-0.5">
-                                <i data-iconsax="directbox-send" data-type="outline" class="w-4.5 h-4.5"
-                                    aria-hidden="true"></i>
-                            </span>
-                            <div>
-                                <h3
-                                    class="font-figtree font-bold text-[20px] text-[#0D1321] dark:text-white mb-2 leading-snug">
-                                    Email us for inquiries
-                                </h3>
-                                <div
-                                    class="font-figtree font-semibold text-[14px] sm:text-[16px] leading-[1.6] text-[#585A7E] dark:text-slate-300 space-y-1.5">
-                                    <a href="mailto:support@lotusbank.com"
-                                        class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">support@lotusbank.com
-                                        General support</a>
-                                    <a href="mailto:complaints@lotusbank.com"
-                                        class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">complaints@lotusbank.com
-                                        Complaints</a>
-                                    <a href="mailto:frauddesk@lotusbank.com"
-                                        class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">frauddesk@lotusbank.com
-                                        Report fraud</a>
-                                </div>
-                            </div>
-                        </li>
-
-                        <!-- Chat on WhatsApp -->
-                        <li class="py-5 flex items-start gap-4">
-                            <span
-                                class="w-10 h-10 rounded-full bg-[#E6F9F0] dark:bg-emerald-950/60 text-[#2DA771] dark:text-emerald-400 inline-flex items-center justify-center shrink-0 mt-0.5">
-                                <i data-iconsax="messages" data-type="outline" class="w-4.5 h-4.5"
-                                    aria-hidden="true"></i>
-                            </span>
-                            <div>
-                                <h3
-                                    class="font-figtree font-bold text-[20px] text-[#0D1321] dark:text-white mb-1.5 leading-snug">
-                                    Chat on WhatsApp
-                                </h3>
-                                <a href="https://wa.me/2349119888880" target="_blank" rel="noopener noreferrer"
-                                    class="font-figtree font-semibold text-[14px] sm:text-[16px] leading-[1.6] text-[#585A7E] dark:text-slate-300 hover:text-[#2DA771] transition-colors">
-                                    0911 988 8880
-                                </a>
-                            </div>
-                        </li>
-
-                        <!-- Head office -->
-                        <li class="py-5 last:pb-0 flex items-start gap-4">
-                            <span
-                                class="w-10 h-10 rounded-full bg-[#EEF2FF] dark:bg-slate-800 text-[#1E0089] dark:text-[#20D5D5] inline-flex items-center justify-center shrink-0 mt-0.5">
-                                <i data-iconsax="location" data-type="outline" class="w-4.5 h-4.5"
-                                    aria-hidden="true"></i>
-                            </span>
-                            <div>
-                                <h3
-                                    class="font-figtree font-bold text-[20px] text-[#0D1321] dark:text-white mb-1.5 leading-snug">
-                                    Head office
-                                </h3>
-                                <p
-                                    class="font-figtree font-semibold text-[14px] sm:text-[16px] leading-[1.6] text-[#585A7E] dark:text-slate-300">
-                                    39c Ahmed Onibudo Street, Victoria Island, Lagos.
-                                </p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Right: Contact Form Card -->
-                <div class="lg:col-span-6" data-aos="fade-up" data-aos-delay="100">
-                    <div id="contact-form-card"
-                        class="bg-white dark:bg-slate-900 rounded-[20px] sm:rounded-[24px] p-6 sm:p-9 lg:p-10 shadow-[0_12px_40px_rgba(15,23,42,0.06)] ring-1 ring-slate-100 dark:ring-slate-800 max-w-[640px] md:mx-auto lg:max-w-none lg:mx-0">
-                        <h2
-                            class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.2] tracking-[-0.02em] text-[#17183F] dark:text-white mb-1.5">
-                            Send us a message
+        <section class="bg-white dark:bg-slate-950 pb-6 sm:pb-7 lg:pb-10" aria-labelledby="get-in-touch-heading">
+            <section id="panel-contact-us" role="tabpanel" aria-labelledby="tab-contact-us"
+                class="bg-white dark:bg-slate-950 py-6 sm:py-7 lg:py-10">
+                <div
+                    class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+                    <!-- Left: Contact Channels -->
+                    <div class="lg:col-span-6 md:text-center lg:text-start" data-aos="fade-up">
+                        <p
+                            class="font-figtree text-[11px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2.5">
+                            GET IN TOUCH
+                        </p>
+                        <h2 id="get-in-touch-heading"
+                            class="font-manrope font-bold text-[28px] sm:text-[36px] lg:text-[60px] leading-[1.15] tracking-[-0.025em] text-[#17183F] dark:text-white mb-3.5">
+                            We&rsquo;re here to help
                         </h2>
                         <p
-                            class="font-figtree text-[13px] sm:text-[14px] text-[#64748B] dark:text-slate-300 mb-6 sm:mb-7">
-                            Fill in the form and the right team will get back to you.
+                            class="font-figtree font-normal text-[14px] sm:text-[18px] leading-[1.6] text-[#4A5565] dark:text-slate-300 max-w-[440px] md:mx-auto lg:mx-0 mb-8 sm:mb-10">
+                            We&rsquo;re here to answer your questions, resolve issues, and make your banking experience
+                            easier, faster, and seamless.
                         </p>
 
-                        <form id="contact-form" class="space-y-5" novalidate>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                        <ul
+                            class="divide-y divide-slate-100 dark:divide-slate-800 max-w-[500px] md:mx-auto lg:mx-0 md:text-start">
+                            <!-- Call us for inquiries -->
+                            <li class="py-5 first:pt-0 flex items-start gap-4">
+                                <span
+                                    class="w-10 h-10 rounded-full bg-[#EEF2FF] dark:bg-slate-800 text-[#1E0089] dark:text-[#20D5D5] inline-flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-iconsax="call-calling" data-type="outline" class="w-4.5 h-4.5"
+                                        aria-hidden="true"></i>
+                                </span>
                                 <div>
-                                    <label for="contact-full-name"
-                                        class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
-                                        Full name
-                                    </label>
-                                    <input type="text" id="contact-full-name" name="fullName" autocomplete="name"
-                                        required
-                                        class="w-full rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] focus-visible:outline-2 focus-visible:outline-[#1E0089]">
+                                    <h3
+                                        class="font-figtree font-semibold text-[20px] text-[#17183F] dark:text-white mb-2 leading-snug">
+                                        Call us for inquiries
+                                    </h3>
+                                    <div
+                                        class="font-figtree font-semibold text-[14px] sm:text-[16px] leading-[1.6] text-[#585A7E] dark:text-slate-300 space-y-1.5">
+                                        <a href="tel:0700568872265"
+                                            class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">0700
+                                            568 872 265 (0700 LOTUS BANK)</a>
+                                        <a href="tel:07000100000"
+                                            class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">0700
+                                            010 0000</a>
+                                        <a href="tel:02018875045"
+                                            class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">02
+                                            018 875 045</a>
+                                    </div>
                                 </div>
+                            </li>
 
+                            <!-- Email us for inquiries -->
+                            <li class="py-5 flex items-start gap-4">
+                                <span
+                                    class="w-10 h-10 rounded-full bg-[#EEF2FF] dark:bg-slate-800 text-[#1E0089] dark:text-[#20D5D5] inline-flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-iconsax="directbox-send" data-type="outline" class="w-4.5 h-4.5"
+                                        aria-hidden="true"></i>
+                                </span>
                                 <div>
-                                    <label for="contact-phone"
-                                        class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
-                                        Phone number
-                                    </label>
-                                    <input type="tel" id="contact-phone" name="phone" autocomplete="tel"
-                                        class="w-full rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] focus-visible:outline-2 focus-visible:outline-[#1E0089]">
+                                    <h3
+                                        class="font-figtree font-bold text-[20px] text-[#0D1321] dark:text-white mb-2 leading-snug">
+                                        Email us for inquiries
+                                    </h3>
+                                    <div
+                                        class="font-figtree font-semibold text-[14px] sm:text-[16px] leading-[1.6] text-[#585A7E] dark:text-slate-300 space-y-1.5">
+                                        <a href="mailto:support@lotusbank.com"
+                                            class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">support@lotusbank.com
+                                            General support</a>
+                                        <a href="mailto:complaints@lotusbank.com"
+                                            class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">complaints@lotusbank.com
+                                            Complaints</a>
+                                        <a href="mailto:frauddesk@lotusbank.com"
+                                            class="block hover:text-[#1E0089] dark:hover:text-[#20D5D5] transition-colors">frauddesk@lotusbank.com
+                                            Report fraud</a>
+                                    </div>
                                 </div>
-                            </div>
+                            </li>
 
-                            <div>
-                                <label for="contact-email"
-                                    class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
-                                    Email address
-                                </label>
-                                <input type="email" id="contact-email" name="email" autocomplete="email" required
-                                    class="w-full rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] focus-visible:outline-2 focus-visible:outline-[#1E0089]">
-                            </div>
-
-                            <div>
-                                <label for="contact-topic"
-                                    class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
-                                    What is this about?
-                                </label>
-                                <div class="relative">
-                                    <select id="contact-topic" name="topic"
-                                        class="w-full appearance-none rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 pr-10 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white focus-visible:outline-2 focus-visible:outline-[#1E0089] cursor-pointer">
-                                        <option value="" selected disabled>Select an option</option>
-                                        <option value="General support">General support</option>
-                                        <option value="Account inquiry">Account inquiry</option>
-                                        <option value="Complaints">Log a complaint</option>
-                                        <option value="Report fraud">Report fraud</option>
-                                        <option value="Financing">Non-interest financing</option>
-                                    </select>
-                                    <span
-                                        class="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 text-[#475569] dark:text-slate-300"
-                                        aria-hidden="true">
-                                        <i data-iconsax="arrow-down" data-type="linear" class="w-4 h-4"></i>
-                                    </span>
+                            <!-- Chat on WhatsApp -->
+                            <li class="py-5 flex items-start gap-4">
+                                <span
+                                    class="w-10 h-10 rounded-full bg-[#E6F9F0] dark:bg-emerald-950/60 text-[#2DA771] dark:text-emerald-400 inline-flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-iconsax="messages" data-type="outline" class="w-4.5 h-4.5"
+                                        aria-hidden="true"></i>
+                                </span>
+                                <div>
+                                    <h3
+                                        class="font-figtree font-bold text-[20px] text-[#0D1321] dark:text-white mb-1.5 leading-snug">
+                                        Chat on WhatsApp
+                                    </h3>
+                                    <a href="https://wa.me/2349119888880" target="_blank" rel="noopener noreferrer"
+                                        class="font-figtree font-semibold text-[14px] sm:text-[16px] leading-[1.6] text-[#585A7E] dark:text-slate-300 hover:text-[#2DA771] transition-colors">
+                                        0911 988 8880
+                                    </a>
                                 </div>
-                            </div>
-
-                            <div>
-                                <label for="contact-message"
-                                    class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
-                                    Message
-                                </label>
-                                <textarea id="contact-message" name="message" rows="5" required
-                                    class="w-full rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] resize-y min-h-[150px] focus-visible:outline-2 focus-visible:outline-[#1E0089]"></textarea>
-                            </div>
-
-                            <div class="pt-2">
-                                <button type="submit"
-                                    class="w-full inline-flex items-center justify-center bg-[#22E7CB] hover:bg-[#19BEBE] font-figtree font-semibold text-[13px] sm:text-[14px] text-[#000000] py-3.5 px-6 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] shadow-xs cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
-                                    Send message
-                                </button>
-                            </div>
-
-                            <p id="contact-form-status" role="status" aria-live="polite"
-                                class="hidden rounded-xl px-4 py-3 font-figtree text-[13px] font-medium"></p>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Locate Us Section -->
-        <section id="locate-us" class="bg-white dark:bg-slate-950 py-6 sm:py-8 lg:py-10"
-            aria-labelledby="locate-heading">
-            <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
-                <div class="text-start sm:text-center max-w-xl sm:mx-auto mb-6 sm:mb-8" data-aos="fade-up">
-                    <p class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
-                        LOCATE US
-                    </p>
-                    <h2 id="locate-heading"
-                        class="font-manrope font-extrabold text-[26px] sm:text-[36px] lg:text-[40px] leading-[1.2] sm:leading-[1.428] tracking-[-0.039em] text-[#17183F] dark:text-white mb-2.5 sm:mb-3">
-                        Find a branch or ATM
-                    </h2>
-                    <p
-                        class="font-inter text-[13px] sm:text-[15px] lg:text-[19px] text-[#64748B] dark:text-slate-300 mb-5 sm:mb-6">
-                        Filter by state to see branches, ATMs and digital service centres
-                    </p>
-
-                    <!-- State Filter Pills -->
-                    <div class="flex flex-wrap items-center justify-start sm:justify-center gap-1.5 sm:gap-2"
-                        role="group" aria-label="Filter branches by state">
-                        <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-semibold bg-[#1E0089] text-white transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
-                            aria-pressed="true" data-state="All">All</button>
-                        <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium bg-[#F7FAFB] dark:bg-slate-800/80 lg:bg-transparent lg:dark:bg-transparent text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
-                            aria-pressed="false" data-state="Lagos">Lagos</button>
-                        <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium bg-[#F7FAFB] dark:bg-slate-800/80 lg:bg-transparent lg:dark:bg-transparent text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
-                            aria-pressed="false" data-state="Ogun">Ogun</button>
-                        <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium bg-[#F7FAFB] dark:bg-slate-800/80 lg:bg-transparent lg:dark:bg-transparent text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
-                            aria-pressed="false" data-state="Abuja">Abuja</button>
-                        <button type="button"
-                            class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium bg-[#F7FAFB] dark:bg-slate-800/80 lg:bg-transparent lg:dark:bg-transparent text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
-                            aria-pressed="false" data-state="Kano">Kano</button>
-                    </div>
-                </div>
-
-                <!-- Map + Branch List Card -->
-                <div data-aos="fade-up" data-aos-delay="100"
-                    class="rounded-tl-none rounded-tr-[28px] sm:rounded-tr-[48px] lg:rounded-tr-[72px] rounded-br-none rounded-bl-[28px] sm:rounded-bl-[48px] lg:rounded-bl-[72px] bg-white dark:bg-slate-900 p-4 sm:px-[30px] sm:py-6 shadow-xs ring-1 ring-slate-100 dark:ring-slate-800 max-sm:bg-transparent max-sm:dark:bg-transparent max-sm:p-0 max-sm:shadow-none max-sm:ring-0 max-sm:rounded-none grid grid-cols-1 lg:grid-cols-12 items-start gap-5 sm:gap-6 lg:gap-8 xl:gap-10">
-                    <!-- Live Google Map -->
-                    <div
-                        class="lg:col-span-6 xl:col-span-7 w-full h-[150px] sm:h-[360px] lg:h-[487px] rounded-[20px] sm:rounded-[24px] overflow-hidden opacity-100 bg-[#E4F4F5] dark:bg-slate-800 p-2.5 sm:p-3 max-sm:bg-transparent max-sm:dark:bg-transparent max-sm:p-0 max-sm:rounded-[16px]">
-                        <iframe id="lotus-google-map" title="LOTUS Bank branch and ATM map"
-                            class="w-full h-full rounded-[10px] sm:rounded-[12px] max-sm:rounded-[16px] border-0" loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade"
-                            src="https://maps.google.com/maps?q=LOTUS+Bank+Victoria+Island+Lagos+Nigeria&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
-                    </div>
-
-                    <!-- Branch List -->
-                    <div id="branch-list-scroll"
-                        class="lg:col-span-6 xl:col-span-5 w-full flex flex-col justify-start items-stretch max-h-[300px] sm:max-h-[360px] lg:max-h-none lg:h-[487px] overflow-y-auto overscroll-contain pr-1 sm:pr-2">
-                        <ul id="branch-list"
-                            class="divide-y divide-slate-100 dark:divide-slate-800 w-full flex flex-col">
-                            <li class="branch-item py-2.5 first:pt-0" data-state="Lagos">
-                                <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
-                                    data-query="LOTUS Bank Adetokunbo Ademola Street Victoria Island Lagos">
-                                    <span
-                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
-                                        Victoria Island (flagship)
-                                    </span>
-                                    <span
-                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
-                                        Adetokunbo Ademola Street, Victoria Island. Branch and ATM
-                                    </span>
-                                </button>
                             </li>
 
-                            <li class="branch-item py-2.5" data-state="Lagos">
-                                <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
-                                    data-query="LOTUS Bank Idumagbo Lagos Island Nigeria">
-                                    <span
-                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
-                                        Idumagbo
-                                    </span>
-                                    <span
-                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
-                                        Idumagbo, Lagos Island. Branch and ATM
-                                    </span>
-                                </button>
-                            </li>
-
-                            <li class="branch-item py-2.5" data-state="Lagos">
-                                <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
-                                    data-query="LOTUS Bank Allen Avenue Ikeja Lagos Nigeria">
-                                    <span
-                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
-                                        Allen Avenue
-                                    </span>
-                                    <span
-                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
-                                        Allen Avenue, Ikeja, Lagos. Branch and ATM
-                                    </span>
-                                </button>
-                            </li>
-
-                            <li class="branch-item py-2.5" data-state="Lagos">
-                                <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
-                                    data-query="Oshodi Transport Interchange Lagos Nigeria">
-                                    <span
-                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
-                                        Oshodi Digital Service Centre
-                                    </span>
-                                    <span
-                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
-                                        Oshodi Transport Interchange. Digital service centre
-                                    </span>
-                                </button>
-                            </li>
-
-                            <li class="branch-item py-2.5" data-state="Ogun">
-                                <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
-                                    data-query="LOTUS Bank Abeokuta Ogun State Nigeria">
-                                    <span
-                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
-                                        Abeokuta
-                                    </span>
-                                    <span
-                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
-                                        Address to be confirmed. Branch and ATM
-                                    </span>
-                                </button>
-                            </li>
-
-                            <li class="branch-item py-2.5" data-state="Abuja">
-                                <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
-                                    data-query="LOTUS Bank Wuse II Abuja Nigeria">
-                                    <span
-                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
-                                        Abuja
-                                    </span>
-                                    <span
-                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
-                                        Wuse II, Abuja. Branch and ATM
-                                    </span>
-                                </button>
-                            </li>
-
-                            <li class="branch-item py-2.5 last:pb-0" data-state="Kano">
-                                <button type="button"
-                                    class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
-                                    data-query="LOTUS Bank Kano State Nigeria">
-                                    <span
-                                        class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
-                                        Kano
-                                    </span>
-                                    <span
-                                        class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
-                                        Kano Metropolis, Kano. Branch and ATM
-                                    </span>
-                                </button>
+                            <!-- Head office -->
+                            <li class="py-5 last:pb-0 flex items-start gap-4">
+                                <span
+                                    class="w-10 h-10 rounded-full bg-[#EEF2FF] dark:bg-slate-800 text-[#1E0089] dark:text-[#20D5D5] inline-flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-iconsax="location" data-type="outline" class="w-4.5 h-4.5"
+                                        aria-hidden="true"></i>
+                                </span>
+                                <div>
+                                    <h3
+                                        class="font-figtree font-bold text-[20px] text-[#0D1321] dark:text-white mb-1.5 leading-snug">
+                                        Head office
+                                    </h3>
+                                    <p
+                                        class="font-figtree font-semibold text-[14px] sm:text-[16px] leading-[1.6] text-[#585A7E] dark:text-slate-300">
+                                        39c Ahmed Onibudo Street, Victoria Island, Lagos.
+                                    </p>
+                                </div>
                             </li>
                         </ul>
                     </div>
+
+                    <!-- Right: Contact Form Card -->
+                    <div class="lg:col-span-6" data-aos="fade-up" data-aos-delay="100">
+                        <div id="contact-form-card"
+                            class="bg-white dark:bg-slate-900 rounded-[20px] sm:rounded-[24px] p-6 sm:p-9 lg:p-10 shadow-[0_12px_40px_rgba(15,23,42,0.06)] ring-1 ring-slate-100 dark:ring-slate-800 max-w-[640px] md:mx-auto lg:max-w-none lg:mx-0">
+                            <h2
+                                class="font-manrope font-bold text-[22px] sm:text-[26px] leading-[1.2] tracking-[-0.02em] text-[#17183F] dark:text-white mb-1.5">
+                                Send us a message
+                            </h2>
+                            <p
+                                class="font-figtree text-[13px] sm:text-[14px] text-[#64748B] dark:text-slate-300 mb-6 sm:mb-7">
+                                Fill in the form and the right team will get back to you.
+                            </p>
+
+                            <form id="contact-form" class="space-y-5" novalidate>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                                    <div>
+                                        <label for="contact-full-name"
+                                            class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                            Full name
+                                        </label>
+                                        <input type="text" id="contact-full-name" name="fullName" autocomplete="name"
+                                            required
+                                            class="w-full rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] focus-visible:outline-2 focus-visible:outline-[#1E0089]">
+                                    </div>
+
+                                    <div>
+                                        <label for="contact-phone"
+                                            class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                            Phone number
+                                        </label>
+                                        <input type="tel" id="contact-phone" name="phone" autocomplete="tel"
+                                            class="w-full rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] focus-visible:outline-2 focus-visible:outline-[#1E0089]">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="contact-email"
+                                        class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        Email address
+                                    </label>
+                                    <input type="email" id="contact-email" name="email" autocomplete="email" required
+                                        class="w-full rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] focus-visible:outline-2 focus-visible:outline-[#1E0089]">
+                                </div>
+
+                                <div>
+                                    <label for="contact-topic"
+                                        class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        What is this about?
+                                    </label>
+                                    <div class="relative">
+                                        <select id="contact-topic" name="topic"
+                                            class="w-full appearance-none rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 pr-10 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white focus-visible:outline-2 focus-visible:outline-[#1E0089] cursor-pointer">
+                                            <option value="" selected disabled>Select an option</option>
+                                            <option value="General support">General support</option>
+                                            <option value="Account inquiry">Account inquiry</option>
+                                            <option value="Complaints">Log a complaint</option>
+                                            <option value="Report fraud">Report fraud</option>
+                                            <option value="Financing">Non-interest financing</option>
+                                        </select>
+                                        <span
+                                            class="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 text-[#475569] dark:text-slate-300"
+                                            aria-hidden="true">
+                                            <i data-iconsax="arrow-down" data-type="linear" class="w-4 h-4"></i>
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="contact-message"
+                                        class="block font-figtree text-[15px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        Message
+                                    </label>
+                                    <textarea id="contact-message" name="message" rows="5" required
+                                        class="w-full rounded-xl bg-[#F7FAFB] dark:bg-slate-800 border border-transparent focus:border-[#1E0089]/30 dark:focus:border-[#20D5D5]/50 px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] resize-y min-h-[150px] focus-visible:outline-2 focus-visible:outline-[#1E0089]"></textarea>
+                                </div>
+
+                                <div class="pt-2">
+                                    <button type="submit"
+                                        class="w-full inline-flex items-center justify-center bg-[#22E7CB] hover:bg-[#19BEBE] font-figtree font-semibold text-[13px] sm:text-[14px] text-[#000000] py-3.5 px-6 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] shadow-xs cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                                        Send message
+                                    </button>
+                                </div>
+
+                                <p id="contact-form-status" role="status" aria-live="polite"
+                                    class="hidden rounded-xl px-4 py-3 font-figtree text-[13px] font-medium"></p>
+                            </form>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
+
+            <!-- Make a Complaint Section -->
+            <section id="panel-make-complaint" role="tabpanel" aria-labelledby="tab-make-complaint"
+                class="hidden bg-white dark:bg-slate-950 pb-6 sm:pb-7 lg:pb-10">
+                <div
+                    class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                    <!-- Left: Complaint Details Form Card -->
+                    <div class="lg:col-span-7">
+                        <div id="complaint-form-card"
+                            class="bg-white dark:bg-slate-900 rounded-[20px] sm:rounded-[24px] p-5 sm:p-8 lg:p-10 shadow-[0_12px_40px_rgba(15,23,42,0.06)] ring-1 ring-slate-100 dark:ring-slate-800">
+                            <h2
+                                class="font-manrope font-bold text-[22px] sm:text-[28px] leading-[1.2] tracking-[-0.02em] text-[#17183F] dark:text-white mb-1.5">
+                                Complaint details
+                            </h2>
+                            <p class="font-figtree text-[13px] sm:text-[16px] text-[#585A7E] dark:text-slate-300">
+                                The more detail you give, the faster we can resolve it.
+                            </p>
+                            <p class="font-figtree text-[12px] text-[#585A7E] dark:text-slate-400 mt-3 mb-6">
+                                Fields marked <span class="text-[#EF4444]">*</span> are required.
+                            </p>
+
+                            <form id="complaint-form" class="space-y-5" novalidate>
+                                <!-- Account number -->
+                                <div>
+                                    <label for="complaint-account-number"
+                                        class="block font-figtree text-[13px] sm:text-[14px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        Account number <span class="text-[#EF4444]">*</span>
+                                    </label>
+                                    <input type="text" id="complaint-account-number" name="accountNumber"
+                                        inputmode="numeric" maxlength="10" autocomplete="off" required
+                                        placeholder="Enter account number"
+                                        class="w-full rounded-xl bg-white dark:bg-slate-800 border border-[#E2E8F0] dark:border-slate-700 focus:border-[#1E0089] dark:focus:border-[#20D5D5] px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] focus-visible:outline-2 focus-visible:outline-[#1E0089]">
+                                    <p
+                                        class="font-figtree text-[11px] sm:text-[12px] text-[#585A7E] dark:text-slate-400 mt-1.5">
+                                        Your 10-digit LOTUS account number.
+                                    </p>
+                                </div>
+
+                                <!-- Complaint category -->
+                                <div>
+                                    <label for="complaint-category"
+                                        class="block font-figtree text-[13px] sm:text-[14px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        Complaint category <span class="text-[#EF4444]">*</span>
+                                    </label>
+                                    <div class="relative">
+                                        <select id="complaint-category" name="category" required
+                                            class="w-full appearance-none rounded-xl bg-white dark:bg-slate-800 border border-[#E2E8F0] dark:border-slate-700 focus:border-[#1E0089] dark:focus:border-[#20D5D5] px-4 py-3 pr-10 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white focus-visible:outline-2 focus-visible:outline-[#1E0089] cursor-pointer">
+                                            <option value="" selected disabled>Select category</option>
+                                            <option value="Card & ATM Issues">Card &amp; ATM Issues</option>
+                                            <option value="Transfers & Payments">Transfers &amp; Payments</option>
+                                            <option value="Mobile & Internet Banking">Mobile &amp; Internet Banking
+                                            </option>
+                                            <option value="Account & Customer Service">Account &amp; Customer Service
+                                            </option>
+                                        </select>
+                                        <span
+                                            class="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 text-[#475569] dark:text-slate-300"
+                                            aria-hidden="true">
+                                            <i data-iconsax="arrow-down" data-type="linear" class="w-4 h-4"></i>
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <!-- Complaint sub-category -->
+                                <div>
+                                    <label for="complaint-subcategory"
+                                        class="block font-figtree text-[13px] sm:text-[14px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        Complaint sub-category <span class="text-[#EF4444]">*</span>
+                                    </label>
+                                    <div class="relative">
+                                        <select id="complaint-subcategory" name="subCategory" required
+                                            class="w-full appearance-none rounded-xl bg-[#F8FAFC] dark:bg-slate-800 border border-[#E2E8F0] dark:border-slate-700 focus:border-[#1E0089] dark:focus:border-[#20D5D5] px-4 py-3 pr-10 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white focus-visible:outline-2 focus-visible:outline-[#1E0089] cursor-pointer">
+                                            <option value="" selected disabled>Select sub-category</option>
+                                        </select>
+                                        <span
+                                            class="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 text-[#475569] dark:text-slate-300"
+                                            aria-hidden="true">
+                                            <i data-iconsax="arrow-down" data-type="linear" class="w-4 h-4"></i>
+                                        </span>
+                                    </div>
+                                    <p id="complaint-subcategory-hint"
+                                        class="font-figtree text-[11px] sm:text-[12px] text-[#585A7E] dark:text-slate-400 mt-1.5">
+                                        Choose a category first.
+                                    </p>
+                                </div>
+
+                                <!-- Amount & Value date -->
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                                    <div>
+                                        <label for="complaint-amount"
+                                            class="block font-figtree text-[13px] sm:text-[14px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                            Amount <span class="font-normal text-[#585A7E] dark:text-slate-400">(if
+                                                applicable)</span>
+                                        </label>
+                                        <div class="relative">
+                                            <span
+                                                class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 font-figtree text-[14px] font-medium text-[#64748B] dark:text-slate-300"
+                                                aria-hidden="true">&#8358;</span>
+                                            <input type="text" id="complaint-amount" name="amount" inputmode="decimal"
+                                                placeholder="0.00"
+                                                class="w-full rounded-xl bg-white dark:bg-slate-800 border border-[#E2E8F0] dark:border-slate-700 focus:border-[#1E0089] dark:focus:border-[#20D5D5] pl-8 pr-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] focus-visible:outline-2 focus-visible:outline-[#1E0089]">
+                                        </div>
+                                        <p
+                                            class="font-figtree text-[11px] sm:text-[12px] text-[#585A7E] dark:text-slate-400 mt-1.5">
+                                            The amount involved, in naira.
+                                        </p>
+                                    </div>
+
+                                    <div>
+                                        <label for="complaint-value-date"
+                                            class="block font-figtree text-[13px] sm:text-[14px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                            Value date <span class="text-[#EF4444]">*</span>
+                                        </label>
+                                        <input type="date" id="complaint-value-date" name="valueDate" required
+                                            class="w-full rounded-xl bg-white dark:bg-slate-800 border border-[#E2E8F0] dark:border-slate-700 focus:border-[#1E0089] dark:focus:border-[#20D5D5] px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white focus-visible:outline-2 focus-visible:outline-[#1E0089]">
+                                        <p
+                                            class="font-figtree text-[11px] sm:text-[12px] text-[#585A7E] dark:text-slate-400 mt-1.5">
+                                            When the transaction or issue happened.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Severity level -->
+                                <div>
+                                    <label for="complaint-severity"
+                                        class="block font-figtree text-[13px] sm:text-[14px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        Severity level <span class="text-[#EF4444]">*</span>
+                                    </label>
+                                    <div class="relative">
+                                        <select id="complaint-severity" name="severity" required
+                                            class="w-full appearance-none rounded-xl bg-white dark:bg-slate-800 border border-[#E2E8F0] dark:border-slate-700 focus:border-[#1E0089] dark:focus:border-[#20D5D5] px-4 py-3 pr-10 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white focus-visible:outline-2 focus-visible:outline-[#1E0089] cursor-pointer">
+                                            <option value="" selected disabled>Select level</option>
+                                            <option value="Low">Low &mdash; General inquiry or minor delay</option>
+                                            <option value="Medium">Medium &mdash; Service disruption</option>
+                                            <option value="High">High &mdash; Failed transaction / Debited without value
+                                            </option>
+                                            <option value="Critical">Critical &mdash; Suspected fraud or unauthorized
+                                                access</option>
+                                        </select>
+                                        <span
+                                            class="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 text-[#475569] dark:text-slate-300"
+                                            aria-hidden="true">
+                                            <i data-iconsax="arrow-down" data-type="linear" class="w-4 h-4"></i>
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <!-- Supporting screenshot -->
+                                <div>
+                                    <span
+                                        class="block font-figtree text-[13px] sm:text-[14px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        Supporting screenshot <span
+                                            class="font-normal text-[#64748B] dark:text-slate-400">(optional)</span>
+                                    </span>
+                                    <label id="complaint-dropzone" for="complaint-screenshot"
+                                        class="block rounded-2xl border border-dashed border-[#CBD5E1] dark:border-slate-700 bg-[#FAFAFC] dark:bg-slate-800/40 hover:border-[#1E0089]/50 dark:hover:border-[#20D5D5]/60 px-4 py-7 sm:py-8 text-center transition-colors cursor-pointer focus-within:outline-2 focus-within:outline-[#1E0089]">
+                                        <input type="file" id="complaint-screenshot" name="screenshot"
+                                            accept="image/png,image/jpeg,image/webp" class="sr-only">
+                                        <span
+                                            class="w-10 h-10 rounded-xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-2xs inline-flex items-center justify-center mb-3 text-[#475569] dark:text-slate-300"
+                                            aria-hidden="true">
+                                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                                <polyline points="17 8 12 3 7 8" />
+                                                <line x1="12" y1="3" x2="12" y2="15" />
+                                            </svg>
+                                        </span>
+                                        <span class="block font-figtree text-[13px] sm:text-[14px]">
+                                            <span
+                                                class="font-semibold text-[#1C219F] dark:text-[#20D5D5] underline">Upload
+                                                an image</span>
+                                            <span class="font-semibold text-[#17183F] dark:text-white"> or drag it
+                                                here</span>
+                                        </span>
+                                        <span
+                                            class="block font-figtree text-[11px] font-semibold sm:text-[12px] text-[#585A7E] dark:text-slate-400 mt-1">
+                                            PNG, JPG or WebP, up to 5 MB. A receipt, debit alert or error message helps.
+                                        </span>
+                                    </label>
+                                    <div id="complaint-file-info" class="hidden mt-2.5">
+                                        <div
+                                            class="flex items-center justify-between gap-3 rounded-xl bg-[#F8FAFC] dark:bg-slate-800 px-3.5 py-2.5 border border-slate-200 dark:border-slate-700">
+                                            <span id="complaint-file-name"
+                                                class="font-figtree text-[12px] sm:text-[13px] font-medium text-[#17183F] dark:text-slate-200 truncate"></span>
+                                            <button type="button" id="complaint-file-clear"
+                                                class="font-figtree text-[12px] font-semibold text-[#EF4444] hover:underline shrink-0 cursor-pointer">
+                                                Remove
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Description -->
+                                <div>
+                                    <label for="complaint-description"
+                                        class="block font-figtree text-[13px] sm:text-[14px] font-semibold text-[#17183F] dark:text-slate-200 mb-2">
+                                        Description <span
+                                            class="font-normal text-[#585A7E] dark:text-slate-400">(optional)</span>
+                                    </label>
+                                    <textarea id="complaint-description" name="description" rows="4" maxlength="1000"
+                                        placeholder="What happened, and what would you like us to do?"
+                                        class="w-full rounded-xl bg-white dark:bg-slate-800 border border-[#E2E8F0] dark:border-slate-700 focus:border-[#1E0089] dark:focus:border-[#20D5D5] px-4 py-3 font-figtree text-base sm:text-[14px] text-[#17183F] dark:text-white placeholder-[#94A3B8] resize-y min-h-[120px] focus-visible:outline-2 focus-visible:outline-[#1E0089]"></textarea>
+                                    <p
+                                        class="font-figtree text-[11px] sm:text-[12px] text-[#64748B] dark:text-slate-400 text-right mt-1.5">
+                                        <span id="complaint-desc-count">0</span> / 1,000
+                                    </p>
+                                </div>
+
+                                <!-- Submit Complaint Button -->
+                                <div class="pt-1">
+                                    <button type="submit"
+                                        class="w-full inline-flex items-center justify-center gap-2 bg-[#1C219F] hover:bg-[#16006B] text-white font-figtree font-semibold text-[14px] sm:text-[16px] py-3.5 px-6 rounded-full transition-[background-color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.97] shadow-xs cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]">
+                                        <span>Submit complaint</span>
+                                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                                            stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                            <path d="m12 5 7 7-7 7" />
+                                        </svg>
+                                    </button>
+                                </div>
+
+                                <p id="complaint-form-status" role="status" aria-live="polite"
+                                    class="hidden rounded-xl px-4 py-3 font-figtree text-[13px] font-medium"></p>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Right: Prefer to Talk to Someone Card -->
+                    <div class="lg:col-span-5">
+                        <aside class="bg-[#1E0089] text-white rounded-[16px] sm:rounded-[24px] p-6 sm:p-8 shadow-sm">
+                            <h2
+                                class="font-manrope font-semibold text-[18px] sm:text-[20px] leading-snug text-white mb-6">
+                                Prefer to talk to someone?
+                            </h2>
+                            <ul class="space-y-5">
+                                <li>
+                                    <a href="tel:0700568872265" class="group flex items-start gap-3.5">
+                                        <span
+                                            class="w-10 h-10 rounded-[12px] bg-[#F5F6FF] text-[#1E0089] inline-flex items-center justify-center shrink-0"
+                                            aria-hidden="true">
+                                            <svg class="w-4.5 h-4.5" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <path
+                                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                            </svg>
+                                        </span>
+                                        <span class="min-w-0">
+                                            <span
+                                                class="block font-figtree font-semibold text-[14px] sm:text-[15px] text-white group-hover:underline">
+                                                0700 568 872 265
+                                            </span>
+                                            <span
+                                                class="block font-figtree text-[12px] sm:text-[13px] text-[#A0AEC0] mt-0.5">
+                                                0700 LOTUS BANK
+                                            </span>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="https://wa.me/2349119888880" target="_blank" rel="noopener noreferrer"
+                                        class="group flex items-start gap-3.5">
+                                        <span
+                                            class="w-10 h-10 rounded-[12px] bg-[#F5F6FF] text-[#1E0089] inline-flex items-center justify-center shrink-0"
+                                            aria-hidden="true">
+                                            <svg class="w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+                                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <path
+                                                    d="M2.91699 17.083L4.16699 13.333C2.35375 10.2606 3.10839 6.3192 5.92829 4.13391C8.74818 1.94862 12.7532 2.20151 15.2759 4.72414C17.7985 7.24677 18.0514 11.2518 15.8661 14.0717C13.6808 16.8916 9.73936 17.6462 6.66699 15.833L2.91699 17.083Z" />
+                                                <path
+                                                    d="M7.5 7.91634C7.5 10.4163 9.58333 12.4997 12.0833 12.4997L12.9167 11.2497L11.25 10.4163L10.4167 11.2497C9.58333 11.2497 8.75 10.4163 8.75 9.58301L9.58333 8.74967L8.75 7.08301L7.5 7.91634Z" />
+                                            </svg>
+                                        </span>
+                                        <span class="min-w-0">
+                                            <span
+                                                class="block font-figtree font-semibold text-[14px] sm:text-[15px] text-white group-hover:underline">
+                                                Chat on WhatsApp
+                                            </span>
+                                            <span
+                                                class="block font-figtree text-[12px] sm:text-[13px] text-[#A0AEC0] mt-0.5">
+                                                0911 988 8880
+                                            </span>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="mailto:support@lotusbank.com" class="group flex items-start gap-3.5">
+                                        <span
+                                            class="w-10 h-10 rounded-xl bg-[#F5F6FF] text-[#1E0089] inline-flex items-center justify-center shrink-0"
+                                            aria-hidden="true">
+                                            <svg class="w-4.5 h-4.5" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                            </svg>
+                                        </span>
+                                        <span class="min-w-0">
+                                            <span
+                                                class="block font-figtree font-semibold text-[14px] sm:text-[15px] text-white group-hover:underline break-all">
+                                                support@lotusbank.com
+                                            </span>
+                                            <span
+                                                class="block font-figtree text-[12px] sm:text-[13px] text-[#A0AEC0] mt-0.5">
+                                                Email the complaints team
+                                            </span>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Locate Us Section -->
+            <section id="locate-us" class="bg-white dark:bg-slate-950 py-6 sm:py-8 lg:py-10"
+                aria-labelledby="locate-heading">
+                <div class="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-10">
+                    <div class="text-start sm:text-center max-w-xl sm:mx-auto mb-6 sm:mb-8" data-aos="fade-up">
+                        <p
+                            class="font-figtree text-[14px] font-semibold uppercase tracking-[0.14em] text-[#20D5D5] mb-2">
+                            LOCATE US
+                        </p>
+                        <h2 id="locate-heading"
+                            class="font-manrope font-extrabold text-[26px] sm:text-[36px] lg:text-[40px] leading-[1.2] sm:leading-[1.428] tracking-[-0.039em] text-[#17183F] dark:text-white mb-2.5 sm:mb-3">
+                            Find a branch or ATM
+                        </h2>
+                        <p
+                            class="font-inter text-[13px] sm:text-[15px] lg:text-[19px] text-[#64748B] dark:text-slate-300 mb-5 sm:mb-6">
+                            Filter by state to see branches, ATMs and digital service centres
+                        </p>
+
+                        <!-- State Filter Pills -->
+                        <div class="flex flex-wrap items-center justify-start sm:justify-center gap-1.5 sm:gap-2"
+                            role="group" aria-label="Filter branches by state">
+                            <button type="button"
+                                class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-semibold bg-[#1E0089] text-white transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                                aria-pressed="true" data-state="All">All</button>
+                            <button type="button"
+                                class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium bg-[#F7FAFB] dark:bg-slate-800/80 lg:bg-transparent lg:dark:bg-transparent text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                                aria-pressed="false" data-state="Lagos">Lagos</button>
+                            <button type="button"
+                                class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium bg-[#F7FAFB] dark:bg-slate-800/80 lg:bg-transparent lg:dark:bg-transparent text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                                aria-pressed="false" data-state="Ogun">Ogun</button>
+                            <button type="button"
+                                class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium bg-[#F7FAFB] dark:bg-slate-800/80 lg:bg-transparent lg:dark:bg-transparent text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                                aria-pressed="false" data-state="Abuja">Abuja</button>
+                            <button type="button"
+                                class="state-filter-btn px-4 py-2 rounded-full text-[13px] lg:text-[17px] font-figtree font-medium bg-[#F7FAFB] dark:bg-slate-800/80 lg:bg-transparent lg:dark:bg-transparent text-[#17183F] dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-[background-color,color,scale] duration-150 ease-out motion-safe:enabled:active:scale-[0.96] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089]"
+                                aria-pressed="false" data-state="Kano">Kano</button>
+                        </div>
+                    </div>
+
+                    <!-- Map + Branch List Card -->
+                    <div data-aos="fade-up" data-aos-delay="100"
+                        class="rounded-tl-none rounded-tr-[28px] sm:rounded-tr-[48px] lg:rounded-tr-[72px] rounded-br-none rounded-bl-[28px] sm:rounded-bl-[48px] lg:rounded-bl-[72px] bg-white dark:bg-slate-900 p-4 sm:px-[30px] sm:py-6 shadow-xs ring-1 ring-slate-100 dark:ring-slate-800 max-sm:bg-transparent max-sm:dark:bg-transparent max-sm:p-0 max-sm:shadow-none max-sm:ring-0 max-sm:rounded-none grid grid-cols-1 lg:grid-cols-12 items-start gap-5 sm:gap-6 lg:gap-8 xl:gap-10">
+                        <!-- Live Google Map -->
+                        <div
+                            class="lg:col-span-6 xl:col-span-7 w-full h-[150px] sm:h-[360px] lg:h-[487px] rounded-[20px] sm:rounded-[24px] overflow-hidden opacity-100 bg-[#E4F4F5] dark:bg-slate-800 p-2.5 sm:p-3 max-sm:bg-transparent max-sm:dark:bg-transparent max-sm:p-0 max-sm:rounded-[16px]">
+                            <iframe id="lotus-google-map" title="LOTUS Bank branch and ATM map"
+                                class="w-full h-full rounded-[10px] sm:rounded-[12px] max-sm:rounded-[16px] border-0"
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                src="https://maps.google.com/maps?q=LOTUS+Bank+Victoria+Island+Lagos+Nigeria&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+                        </div>
+
+                        <!-- Branch List -->
+                        <div id="branch-list-scroll"
+                            class="lg:col-span-6 xl:col-span-5 w-full flex flex-col justify-start items-stretch max-h-[300px] sm:max-h-[360px] lg:max-h-none lg:h-[487px] overflow-y-auto overscroll-contain pr-1 sm:pr-2">
+                            <ul id="branch-list"
+                                class="divide-y divide-slate-100 dark:divide-slate-800 w-full flex flex-col">
+                                <li class="branch-item py-2.5 first:pt-0" data-state="Lagos">
+                                    <button type="button"
+                                        class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                        data-query="LOTUS Bank Adetokunbo Ademola Street Victoria Island Lagos">
+                                        <span
+                                            class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
+                                            Victoria Island (flagship)
+                                        </span>
+                                        <span
+                                            class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                            Adetokunbo Ademola Street, Victoria Island. Branch and ATM
+                                        </span>
+                                    </button>
+                                </li>
+
+                                <li class="branch-item py-2.5" data-state="Lagos">
+                                    <button type="button"
+                                        class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                        data-query="LOTUS Bank Idumagbo Lagos Island Nigeria">
+                                        <span
+                                            class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
+                                            Idumagbo
+                                        </span>
+                                        <span
+                                            class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                            Idumagbo, Lagos Island. Branch and ATM
+                                        </span>
+                                    </button>
+                                </li>
+
+                                <li class="branch-item py-2.5" data-state="Lagos">
+                                    <button type="button"
+                                        class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                        data-query="LOTUS Bank Allen Avenue Ikeja Lagos Nigeria">
+                                        <span
+                                            class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
+                                            Allen Avenue
+                                        </span>
+                                        <span
+                                            class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                            Allen Avenue, Ikeja, Lagos. Branch and ATM
+                                        </span>
+                                    </button>
+                                </li>
+
+                                <li class="branch-item py-2.5" data-state="Lagos">
+                                    <button type="button"
+                                        class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                        data-query="Oshodi Transport Interchange Lagos Nigeria">
+                                        <span
+                                            class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
+                                            Oshodi Digital Service Centre
+                                        </span>
+                                        <span
+                                            class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                            Oshodi Transport Interchange. Digital service centre
+                                        </span>
+                                    </button>
+                                </li>
+
+                                <li class="branch-item py-2.5" data-state="Ogun">
+                                    <button type="button"
+                                        class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                        data-query="LOTUS Bank Abeokuta Ogun State Nigeria">
+                                        <span
+                                            class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
+                                            Abeokuta
+                                        </span>
+                                        <span
+                                            class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                            Address to be confirmed. Branch and ATM
+                                        </span>
+                                    </button>
+                                </li>
+
+                                <li class="branch-item py-2.5" data-state="Abuja">
+                                    <button type="button"
+                                        class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                        data-query="LOTUS Bank Wuse II Abuja Nigeria">
+                                        <span
+                                            class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
+                                            Abuja
+                                        </span>
+                                        <span
+                                            class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                            Wuse II, Abuja. Branch and ATM
+                                        </span>
+                                    </button>
+                                </li>
+
+                                <li class="branch-item py-2.5 last:pb-0" data-state="Kano">
+                                    <button type="button"
+                                        class="branch-select-btn w-full text-start rounded-xl px-3 max-sm:px-0 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E0089]"
+                                        data-query="LOTUS Bank Kano State Nigeria">
+                                        <span
+                                            class="block font-figtree font-semibold text-[14px] lg:text-[17px] text-[#17183F] dark:text-white">
+                                            Kano
+                                        </span>
+                                        <span
+                                            class="block font-figtree text-[12px] lg:text-[15px] text-[#64748B] dark:text-slate-400 mt-0.5">
+                                            Kano Metropolis, Kano. Branch and ATM
+                                        </span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
     </main>
 
     <!-- Footer -->
@@ -835,8 +1176,10 @@
             <!-- Top Header, Mission Statement & Legal Bar -->
             <div class="flex flex-col">
                 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-7 mb-7">
-                    <div class="order-2 sm:order-1 flex items-center justify-center sm:justify-start gap-[7.5vw] sm:gap-8">
-                        <img src="images/footer.svg" alt="LOTUS Bank" class="h-[16.5vw] max-h-[66px] sm:h-[60px] sm:max-h-none w-auto dark:hidden">
+                    <div
+                        class="order-2 sm:order-1 flex items-center justify-center sm:justify-start gap-[7.5vw] sm:gap-8">
+                        <img src="images/footer.svg" alt="LOTUS Bank"
+                            class="h-[16.5vw] max-h-[66px] sm:h-[60px] sm:max-h-none w-auto dark:hidden">
                         <img src="images/darklogo2.svg" alt="LOTUS Bank"
                             class="hidden dark:block h-[16.5vw] max-h-[66px] sm:h-[60px] sm:max-h-none w-auto">
                         <img src="images/Vector (1).svg" alt="NIFI Non-Interest Financial Institution"
@@ -939,7 +1282,8 @@
                                 aria-label="LOTUS Bank on TikTok"
                                 class="w-[50px] h-[50px] opacity-100 rounded-full border border-white/20 bg-[#FFFFFF1A] hover:bg-white/25 text-white inline-flex items-center justify-center transition-[background-color,border-color,scale] duration-150 ease-out motion-safe:active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#20D5D5]">
                                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.74a4.85 4.85 0 0 1-1.01-.05Z" />
+                                    <path
+                                        d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.74a4.85 4.85 0 0 1-1.01-.05Z" />
                                 </svg>
                             </a>
                         </div>
@@ -1080,9 +1424,12 @@
                     &copy; 2026 LOTUS Bank. All Right Reserved.
                 </p>
             </div>
-                </div>
-        <div id="footer-lotus-watermark" class="pointer-events-none select-none absolute inset-x-0 -bottom-3 sm:-bottom-5 flex justify-center overflow-hidden z-0" aria-hidden="true">
-            <span class="font-manrope font-extrabold text-[110px] sm:text-[180px] lg:text-[220px] leading-[0.82] tracking-[-0.04em] text-white/[0.04]">LOTUS</span>
+        </div>
+        <div id="footer-lotus-watermark"
+            class="pointer-events-none select-none absolute inset-x-0 -bottom-3 sm:-bottom-5 flex justify-center overflow-hidden z-0"
+            aria-hidden="true">
+            <span
+                class="font-manrope font-extrabold text-[110px] sm:text-[180px] lg:text-[220px] leading-[0.82] tracking-[-0.04em] text-white/[0.04]">LOTUS</span>
         </div>
     </footer>
 
@@ -1343,6 +1690,189 @@
                     formStatus.className = 'rounded-xl px-4 py-3 font-figtree text-[13px] font-medium bg-[#E8F8F9] text-[#135D66] dark:bg-[#20D5D5]/15 dark:text-[#20D5D5]';
                     formStatus.classList.remove('hidden');
                     contactForm.reset();
+                });
+            }
+
+            // Customer Support tabs (Contact Us / Make a Complaint)
+            const tabContactUs = document.getElementById('tab-contact-us');
+            const tabMakeComplaint = document.getElementById('tab-make-complaint');
+            const panelContactUs = document.getElementById('panel-contact-us');
+            const panelMakeComplaint = document.getElementById('panel-make-complaint');
+
+            function setSupportTab(mode) {
+                const isComplaint = mode === 'complaint';
+                if (tabContactUs) {
+                    tabContactUs.setAttribute('aria-selected', String(!isComplaint));
+                    tabContactUs.className = !isComplaint
+                        ? 'support-tab-btn rounded-full px-4 sm:px-6 py-2 sm:py-2.5 font-figtree font-semibold text-[12px] sm:text-[14px] bg-[#1E0089] text-white transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089] whitespace-nowrap'
+                        : 'support-tab-btn rounded-full px-4 sm:px-6 py-2 sm:py-2.5 font-figtree font-semibold text-[12px] sm:text-[14px] text-[#17183F] hover:text-[#1E0089] transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089] whitespace-nowrap';
+                }
+                if (tabMakeComplaint) {
+                    tabMakeComplaint.setAttribute('aria-selected', String(isComplaint));
+                    tabMakeComplaint.className = isComplaint
+                        ? 'support-tab-btn rounded-full px-4 sm:px-6 py-2 sm:py-2.5 font-figtree font-semibold text-[12px] sm:text-[14px] bg-[#1E0089] text-white transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089] whitespace-nowrap'
+                        : 'support-tab-btn rounded-full px-4 sm:px-6 py-2 sm:py-2.5 font-figtree font-semibold text-[12px] sm:text-[14px] text-[#17183F] hover:text-[#1E0089] transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E0089] whitespace-nowrap';
+                }
+                if (panelContactUs) panelContactUs.classList.toggle('hidden', isComplaint);
+                if (panelMakeComplaint) panelMakeComplaint.classList.toggle('hidden', !isComplaint);
+            }
+
+            if (tabContactUs && tabMakeComplaint) {
+                tabContactUs.addEventListener('click', () => setSupportTab('contact'));
+                tabMakeComplaint.addEventListener('click', () => setSupportTab('complaint'));
+                const hash = window.location.hash.toLowerCase();
+                const params = new URLSearchParams(window.location.search);
+                if (hash === '#complaint' || hash === '#make-a-complaint' || hash === '#complaint-form' || params.get('tab') === 'complaint') {
+                    setSupportTab('complaint');
+                }
+            }
+
+            // Complaint form sub-category dependency, file dropzone, char count & submit feedback
+            const subCategoryMap = {
+                'Card & ATM Issues': [
+                    'Failed ATM Dispense',
+                    'Card Declined / Not Working',
+                    'Unauthorized Card Transaction',
+                    'Card Issuance / Collection'
+                ],
+                'Transfers & Payments': [
+                    'NIP / Interbank Transfer Failed',
+                    'Pending / Delayed Credit',
+                    'Incorrect Beneficiary Transfer',
+                    'POS / Web Payment Dispute'
+                ],
+                'Mobile & Internet Banking': [
+                    'App Login / Access Issue',
+                    'OTP / Token Not Received',
+                    'Failed Bills Payment / Airtime',
+                    'USSD Transaction Error'
+                ],
+                'Account & Customer Service': [
+                    'Account Opening / Tier Upgrade',
+                    'Statement / Account Inquiry',
+                    'Branch Service Delay',
+                    'Other Complaint'
+                ]
+            };
+
+            const categoryEl = document.getElementById('complaint-category');
+            const subCategoryEl = document.getElementById('complaint-subcategory');
+            const subCategoryHint = document.getElementById('complaint-subcategory-hint');
+            if (categoryEl && subCategoryEl) {
+                categoryEl.addEventListener('change', function () {
+                    const options = subCategoryMap[this.value] || [];
+                    subCategoryEl.innerHTML = '<option value="" selected disabled>Select sub-category</option>';
+                    options.forEach((opt) => {
+                        const o = document.createElement('option');
+                        o.value = opt;
+                        o.textContent = opt;
+                        subCategoryEl.appendChild(o);
+                    });
+                    if (subCategoryHint) {
+                        subCategoryHint.textContent = options.length ? 'Select the issue that best matches your complaint.' : 'Choose a category first.';
+                    }
+                });
+            }
+
+            const acctInput = document.getElementById('complaint-account-number');
+            if (acctInput) {
+                acctInput.addEventListener('input', function () {
+                    this.value = this.value.replace(/\D/g, '').slice(0, 10);
+                });
+            }
+
+            const screenshotInput = document.getElementById('complaint-screenshot');
+            const dropzone = document.getElementById('complaint-dropzone');
+            const fileInfo = document.getElementById('complaint-file-info');
+            const fileNameEl = document.getElementById('complaint-file-name');
+            const fileClearBtn = document.getElementById('complaint-file-clear');
+            const complaintFormStatus = document.getElementById('complaint-form-status');
+
+            function showSelectedFile(file) {
+                if (!file || !fileInfo || !fileNameEl) return;
+                if (file.size > 5 * 1024 * 1024) {
+                    if (complaintFormStatus) {
+                        complaintFormStatus.textContent = 'Screenshot must be 5 MB or smaller (PNG, JPG or WebP).';
+                        complaintFormStatus.className = 'rounded-xl px-4 py-3 font-figtree text-[13px] font-medium bg-amber-50 text-amber-900 dark:bg-amber-950/60 dark:text-amber-200';
+                        complaintFormStatus.classList.remove('hidden');
+                    }
+                    if (screenshotInput) screenshotInput.value = '';
+                    return;
+                }
+                const sizeMb = (file.size / (1024 * 1024)).toFixed(2);
+                fileNameEl.textContent = file.name + ' (' + sizeMb + ' MB)';
+                fileInfo.classList.remove('hidden');
+            }
+
+            if (screenshotInput) {
+                screenshotInput.addEventListener('change', function () {
+                    if (this.files && this.files[0]) showSelectedFile(this.files[0]);
+                });
+            }
+            if (dropzone && screenshotInput) {
+                dropzone.addEventListener('dragover', function (e) {
+                    e.preventDefault();
+                    this.classList.add('border-[#1E0089]');
+                });
+                dropzone.addEventListener('dragleave', function () {
+                    this.classList.remove('border-[#1E0089]');
+                });
+                dropzone.addEventListener('drop', function (e) {
+                    e.preventDefault();
+                    this.classList.remove('border-[#1E0089]');
+                    const files = e.dataTransfer?.files;
+                    if (files && files[0]) {
+                        try {
+                            const dt = new DataTransfer();
+                            dt.items.add(files[0]);
+                            screenshotInput.files = dt.files;
+                        } catch (err) { }
+                        showSelectedFile(files[0]);
+                    }
+                });
+            }
+            if (fileClearBtn) {
+                fileClearBtn.addEventListener('click', function () {
+                    if (screenshotInput) screenshotInput.value = '';
+                    if (fileInfo) fileInfo.classList.add('hidden');
+                    if (fileNameEl) fileNameEl.textContent = '';
+                });
+            }
+
+            const descEl = document.getElementById('complaint-description');
+            const descCount = document.getElementById('complaint-desc-count');
+            if (descEl && descCount) {
+                descEl.addEventListener('input', function () {
+                    descCount.textContent = this.value.length.toLocaleString();
+                });
+            }
+
+            const complaintForm = document.getElementById('complaint-form');
+            if (complaintForm && complaintFormStatus) {
+                complaintForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    const acct = acctInput?.value.trim() || '';
+                    const cat = categoryEl?.value || '';
+                    const subCat = subCategoryEl?.value || '';
+                    const valDate = document.getElementById('complaint-value-date')?.value || '';
+                    const sev = document.getElementById('complaint-severity')?.value || '';
+
+                    if (!/^\d{10}$/.test(acct) || !cat || !subCat || !valDate || !sev) {
+                        complaintFormStatus.textContent = 'Please complete all required fields (*) with a valid 10-digit LOTUS account number.';
+                        complaintFormStatus.className = 'rounded-xl px-4 py-3 font-figtree text-[13px] font-medium bg-amber-50 text-amber-900 dark:bg-amber-950/60 dark:text-amber-200';
+                        complaintFormStatus.classList.remove('hidden');
+                        return;
+                    }
+
+                    const ref = 'LOT-' + new Date().getFullYear() + '-' + String(Math.floor(10000 + Math.random() * 90000));
+                    complaintFormStatus.textContent = 'Your complaint has been logged (Reference: ' + ref + '). We will keep you updated until it is resolved.';
+                    complaintFormStatus.className = 'rounded-xl px-4 py-3 font-figtree text-[13px] font-medium bg-[#E8F8F9] text-[#135D66] dark:bg-[#20D5D5]/15 dark:text-[#20D5D5]';
+                    complaintFormStatus.classList.remove('hidden');
+                    complaintForm.reset();
+                    if (subCategoryEl) subCategoryEl.innerHTML = '<option value="" selected disabled>Select sub-category</option>';
+                    if (subCategoryHint) subCategoryHint.textContent = 'Choose a category first.';
+                    if (descCount) descCount.textContent = '0';
+                    if (fileInfo) fileInfo.classList.add('hidden');
                 });
             }
 
